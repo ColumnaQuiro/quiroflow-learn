@@ -9,18 +9,25 @@ Las **respuestas guardadas** son textos que el equipo inserta en la Bandeja de e
 
 Se preparan en **Ajustes › Comunicación › Respuestas guardadas**. Necesitas los permisos **Entrar en Ajustes** y **Comunicación y Growth**; para usarlas basta con el de **Bandeja de entrada**.
 
+## La lista
+
+Cada respuesta es una fila: su nombre y, en gris, el principio de su texto. Pulsa una fila para abrirla en un panel a la derecha. Cuando hay más de cinco, aparece un buscador («Buscar en N respuestas») que filtra por nombre o por texto.
+
 ## Crear una respuesta
 
 ::help-video{clip="comms--saved-reply-create" caption="Crear una respuesta guardada"}
 ::
 
 1. Ve a **Ajustes › Comunicación › Respuestas guardadas**.
-2. Pulsa **Nueva respuesta**.
-3. Escribe un **Nombre** corto que la identifique (por ejemplo, «Horario»).
-4. Escribe el **Mensaje**. Debajo ves cómo aparecerá **En la Bandeja**.
-5. Pulsa **Guardar**.
+2. Pulsa **Nueva respuesta**. Se abre el panel con una respuesta llamada «Respuesta sin título», con el nombre ya seleccionado.
+3. Escribe el **Nombre**, corto, que la identifique (por ejemplo, «Horario»).
+4. Escribe el **Mensaje**. Debajo ves **Así se ve en la Bandeja**.
 
-Para cambiar una, ábrela en la lista, edítala y pulsa **Guardar**. Para quitarla, pulsa **Eliminar** y confirma con **Eliminar respuesta**: desaparece de la Bandeja para todo el equipo, y los mensajes que ya se enviaron con ella no cambian.
+No hay botón de guardar: la respuesta se guarda sola unos instantes después de dejar de escribir, y también al cerrar el panel o al abrir otra respuesta. Verás «Guardado». Si un guardado falla, el panel se queda abierto con lo que escribiste.
+
+## Cambiar o eliminar una respuesta
+
+Abre la respuesta desde la lista, edítala y listo. Para quitarla, pulsa **Eliminar respuesta** al pie del panel y confirma con **Eliminar respuesta**: desaparece de la Bandeja para todo el equipo, y los mensajes que ya se enviaron con ella no cambian.
 
 ## Usarla en la Bandeja
 

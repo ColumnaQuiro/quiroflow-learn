@@ -34,7 +34,7 @@ Articles show how to do things with short, silent clips of the real app rather t
 ::
 ```
 
-The clips are recorded by a script against a fictional demo clinic and served from the public `help-videos` bucket on Supabase Storage, not from this repo. When a screen changes, re-record its clips and upload them under the same name; no article needs to change. See [`scripts/record/README.md`](scripts/record/README.md). `npm run check:clips` lists clips an article names that haven't been recorded locally.
+The clips are recorded by a script against a fictional demo clinic and served from the public `help-videos` bucket of QuiroFlow's production Storage (`api.quiroflow.com`), not from this repo. When a screen changes, re-record its clips and upload them under the same name; no article needs to change. See [`scripts/record/README.md`](scripts/record/README.md). `npm run check:clips` lists clips an article names that haven't been recorded locally.
 
 ## Local development
 

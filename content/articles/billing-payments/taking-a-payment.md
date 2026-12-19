@@ -58,4 +58,4 @@ If the patient has credit, **Method** offers **Credit on account** with the amou
 
 > **Good to know:** the **Card** method only records that you took the card on your own terminal. QuiroFlow doesn't charge the card at that moment. Automatic charges to a saved card are covered in [Saved card, autopay and online payment](/articles/billing-payments/adding-a-patients-card).
 
-> **Good to know:** the methods offered under **Method** are set in **Settings › Payments**. See [Payment methods and Stripe](/articles/settings/connecting-stripe).
+> **Good to know:** the methods offered under **Method** are set in **Settings › Payments & invoices › Payments**. See [Payment methods and Stripe](/articles/settings/connecting-stripe).

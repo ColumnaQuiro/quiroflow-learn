@@ -1,8 +1,11 @@
 // Uploads scripts/record/out/* to the public `help-videos` bucket that
 // HelpVideo.vue reads from, creating the bucket the first time.
 //
-//   SUPABASE_URL=https://oyaprkfurtuujdfafptw.supabase.co \
 //   SUPABASE_SERVICE_ROLE_KEY=... node scripts/record/upload.mjs [filter...]
+//
+// The bucket is on QuiroFlow's own Storage API at api.quiroflow.com (AWS)
+// since 19 Dec 2026; the Supabase project it lived in before is frozen.
+// SUPABASE_URL overrides the host.
 //
 // Clips keep stable names, so a re-record replaces the file in place and no
 // article has to change. The hour of max-age is how long a replaced clip can
@@ -14,12 +17,12 @@ import { fileURLToPath } from 'node:url'
 const here = dirname(fileURLToPath(import.meta.url))
 const OUT = join(here, 'out')
 const BUCKET = 'help-videos'
-const url = process.env.SUPABASE_URL || 'https://oyaprkfurtuujdfafptw.supabase.co'
+const url = process.env.SUPABASE_URL || 'https://api.quiroflow.com'
 const key = process.env.SUPABASE_SERVICE_ROLE_KEY
 if (!key || !/^(eyJ|sb_secret_)/.test(key)) {
   console.error(
     'Set SUPABASE_SERVICE_ROLE_KEY to the secret key (sb_secret_…) or the legacy service_role key (eyJ…), ' +
-      'from Supabase dashboard → Project settings → API keys.',
+      'of the production Storage API (the app's service-role key).',
   )
   process.exit(1)
 }

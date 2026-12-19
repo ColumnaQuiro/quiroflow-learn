@@ -1,11 +1,11 @@
 ---
-title: Forms, consents and letters
-description: Send forms for the patient to fill in and sign on their phone, build your templates, and write letters such as a report for their doctor.
+title: Forms, consents and reports
+description: Send forms for the patient to fill in and sign on their phone, build your templates, and write clinical reports such as a report for their doctor.
 collection: patients
 order: 8
 ---
 
-The record's **Attachments** tab has three sections, one below the other: **Documents** (forms the patient fills in and signs: informed consent, data protection, intake history…), **Letters** (what the clinic writes: a report for their doctor, a certificate of treatment) and **Files** (what you upload; see [Patient files and photos](/articles/patients/patient-files)).
+The record's **Attachments** tab has three sections, one below the other: **Documents** (forms the patient fills in and signs: informed consent, data protection, intake history…), **Clinical reports** (what the clinic writes: a report for their doctor, a certificate of treatment) and **Files** (what you upload; see [Patient files and photos](/articles/patients/patient-files)).
 
 Forms are built once as a template and then sent to each patient as a link. The patient fills them in and signs on their own phone, with no account or password.
 
@@ -52,37 +52,51 @@ Deleting a form needs the **Delete documents** permission.
 
 ## Build the templates
 
-Templates live in **Settings › Docs** (you need the **Communication and Growth** permission).
+Templates live in **Settings › Clinical content › Docs** (you need the **Communication and Growth** permission). The table lists each template with its **Name**, **Category**, when it **Expires** and its **Languages**; on each row you can **Edit**, **Duplicate** or **Delete**. **Create with AI** prepares a draft (it opens unsaved and must be read in full, especially any legal wording, before you save or send it).
 
 ::help-video{clip="patients--doc-template" caption="Building a consent template"}
 ::
 
-1. Click **New Template** and give it a **Name**.
+1. Click **New template** (the editor opens full page) and give it a **Name**.
 2. Choose a **Category**: **None**, **Data protection** or **Consent**. With a category, **Reports** can list the patients still missing that form.
-3. If the consent expires, set **Valid for (months)**. Signed copies about to expire are listed in **Settings › Privacy**.
-4. Add the content with **Add block**: **Heading**, **Text**, **Short answer**, **Long answer**, **Checkbox**, **Options**, **Number scale**, **Rating**, **Date**, **Signature** and **Drawable image** (upload a diagram, such as a body chart, for the patient to mark where it hurts).
+3. If the consent expires, set **Valid for (months)**. Signed copies about to expire are listed in **Settings › Data & security › Privacy**.
+4. Add the content with **Add field**: **Heading**, **Text**, **Short answer**, **Long answer**, **Checkbox**, **Options**, **Number scale**, **Rating**, **Date**, **Signature** and **Drawable image** (upload a diagram, such as a body chart, for the patient to mark where it hurts).
 5. On each question you can tick **Required** and, with **Link to**, link it to a field on the record. **Insert field** puts patient details into the text (their name, the date…).
-6. Click **Save**.
+6. Click **Save**. On the right, **As the patient sees it** shows the result as you build it.
 
-Under **Other languages** you can add a version in another language: each patient gets the version in their preferred language. Translate the wording, but keep the same questions.
+At the top of the editor, next to **original**, **Add a language** creates a version in another language: each patient is sent the form in the language on their record when it is translated, and in Spanish otherwise. Questions you add reach every language; translate them on its tab.
 
 > **Good to know:** editing a template only changes what is sent from now on; forms already sent keep their questions. Deleting a template doesn't remove forms already sent, but **Reports** stops counting them in their category.
 
-## Letters: reports and certificates
+## Clinical reports: reports and certificates
 
-Letters are documents the clinic writes for the patient or for another professional: a report for their doctor, a certificate of treatment.
+Clinical reports are documents the clinic writes for the patient or for another professional: a report for their doctor, a certificate of treatment.
 
-::help-video{clip="patients--letter" caption="Writing a letter from a template"}
+::help-video{clip="patients--letter" caption="Writing a clinical report from a template"}
 ::
 
-1. On the record, open **Attachments** and, in the **Letters** section, click **New letter**.
-2. Choose **From template** › the template, or **Blank letter**.
+1. On the record, open **Attachments** and, in the **Clinical reports** section, click **New report**.
+2. Choose **From template** › the template, or **Blank report**.
 3. Check the **Title** and the text, which already carries the patient's details. Leave **Print the clinic’s logo** ticked if you want the logo.
-4. Click **Save letter**.
+4. Click **Save report**.
 5. Use **Download** (PDF) or **Print**.
 
-The clinic's name, NIF and address head every letter, taken from **Settings › Clinics**. Letter templates are created in **Settings › Letters** with **New template**: **Name**, **Letterhead** and **Template text**, where you can insert patient details.
+The clinic's name, NIF and address head every report, taken from **Settings › Clinic › Clinics**. Templates are created in **Settings › Clinical content › Clinical reports**; see [Clinical report templates](#clinical-report-templates) below.
 
-> **Good to know:** if the template includes the chief complaint or diagnosis and the person writing the letter can't see clinical notes, those are left blank and QuiroFlow says so.
+> **Good to know:** if the template includes the chief complaint or diagnosis and the person writing the report can't see clinical notes, those are left blank and QuiroFlow says so.
 
-Deleting a letter removes it from the record; copies already printed or sent aren't affected.
+Deleting a report removes it from the record; copies already printed or sent aren't affected.
+
+## Clinical report templates
+
+::help-video{clip="settings--clinical-report-template" caption="Creating a clinical report template with a patient detail"}
+::
+
+In **Settings › Clinical content › Clinical reports** (**Communication and Growth** permission), the table shows each template with its **Name**, whether it has a **Logo** (Yes or No) and when it was **Edited**. On each row you can **Edit**, **Duplicate** or **Delete**; reports already written with a deleted template stay on each patient's record.
+
+1. Click **New template**. A full-page editor opens.
+2. Type the **Name**.
+3. **Print the logo** decides whether the report carries the clinic's logo.
+4. In **Template text** write the text, with bold, italic, underline and lists. **Insert a detail** puts in patient data (their name, the date…) that fills itself in when the report is written.
+5. On the right, **Preview with a sample patient** shows how it comes out, with the clinic's name, NIF and address at the top.
+6. Click **Save** (you'll see **Saved**). If you leave with unsaved changes, it asks you.

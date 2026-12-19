@@ -11,8 +11,10 @@ export default defineNuxtConfig({
   css: ['~/assets/css/main.css'],
   runtimeConfig: {
     public: {
-      // Where ::help-video clips are served from (see HelpVideo.vue).
-      helpVideoBase: 'https://oyaprkfurtuujdfafptw.supabase.co/storage/v1/object/public/help-videos',
+      // Where ::help-video clips are served from (see HelpVideo.vue): QuiroFlow's
+      // own Storage on AWS since 19 Dec 2026. The Supabase project it used to
+      // be is frozen and will be deleted.
+      helpVideoBase: 'https://api.quiroflow.com/storage/v1/object/public/help-videos',
     },
   },
   app: {

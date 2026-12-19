@@ -5,7 +5,7 @@ collection: team-roles
 order: 1
 ---
 
-Everyone at your clinic signs in to QuiroFlow with their own login. To add someone you send them an invite from **Settings → Team**: they get a link and, on opening it, create their login and land straight in your clinic with the role you chose. Don't share one login between several people: that way each person sees what's theirs and the [activity log](/articles/security-privacy/activity-log) knows who did what.
+Everyone at your clinic signs in to QuiroFlow with their own login. To add someone you send them an invite from **Settings › Clinic › Team**: they get a link and, on opening it, create their login and land straight in your clinic with the role you chose. Don't share one login between several people: that way each person sees what's theirs and the [activity log](/articles/security-privacy/activity-log) knows who did what.
 
 You need the **Team** permission (owners always have it).
 
@@ -14,7 +14,7 @@ You need the **Team** permission (owners always have it).
 ::help-video{clip="team--invite" caption="Inviting a receptionist who doesn't see patients"}
 ::
 
-1. Go to **Settings → Team** and click **Invite**. **Invite to the team** opens.
+1. Go to **Settings › Clinic › Team** and click **Invite**. **Invite to the team** opens.
 2. **Email**: we send the link to that address. If they have no email, leave it empty and share the link yourself (over WhatsApp, for example).
 3. **Name (optional)**: so you recognise the invite in the list.
 4. **Role**: **Owner**, **Practitioner**, **Front Desk** or any role you've created. It decides what they can see and do; you can change it any time. See [Roles and permissions](/articles/team-roles/roles-and-permissions).
@@ -38,7 +38,7 @@ This is what the invited person does:
 
 ## Pending invites
 
-In **Settings → Team**, **Pending invites** lists the ones nobody has accepted yet. For each you can:
+In **Settings › Clinic › Team**, **Pending invites** lists the ones nobody has accepted yet. For each you can:
 
 - **Copy link**, to send it yourself.
 - **Resend email**, if the invite had an address.

@@ -52,7 +52,7 @@ A write-off settles a receipt without collecting it: useful for a small debt you
 1. In **Account ledger**, on the receipt's row, open its menu and click **Write off** (it shows the amount, for example **Write off 5,00 €**).
 2. Confirm: "This settles the receipt without collecting payment."
 
-No money comes in and no factura is issued. In the cash shift and in **Settings › Payments** this movement appears as **Write-off**.
+No money comes in and no factura is issued. In the cash shift and in the payment reports this movement appears as **Write-off**.
 
 You need the **Correct past charges** permission set to **Always**.
 

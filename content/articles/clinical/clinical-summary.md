@@ -26,11 +26,11 @@ At the top you see **Chief complaint**, **Working diagnosis**, **Red flag** and 
 
 Red and yellow flags also show on the **Overview** tab and in **My Day**, so whoever sees the patient has them in front of them. Goals appear as chips in the right-hand column.
 
-The chief complaint and diagnosis are also used to suggest readings (see [Patient education](/articles/clinical/education)) and can be inserted into letters.
+The chief complaint and diagnosis are also used to suggest readings (see [Readings for your patients](/articles/clinical/education)) and can be inserted into clinical reports.
 
 ## Your clinic's own fields
 
-If your clinic has created its own clinical fields in **Settings › Custom Fields** (for example "Sport they play" or "Handedness"), they appear on the **Clinic fields** card. Click **Edit**, fill them in and **Save**. Only people who can see clinical notes see them.
+If your clinic has created its own clinical fields in **Settings › Patient record › Fields** (for example "Sport they play" or "Handedness"), they appear on the **Clinic fields** card. Click **Edit**, fill them in and **Save**. Only people who can see clinical notes see them.
 
 ## The patient note
 

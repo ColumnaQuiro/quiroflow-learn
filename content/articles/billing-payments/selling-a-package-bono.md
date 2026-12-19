@@ -5,23 +5,49 @@ collection: billing-payments
 order: 4
 ---
 
-A bono is a package of sessions the patient pays for up front at a set price, such as a "Bono 10 sesiones". First you create the bonos you offer in **Settings › Packages / Bonos**; then you sell them from the patient's **Money** tab. It can be paid in full, in part or not at all on the day of the sale: every session can be used from the start, and whatever is still owed stays on the bono itself.
+A bono is a package of sessions the patient pays for up front at a set price, such as a "Bono 10 sesiones". First you create the bonos you offer in **Settings › What you sell › Bonos**; then you sell them from the patient's **Money** tab. It can be paid in full, in part or not at all on the day of the sale: every session can be used from the start, and whatever is still owed stays on the bono itself.
 
-To sell, collect, share or delete bonos you need the **Sell and edit bonos and memberships** permission (or the Settings **Billing** permission).
+To sell, collect, share or delete bonos you need the **Sell and edit bonos and memberships** permission (or the Settings **Billing** permission). To create and edit the bonos in Settings, **Open Settings** and **Billing**.
 
 ## Creating a bono
 
-::help-video{clip="billing--bono-create" caption="Creating a 10-session bono in Settings"}
+::help-video{clip="billing--bono-create" caption="Creating a 10-session bono paid in two plazos"}
 ::
 
-1. Go to **Settings › Packages / Bonos**.
-2. Click **New bono**.
-3. Enter the **Name**, the number of **Sessions** and the **Price (€)**. You'll see what each session works out at, for example "40,00 € per session".
+1. Go to **Settings › What you sell › Bonos** and click **New bono**.
+2. In the panel, enter the **Name**, the number of **Sessions** and the **Price**. You'll see what each session works out at, for example "40,00 € per session".
+3. If you want the factura line to say something other than the name, fill in **Concept on the factura** (the «i» explains it). Left empty, the name is used.
 4. Click **Create bono**.
 
-The list shows how many you've sold and how many still have sessions left. To change one, click it, edit it and click **Save**; to remove it, **Remove bono**.
+The bono is created with the panel still open and, from there, **it saves itself**: each field is saved when you leave it ("Saved" at the bottom of the panel). In the list each row shows its sessions and price, what each session works out at and, if it has them, its plazos and its expiry.
 
-> **Good to know:** changing or removing a bono only affects future sales. Bonos already sold keep their sessions and their price.
+To see how many you've sold and how many still have sessions left, use **Reports › Bonos**: the Settings page shows no sales figures.
+
+### Expiry
+
+::help-video{clip="settings--bono-expiry" caption="Making a bono expire 12 months after the first session"}
+::
+
+In the panel, under **Expiry**, choose **Does not expire** (it can be used until its sessions are spent) or **Expires**. If it expires, say **after** how many **days**, **weeks**, **months** or **years**, **counted from** the purchase or **the first session**. Below you see an example with the date a bono sold today would get.
+
+### Paying in plazos
+
+In the panel, under **Paying in plazos** (optional), click **Add option**: enter the number of plazos and the amount of each (for example "2 plazos of 210 €"). With **A different amount each** you can set an amount per plazo. Each option has its own price, which can add up to more than paying at once, and is shown with its total ("… in all"). With no options, the bono is "Paid at once only". The pencil edits an option and **✕** removes it.
+
+How a patient's plazos are collected is explained in [Saved card, automatic payment and online payment](/articles/billing-payments/adding-a-patients-card).
+
+### Ordering the bonos
+
+::help-video{clip="settings--bonos-order" caption="Changing the order the bonos are offered in"}
+::
+
+With several bonos, the **Order:** button at the top decides the order they are offered in when selling a bono, for the whole team: **Custom** (drag the rows by their handle, or use ↑ and ↓ with the handle selected), **Most sold** (last 90 days, reorders itself), **Name (A–Z)**, **Price, lowest first**, **Price, highest first** and **Sessions, fewest first**.
+
+### Removing a bono
+
+Open the bono, click **⋯** and choose **Remove bono**.
+
+> **Good to know:** changing or removing a bono only affects future sales. Bonos already sold keep their sessions, price, plazos and expiry date.
 
 ## Selling a bono
 

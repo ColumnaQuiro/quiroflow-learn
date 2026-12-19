@@ -34,7 +34,7 @@ En el mismo cuadro, la sección **Preferencias de comunicación** decide cómo s
 
 Pulsa **Guardar** cuando termines.
 
-> **Ten en cuenta:** si los recordatorios están desactivados para toda la clínica, verás un aviso: no se envía ninguno hasta activarlos en **Ajustes › Mensajes**. Consulta [Confirmaciones y recordatorios](/es/articles/communications/confirmations-and-reminders).
+> **Ten en cuenta:** si los recordatorios están desactivados para toda la clínica, verás un aviso: no se envía ninguno hasta activarlos en **Ajustes › Comunicación › Mensajes**. Consulta [Confirmaciones y recordatorios](/es/articles/communications/confirmations-and-reminders).
 
 ## No contactar
 

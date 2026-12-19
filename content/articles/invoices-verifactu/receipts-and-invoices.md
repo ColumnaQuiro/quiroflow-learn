@@ -11,7 +11,7 @@ QuiroFlow keeps two different documents, and understanding the difference answer
 
 A receipt is created when you charge a visit from the calendar or with a [quick receipt](/articles/billing-payments/the-billing-page). It moves the patient's balance (what you see under **Owed now** on their **Money** tab) and becomes **paid** once payments cover its amount.
 
-- It has its own number, from a single series (set in **Settings › Invoicing › Numbering**).
+- It has its own number, from a single series (set in **Settings › Payments & invoices › Receipts › Numbering**).
 - It is not a fiscal document: the taxes are carried by the factura of each payment.
 - It can be voided or deleted **only while no payment is recorded against it**. If it already has a payment, refund or remove that payment first.
 
@@ -68,6 +68,6 @@ A factura is never edited or deleted. To correct one:
 
 The steps are in [Refunds, rectifying facturas and annulments](/articles/invoices-verifactu/refunds-and-corrections).
 
-> **Good to know:** IVA on facturas follows one rule for the whole account (**Exempt** by default, or **With IVA**), except products, which always carry their own IVA. Prices always include IVA. It is set in [Settings › Invoicing](/articles/settings/billing-configuration). If you're unsure which option applies to you, ask your accountant (gestoría).
+> **Good to know:** IVA on facturas follows one rule for the whole account (**Exempt** by default, or **With IVA**), except products, which always carry their own IVA. Prices always include IVA. It is set in [Settings › Payments & invoices › Invoicing](/articles/settings/billing-configuration). If you're unsure which option applies to you, ask your accountant (gestoría).
 
 > **Good to know:** if a factura can't be issued (for example, because of a connection problem), the payment is still recorded and you'll see "The payment was recorded, but its factura could not be issued: …".

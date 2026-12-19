@@ -692,28 +692,6 @@ export default [
     },
   },
 
-  // scheduling policies ---------------------------------------------------------------------
-  {
-    id: 'calendar--policies-fees',
-    path: '/settings/reschedule-reasons',
-    ready: 'text=Tarifas',
-    async prepare(h) {
-      const { admin, accountId } = await demo()
-      await admin.from('accounts').update({ scheduling_policy_fee_cents: null }).eq('id', accountId)
-      await admin.from('reschedule_reasons').delete().eq('account_id', accountId).eq('name', 'Llega tarde del trabajo')
-      await h.page.reload({ waitUntil: 'networkidle' })
-      await h.page.getByText('Tarifas').first().waitFor()
-    },
-    async run(h) {
-      await h.click(h.page.getByRole('switch').nth(2))
-      await h.pause(500)
-      await h.type(h.page.getByLabel(/Tarifa de reprogramación/), '10')
-      await h.click(h.page.getByRole('button', { name: 'Guardar tarifas' }), { after: 1200 })
-      await h.type(h.page.getByPlaceholder('Añade un motivo, ej. Profesional de baja'), 'Llega tarde del trabajo')
-      await h.click(h.page.getByRole('button', { name: 'Añadir', exact: true }), { after: 1400 })
-      await rest(h)
-    },
-  },
 
   // Mi día ---------------------------------------------------------------------------------
   {
@@ -855,25 +833,6 @@ export default [
 
   // check-in ----------------------------------------------------------------------------------
   {
-    id: 'checkin--enable-portal',
-    path: '/settings/clinics',
-    ready: 'text=Clínica Demo',
-    async prepare(h) {
-      const { admin, clinicId } = await demo()
-      await admin.from('check_in_portals').delete().eq('clinic_id', clinicId)
-      await h.page.goto(new URL(`/settings/clinics/${clinicId}`, h.page.url()).toString(), { waitUntil: 'networkidle' })
-      await h.page.locator('[data-cy="clinic-check-in-portal"]').scrollIntoViewIfNeeded()
-      await h.page.waitForTimeout(500)
-    },
-    async run(h) {
-      await h.click(h.page.locator('[data-cy="clinic-check-in-portal-on"]'), { after: 1500 })
-      await h.click(h.page.locator('[data-cy="clinic-check-in-portal-identify-birth_date"]'))
-      await h.click(h.page.locator('[data-cy="clinic-check-in-portal-save"]'), { after: 1200 })
-      await h.click(h.page.locator('[data-cy="clinic-check-in-portal-copy"]'), { after: 1200 })
-      await h.hover(h.page.locator('[data-cy="clinic-check-in-portal-url"]'))
-    },
-  },
-  {
     id: 'checkin--kiosk',
     path: `/check-in/${CAL.portalToken}`,
     as: 'anon',
@@ -893,19 +852,5 @@ export default [
       await h.hover(h.page.locator('[data-cy="check-in-portal-done-text"]').or(h.page.locator('[data-cy="check-in-portal-done"]')).first())
     },
     hold: 2200,
-  },
-  {
-    id: 'checkin--print-sign',
-    path: '/settings/app',
-    ready: 'text=Imprimir cartel de llegada',
-    async prepare(h) {
-      await h.page.context().addInitScript(() => { window.print = () => {} })
-      await h.page.locator('[data-cy="app-check-in-sign"]').evaluate((a) => a.removeAttribute('target'))
-      await h.page.locator('[data-cy="app-check-in-sign"]').scrollIntoViewIfNeeded()
-    },
-    async run(h) {
-      await h.click(h.page.locator('[data-cy="app-check-in-sign"]'), { after: 2200 })
-      await h.hover(h.page.locator('[data-cy="check-in-sign-qr"]'))
-    },
   },
 ]

@@ -39,7 +39,7 @@ Los **reembolsos** se restan. **No cuenta**:
 ## Los desgloses
 
 - **Ingresos por mes**: el **Total pagado**, mes a mes, en una línea.
-- **Por método de pago**: lo pagado según cómo se cobró (Efectivo, Tarjeta, Bizum…), con los nombres que tienes en Ajustes › Pagos.
+- **Por método de pago**: lo pagado según cómo se cobró (Efectivo, Tarjeta, Bizum…), con los nombres que tienes en Ajustes › Cobros y facturas › Pagos.
 - **Por profesional**: lo pagado según de quién es el dinero. Si el cobro es de una visita, cuenta para el profesional de esa visita. Si no hay visita detrás (un bono, dinero a cuenta, un recibo rápido), cuenta para el profesional asignado al paciente en su ficha. Si el paciente no tiene profesional, sale como **Sin asignar**.
 - **Por servicio**: qué se ha cobrado. Reparte los recibos que se han pagado en el periodo según su contenido: el servicio o producto, el bono del que salió la sesión, o el tipo de cita de la visita. Cuenta el importe completo de cada línea, también si se pagó con crédito, porque una sesión pagada con el saldo sigue siendo una sesión hecha. Lo que no se puede identificar sale como **Sin identificar**. Las ventas de bonos en sí no aparecen aquí, porque no tienen recibo.
 

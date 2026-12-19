@@ -1,55 +1,76 @@
 ---
 title: Appointment confirmations and reminders
-description: The two messages QuiroFlow sends on its own around every appointment, which channel they go out on and how far ahead.
+description: The messages QuiroFlow sends on its own around every appointment, which channel they go out on, how far ahead, and how to see at a glance whether they are ready.
 collection: communications
 order: 3
 ---
 
-Whenever an appointment is booked, QuiroFlow can send the patient a **confirmation**, and before the visit, a **reminder**. Both are set up in **Settings › Communication › Messages** and go out on their own: nobody has to remember to send anything. The patient has the appointment in writing, and fewer patients forget to come.
+Whenever an appointment is booked, QuiroFlow can send the patient a **confirmation**, and before the visit, a **reminder**. Both are set up in **Settings › Communication › Messages** and go out on their own: nobody has to remember to send anything. The patient has the appointment in writing and fewer people forget to come.
 
-You need the **Open Settings** and **Communication and Growth** permissions.
+You need the **Access Settings** and **Communication & Growth** permissions.
 
-## What is sent, and when
+## The «What QuiroFlow sends on its own» list
 
-- **Appointment confirmation**: sent right after an appointment is booked, whether at the desk, online, in the app or through the API.
-- **Appointment reminder**: sent automatically before the visit, as far ahead as you set in **When** (between 1 and 168 hours, so up to a week).
+**Messages** opens with one row for every automatic message, grouped as **To patients · appointments**, **To patients · payments and deposits** and **To the team**. Each row tells you, left to right:
 
-Each has its own switch. Turn one off and that message stops going out for the whole clinic.
+- the message name and **when** it goes out (for example, «The day before, at 10:00»);
+- which channel it uses: **WhatsApp**, **Email**, **App**, or **Off**;
+- whether its WhatsApp template is ready (**Ready**, **Not created: not sent**, **In review at Meta**…);
+- a switch, on **Appointment confirmation** and **Appointment reminder**, to turn it on or off.
 
-## Changing the timing and the channels
+At the top you see how many have their WhatsApp template ready («3 of 9 with their WhatsApp template ready»). Click a row to open its side panel. Everything saves itself, with a small «Saved» at the bottom right.
 
-::help-video{clip="comms--reminder-settings" caption="A reminder 48 hours before, by WhatsApp and email"}
+WhatsApp templates have their own article: [Connect WhatsApp and choose the templates](/articles/communications/connecting-whatsapp). Team alerts are further down this page.
+
+## Change the reminder's lead time and channels
+
+::help-video{clip="comms--reminder-settings" caption="Reminder two days before, by WhatsApp and by email"}
 ::
 
-1. Go to **Settings › Communication › Messages**.
-2. Under **Appointment reminder**, type in **When** how many **hours before** it should go out (for example, 48).
+1. Go to **Settings › Communication › Messages** and click the **Appointment reminder** row. Its panel opens.
+2. Under **When**, choose how many days ahead it goes out, from **The day before** to **7 days before**. It always goes at 10:00, clinic time, and all of a day's reminders go together.
 3. Under **Send by**, tick the channels: **WhatsApp**, **Email** and/or **Patient app**.
-4. If you tick **Email**, fill in **Email subject** and **Email message**. You can insert details such as the first name, the appointment date, the appointment type, the practitioner or the clinic address, and see how it looks on the right ("What Lucía receives").
-5. Click **Save changes**.
+4. If you tick **Email**, fill in the **Subject** and the **Message**. The **{ } Field** button inserts details such as the name, the appointment date, the appointment type, the practitioner or the clinic address.
+5. Below the panel you see how it reaches the patient: **What Lucía receives by WhatsApp** and **What Lucía receives by email**.
 
-The confirmation is set up the same way, on its own card.
+There is no save button: every change is saved straight away (the email body a moment after you stop typing). The switch at the top right of the panel turns the message on or off for the whole clinic.
 
-> **Good to know:** the **Patient app** only reaches patients who have it installed, so it adds to WhatsApp and email rather than replacing them.
+The **Appointment confirmation** is set up the same way, in its own row: it goes out right after booking, whether the appointment was booked at the desk, online, in the app or through the API; its **When** cannot be changed.
 
-> **Good to know:** to go out on WhatsApp, your number must be connected and each message needs its template chosen in **Settings › Communication › WhatsApp**. A message without one is not sent. See [Connecting WhatsApp and choosing templates](/articles/communications/connecting-whatsapp).
+> **Good to know:** the **Patient app** only reaches people who have it installed, so it adds to WhatsApp and email rather than replacing them.
 
-> **Good to know:** if you tick **Email**, the subject and message are required. Leave them empty and QuiroFlow won't save, and tells you why.
+> **Good to know:** to go out by WhatsApp, your number must be connected in **Settings › Connections › Integrations** and the message needs a template approved by Meta. A message without a template («Not created: not sent») does not go out by WhatsApp. If WhatsApp was the only channel ticked, nobody gets it.
 
-## Exceptions for one patient
+> **Good to know:** if you tick **Email**, the subject and message are required. If you leave them empty, the panel warns you and no email is sent.
 
-On a patient's record you can change their own messages: the **Confirmation type**, the **Reminder type** and the **Reminder timing** (for example, someone who prefers the reminder the morning before). A patient marked **Do not contact** receives none of them.
+## Team alerts when something happens
+
+In the **To the team** group there are two rows: **New online booking** and **New lead**. They are not for patients: they tell someone at the clinic when a person books through your booking page or when a lead arrives.
+
+::help-video{clip="settings--team-alerts" caption="Choose who is told when an online booking comes in"}
+::
+
+1. Click the **New online booking** row (or **New lead**).
+2. Under **Who receives it**, type an **Email** and/or a **WhatsApp** number. Leave a field empty to skip that route.
+3. Click outside the field or move to the next one: it saves itself, and the row now reads «To recepcion@… and +34…».
+
+The WhatsApp alert needs its template (`aviso_reserva` and `aviso_lead`), like any other WhatsApp message. In the panel, **Review draft** shows the text QuiroFlow proposes.
+
+> **Good to know:** the lead alert also appears as a summary in **Settings › Acquisition › Leads**, under **Team alert**, with a link that opens this same panel.
+
+## Exceptions per patient
+
+On a patient's record you can change their own messages: the **Confirmation type**, the **Reminder type** and the **Reminder timing** (for example, someone who prefers more notice). A patient marked **Do not contact** receives none of them.
 
 ## When the patient replies
 
-If the patient answers the reminder on WhatsApp (for example "SÍ" to confirm, or asking to change the time), the reply arrives in the [Inbox](/articles/communications/the-shared-inbox) and QuiroFlow marks the appointment according to what they said. What each status means is in [Appointment statuses explained](/articles/calendar-appointments/appointment-statuses-explained).
+If the patient answers the reminder on WhatsApp (for example, «YES» to confirm, or asking to change the time), the reply lands in the [shared inbox](/articles/communications/the-shared-inbox) and QuiroFlow marks the appointment according to the answer. What each status means is in [Appointment statuses explained](/articles/calendar-appointments/appointment-statuses-explained).
 
-## More reminders before the visit
+## More notices before the appointment
 
-This page sends a single reminder. For a second one (say, one 3 days before and another 24 hours before), create an automation with the **Hours before the appointment** trigger. See [Automations](/articles/communications/automations).
+These settings send a single reminder. If you want a second one (for example, one 3 days ahead and another 24 hours ahead), create an automation with the **Hours before the appointment** trigger. See [Automations](/articles/communications/automations).
 
-## Details messages use
+## Other details the messages use
 
-At the bottom of the page, under **Details messages use**:
-
-- **Default phone country**: the prefix added to a number typed without one (at the desk, on the booking page or in an import).
-- **Google review link**: where the review-request automation sends patients. See [Reputation and Google reviews](/articles/growth/reputation).
+- **The phone prefix** (the **Default country** applied to a number typed without one) is in **Settings › Patient record › Fields**.
+- **The Google review link** used by review requests is in **Settings › Acquisition › Reviews**. See [Reputation and Google reviews](/articles/growth/reputation).

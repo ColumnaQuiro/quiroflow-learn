@@ -26,11 +26,11 @@ Arriba del todo ves **Motivo de consulta**, **Diagnóstico de trabajo**, **Seña
 
 Las señales rojas y amarillas también se ven en la pestaña **Resumen** y en **Mi día**, para que quien atienda al paciente las tenga delante. Los objetivos aparecen como etiquetas en la columna derecha.
 
-El motivo de consulta y el diagnóstico sirven además para sugerir lecturas (consulta [Educación del paciente](/es/articles/clinical/education)) y pueden insertarse en las cartas.
+El motivo de consulta y el diagnóstico sirven además para sugerir lecturas (consulta [Lecturas para tus pacientes](/es/articles/clinical/education)) y pueden insertarse en los informes clínicos.
 
 ## Campos propios de la clínica
 
-Si tu clínica ha creado campos clínicos propios en **Ajustes › Campos personalizados** (por ejemplo, "Deporte que practica" o "Lateralidad"), aparecen en la tarjeta **Campos de la clínica**. Pulsa **Editar**, rellénalos y **Guardar**. Solo los ven quienes pueden ver notas clínicas.
+Si tu clínica ha creado campos clínicos propios en **Ajustes › Ficha del paciente › Campos** (por ejemplo, "Deporte que practica" o "Lateralidad"), aparecen en la tarjeta **Campos de la clínica**. Pulsa **Editar**, rellénalos y **Guardar**. Solo los ven quienes pueden ver notas clínicas.
 
 ## La nota del paciente
 

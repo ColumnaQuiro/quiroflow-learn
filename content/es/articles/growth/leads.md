@@ -32,11 +32,11 @@ Las columnas son las etapas del embudo. En la interfaz en español aparecen, de 
 
 Desde la ficha puedes enviar un **Mensaje** (abre su conversación en la Bandeja), **Llamar** o **Reservar cita**.
 
-> **Ten en cuenta:** muchas etapas avanzan solas: pasa a contactado cuando alguien habla con él, a con cita cuando se le reserva una, a vino cuando hace el check-in. Los contactos solo avanzan; perdido se marca a mano y de ahí no salen. Las reglas están en **Ajustes › Leads**.
+> **Ten en cuenta:** muchas etapas avanzan solas: pasa a contactado cuando alguien habla con él, a con cita cuando se le reserva una, a vino cuando hace el check-in. Los contactos solo avanzan; perdido se marca a mano y de ahí no salen. Las reglas están en **Ajustes › Captación › Leads**.
 
 ## El valor estimado
 
-Cada contacto puede tener un **Valor estimado** en euros (lo que esperas que valga como paciente). Sirve para el total del tablero y para los ingresos atribuidos del Resumen. Para cambiarlo, en su ficha pulsa el valor, escribe el importe en **Valor estimado en euros** y pulsa **Guardar**. Si no pones nada, se usa el valor por defecto de **Ajustes › Leads**, marcado «(por defecto)».
+Cada contacto puede tener un **Valor estimado** en euros (lo que esperas que valga como paciente). Sirve para el total del tablero y para los ingresos atribuidos del Resumen. Para cambiarlo, en su ficha pulsa el valor, escribe el importe en **Valor estimado en euros** y pulsa **Guardar**. Si no pones nada, se usa el valor por defecto de **Ajustes › Captación › Leads**, marcado «(por defecto)».
 
 ## Convertir en paciente
 
@@ -51,7 +51,7 @@ Cuando el contacto reserva o viene, conviértelo en paciente: se crea su ficha y
 
 Una vez convertido, el botón pasa a **Abrir ficha del paciente**. También puedes convertir desde la conversación, en la [Bandeja de entrada](/es/articles/communications/the-shared-inbox), con **Convertir en paciente**.
 
-> **Ten en cuenta:** en **Ajustes › Leads** puedes hacer que la conversión sea automática tras una o varias visitas.
+> **Ten en cuenta:** en **Ajustes › Captación › Leads** puedes hacer que la conversión sea automática tras una o varias visitas.
 
 ## Si el tablero está vacío
 

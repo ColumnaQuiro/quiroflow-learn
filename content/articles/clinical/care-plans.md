@@ -22,6 +22,8 @@ A plan is informative: it never stops a visit being booked or charged outside it
 6. Under **How it is paid**, choose **Per visit** (each visit at its normal price), **Bono** or **Membership**, and which one. If they have none open, sell them one in **Money** first.
 7. Click **Save**.
 
+> **Good to know:** if you repeat the same plans, save them as a template in **Settings › Clinical content › Care plans** and pick it when creating the plan. See [Care plan templates](/articles/clinical/care-plan-templates).
+
 The plan box straight away offers **Plan saved. Book its visits now?** with a **Book the N visits left →** button, which opens the calendar set up to repeat the plan's cadence.
 
 > **Good to know:** when booking, the calendar tells you if a visit is a re-exam ("Visit N of the plan · Re-exam") and offers the appointment type the plan asks for. If it's booked as another type, the appointment says so and lets you change it.

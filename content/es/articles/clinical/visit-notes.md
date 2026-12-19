@@ -15,12 +15,14 @@ Las notas de visita son la historia clínica del paciente: una nota por cita, co
 1. Abre **Mi día** y pulsa la cita del paciente.
 2. En **Hoy**, marca el **Dolor hoy** de 0 a 10. Si el paciente ya lo dio al registrar su llegada, verás "El paciente marcó N al llegar."
 3. Escribe la nota en sus cuatro apartados: **Subjetivo**, **Objetivo**, **Acción** y **Plan**. Te ayudan:
-   - **Añadir rápido**: frases habituales que se insertan con un clic.
+   - **Frases rápidas**: frases habituales que se insertan con un clic, o escribiendo «/» y su nombre. Las preparas en **Ajustes › Contenido clínico › Frases rápidas** (consulta [Plantillas de nota y frases rápidas](/es/articles/clinical/note-templates-and-quick-text)).
    - **Marca de fecha**, **Nueva línea**, **Deshacer último** y **Borrar todo**.
    - **Listados**: marca los segmentos ajustados; se escriben solos en **Acción**. **Igual que la última vez** repite los de la visita anterior, y **+ Extremidades** añade las extremidades.
 4. En **Visita anterior** tienes la nota y el listado de la última vez. Pulsa **Traer** en un apartado para copiarlo a la nota de hoy, o **Usar hoy** en el listado para repetirlo. **Copiar última nota**, arriba, copia la nota anterior entera.
 5. Si el paciente ha rellenado formularios, en **Formularios** puedes **Traer** sus respuestas a **Subjetivo**.
 6. Pulsa **Guardar nota** para guardar sin cerrar la visita, o **Firmar y completar** para guardar la nota y marcar la cita como completada.
+
+> **Ten en cuenta:** si el tipo de cita tiene una plantilla de nota, la visita se abre con los campos de esa plantilla en lugar de los cuatro apartados SOAP; en cualquier otra visita puedes elegir una plantilla a mano. Consulta [Plantillas de nota y frases rápidas](/es/articles/clinical/note-templates-and-quick-text).
 
 Al lado tienes la asistencia del paciente, su plan de cuidados, sus **Alertas**, una **Nota rápida**, el **Historial de notas** y **Archivos y documentos**. **Ver perfil →** abre su ficha.
 
@@ -48,7 +50,7 @@ Si un paciente aún no tiene notas, verás "Aún no hay notas — se escriben so
 
 ## Editar y eliminar notas
 
-Trata las notas como lo que son, un registro clínico: corrígelas si hay un error, pero no las uses como borrador. Lo que puede hacer cada persona lo decide su rol en **Ajustes › Roles y permisos**:
+Trata las notas como lo que son, un registro clínico: corrígelas si hay un error, pero no las uses como borrador. Lo que puede hacer cada persona lo decide su rol en **Ajustes › Clínica › Roles y permisos**:
 
 - **Ver notas de visita**: sin este permiso, las notas no aparecen ni en la ficha ni en la cita.
 - **Escribir y editar notas**.

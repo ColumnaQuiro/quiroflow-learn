@@ -41,7 +41,7 @@ En **Configura tu consulta** rellenas lo básico:
 6. **Los números de teléfono son sobre todo de**: el país que QuiroFlow usará cuando un teléfono no lleve prefijo. Se rellena solo según tu navegador; cámbialo si no es el tuyo.
 7. Pulsa **Crear consulta**.
 
-> **Ten en cuenta:** la respuesta a **¿Atiendes pacientes tú?** decide si apareces en el calendario y si ocupas una plaza de profesional. Puedes cambiarla más tarde en **Ajustes › Equipo**, en tu propia ficha (**Atiende pacientes**). Consulta [Gestionar a las personas del equipo](/es/articles/team-roles/managing-team-members).
+> **Ten en cuenta:** la respuesta a **¿Atiendes pacientes tú?** decide si apareces en el calendario y si ocupas una plaza de profesional. Puedes cambiarla más tarde en **Ajustes › Clínica › Equipo**, en tu propia ficha, pestaña **Agenda** (**Atiende pacientes**). Consulta [Gestionar a las personas del equipo](/es/articles/team-roles/managing-team-members).
 
 > **Ten en cuenta:** si vuelves atrás desde el paso 3, editas la consulta que ya creaste; no se crea una segunda. El botón pasa a llamarse **Guardar y continuar**. Cambiar el nombre aquí no cambia la dirección de tu página de reservas.
 

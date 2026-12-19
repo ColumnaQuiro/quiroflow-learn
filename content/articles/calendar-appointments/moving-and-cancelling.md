@@ -32,7 +32,7 @@ To leave without moving anything, click **Cancel** on the banner.
 
 A faded marker stays at the old time, **Moved to** and the new date; clicking it opens the visit. The moved block carries the **Moved before** icon. To make a visit longer or shorter, drag its bottom edge.
 
-The **Rescheduling Appointment** dialog can also show **Apply a scheduling policy fee to patient file**, when your clinic has a reschedule fee. It starts unticked: tick it only if you want to charge it, and it's added as an unpaid receipt. Fees and reasons are set up in [Scheduling policies and rooms](/articles/settings/scheduling-and-resources).
+The **Rescheduling Appointment** dialog can also show **Apply a scheduling policy fee to patient file**, when your clinic has a reschedule fee. It starts unticked: tick it only if you want to charge it, and it's added as an unpaid receipt. Fees and reasons are set up in **Settings › Scheduling › Changes & cancellations** ([Changes and cancellations](/articles/settings/scheduling-and-resources)).
 
 > **Good to know:** if the new time overlaps another visit or a block, QuiroFlow asks first (**That time is taken**: "Two at once is possible, but only on purpose."). Choose **Move it anyway** or **Choose another time**. If the new time falls outside the practitioner's hours, it asks too.
 

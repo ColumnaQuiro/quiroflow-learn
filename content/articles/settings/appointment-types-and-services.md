@@ -1,49 +1,59 @@
 ---
-title: Appointment types and services
-description: Create what gets booked -- duration, price, colour, stage, online booking, deposit and per-practitioner prices -- and the services you charge separately.
+title: Appointment types
+description: Create what gets booked -- duration, price, colour, which visit it is, online booking, deposit and per-practitioner prices.
 collection: settings
-order: 4
+order: 6
 ---
 
-An **appointment type** is what gets booked in your calendar: "First visit", "Adjustment", "Review", "Physiotherapy"… Each has its own duration, price, colour in the calendar and its own online booking rules. You manage them in **Settings → Appointment Types**.
+An **appointment type** is what gets booked in your calendar: "First visit", "Adjustment", "Review", "Physiotherapy"… Each has its duration, its price, its colour in the calendar and its own rules for online booking. You manage them in **Settings › Scheduling › Appointment Types**.
 
 You need the **Clinic and diary** permission.
 
+> **Good to know:** **services** (what you charge besides appointments: a report, an insole, a bandage) are no longer here but in **Settings › What you sell › Services**. See [Services](/articles/billing-payments/services).
+
+## The list
+
+The list shows each type with its **Name**, **Duration**, **Price** and whether it's **Online**. You can **search**, and drag a type to change its order: that's the order in the calendar and on online booking, and the first one is what's suggested when creating an appointment. Archived types are under **Archived**, with **Reactivate**.
+
 ## Creating an appointment type
 
-::help-video{clip="settings--new-type" caption="Creating an appointment type and choosing its stage"}
+::help-video{clip="settings--new-type" caption="Creating an appointment type and choosing its colour"}
 ::
 
 1. Click **New type**. **New appointment type** opens.
-2. Enter the **Name**, the **Duration (min)** (between 5 and 480) and the **Price (€)**.
-3. If you want to offer it on your booking page already, turn on **Bookable online from now**.
+2. Type the **Name**, the **Duration (min)** and the **Price (€)**.
+3. If you want to offer it on your booking page right away, switch on **Bookable online from now**.
 4. Click **Create and complete**. The type's page opens.
-5. Choose its **Colour in the calendar** and **Treatment stage**, and click **Save changes**.
 
 ## Each type's page
 
-Each type has sections: **The appointment type**, **Online booking**, **Per practitioner**, **Where it is used** and **Archive or delete**. A single **Save changes** saves everything.
+It has three tabs: **The type**, **Online booking** and **Per practitioner**. Unlike most of Settings, this page **doesn't save itself**: when you change something, an **Unsaved changes** bar appears at the bottom with **Save changes** (and **Discard**). In the header, the **⋯** menu (**Archive or delete**) has **Archive** and **Delete**.
 
-### The appointment type
+### The type
 
-- **Name**, **Duration** and **Price** (what's charged when the appointment is closed; 0 if nothing is charged).
-- **Colour in the calendar**.
-- **Treatment stage**: first visit, first visit with offer, report, review, maintenance, adjustment or other. It feeds the Statistics report: without a stage, these appointments aren't counted there, and the list reminds you with **No stage: not counted in Statistics**.
-- **Group class**: enter a number of places (between 2 and 200) to turn the type into a class. See [Calendar & appointments](/articles/calendar-appointments).
-- **Note for the team**: shown to the team when booking this type and on each visit (for example, "check finances"). Patients never see it.
-- **Only for patients under 18** and **Only for patients referred by a patient**: these are for the AI receptionist, which only offers these types in those cases. The booking page asks neither age nor who referred them, so don't turn them on for online booking.
+- **Name**, **Duration** (between 5 and 480 minutes) and **Price** (what's charged when the appointment is closed; 0 if it isn't charged).
+- **Concept on the factura**: what the invoice line says. Empty: the name. Applies to new invoices.
+- **Colour in the calendar**: a palette (or **Custom**) with a preview of how the appointment looks.
+- **Which visit it is**: **Not set**, **First visit**, **First visit (offer)**, **Report / exam findings**, **Revision / check-up**, **Maintenance**, **Adjustment** or **Other**. That's how Statistics, the AI receptionist and automations know which is the first visit, the report or an adjustment.
+- **Where it happens**: **At the clinic** or **Online (video call)**: the patient gets a link and joins the video call from their phone or computer; **Waiting room opens** a few minutes before the visit.
+- **Patients at a time**: how many patients fit with the same practitioner at the same time (between 1 and 50; empty: one).
+- **Group session**: set a number of places (between 2 and 200) to turn the type into a class or a talk. See [Group classes](/articles/calendar-appointments/group-classes).
+- **Only for patients under 18** and **Only for patients referred by a patient**: these are for the AI receptionist, which only offers these types in those cases. The booking page asks neither the age nor who referred them, so don't switch them on for online booking.
 
 ### Online booking
 
 ::help-video{clip="settings--type-online" caption="Opening a type to online booking for new patients only"}
 ::
 
-1. Turn on **Can be booked online**: the type appears on your booking page and in the patient app.
-2. Under **Who can book it**, choose **Everyone**, **New patients only** or **Existing patients only**. "New" means someone who has never had an appointment; it's checked by email and phone at booking.
-3. Turn on **The patient does not choose a practitioner** if you'd rather the first free one is assigned (useful for first visits).
-4. Under **How far ahead it can be booked**, set a maximum number of days, or leave it empty to use the clinic's (**Settings › Online booking**).
-5. **Payment when booking** takes a card payment at booking; **Deposit** says how much (leave it empty to charge the full price). It needs Stripe connected: see [Connecting Stripe](/articles/settings/connecting-stripe).
-6. Click **Save changes**.
+1. Switch on **Can be booked online**: the type appears on your booking page and in the patient app. Below you see its **Booking link** to copy (and **More options: where it goes, practitioner, language**).
+2. Write a **Description for patients** if you want to help them choose; it shows under the name. **In English and French** translates it for you (**See translations**).
+3. Under **Who can book it**, choose **Everyone**, **New patients only** or **Current patients only**. "New" are people who've never had an appointment; it's checked by email and phone when booking.
+4. Switch on **The patient does not choose a practitioner** if you'd rather the first free one is assigned (useful for first visits).
+5. Under **How far ahead**, set a maximum number of days, or leave empty to use the clinic's (**Settings › For your patients › Online Booking**).
+6. Under **When it is offered**, leave **At any free time** or choose **Only at set times** and add the ranges; the team can still book it at any time. With times set, you can give one practitioner different ones.
+7. **Times shown per day**: set a number (between 1 and 24) to show only that many slots, spread out; empty shows them all.
+8. **Payment when booking** charges by card when booking; under **Deposit** you set how much (if left empty, the full price is charged). It needs Stripe connected: see [Connecting Stripe](/articles/settings/connecting-stripe). You can **Release the time if it is not paid** after some hours, with a WhatsApp reminder first.
+9. Click **Save changes**.
 
 > **Good to know:** the deposit can't be more than the price. The rest is charged at the clinic.
 
@@ -52,31 +62,18 @@ Each type has sections: **The appointment type**, **Online booking**, **Per prac
 ::help-video{clip="settings--type-per-practitioner" caption="Giving a practitioner their own duration and price"}
 ::
 
-- **Who does it**: tick who does this type. Patients are only offered times with those people, on the booking page, through the API and by the AI receptionist. If nobody is ticked, everyone does it.
-- If someone takes longer or charges differently, fill in their **Duration (min)** and **Price (€)** in the table. Empty: they use the duration and price above. The calendar, online booking, the patient app and the API all use it.
+A table with **Practitioner**, **Duration**, **Price**, **At a time** and **Does it**:
 
-> **Good to know:** **Who does it** doesn't restrict you in the calendar: from there you can still book this type with anyone.
+- **Does it**: tick who does this type. Patients are only offered times with those people, on the booking page, in the app, through the API and by the AI receptionist. Someone has to do it.
+- If someone takes longer or charges differently, fill in their **Duration of…** and **Price of…** in the table. Empty: it uses the duration and price above. The calendar, online booking, the patient app and the API use them.
 
-### Where it is used
-
-Before changing or archiving a type, look here: how many appointments use it (and how many from today on), how many patients are waiting for a slot of this type on the waitlist, which automations filter by it and whether the AI receptionist offers it.
-
-## Ordering the types
-
-The list order is the order in the calendar and on online booking, and the first one is proposed when creating an appointment. Drag each type by its handle, or use the arrows to move it up or down.
+> **Good to know:** **Does it** doesn't limit you in the diary: from the calendar you can still book this type with anyone.
 
 ## Archiving or deleting a type
 
-- **Archive…**: it's no longer offered in the calendar, online booking or pickers, but stays on its appointments, in reports and in payments. Reactivate it from **Archived** in the list.
-- **Delete…**: only for a type no appointment has ever used. It's removed entirely with its per-practitioner prices.
+In the header's **⋯** menu:
 
-> **Good to know:** two active types can't share a name. To reactivate an archived type when another active one has its name, rename one of them first.
+- **Archive**: it stops being offered in the calendar, online booking and pickers, but stays on its appointments, in reports and in billing. You reactivate it from **Archived** in the list.
+- **Delete**: only for a type no appointment has used. It's removed entirely with its per-practitioner prices.
 
-## Services
-
-**Services** are what you charge for besides appointments: a clinical report, an insole, strapping… They're offered on quick receipts and when charging an appointment. They live in **Settings → Services & Products** and need the **Billing** permission.
-
-1. Type the name into **Add a service, e.g. Clinical report** and its **Price (€)**.
-2. Click **Add**.
-
-The pencil changes the name or price; a new price applies from now on and receipts already made keep theirs. A service that has been charged can be renamed but not deleted, so the income report keeps counting it. The page also reminds you which VAT rate your invoices are issued at. For stocked products, bonos and the rest of the catalogue, see [Billing & payments](/articles/billing-payments).
+> **Good to know:** two active types can't share a name. If you want to reactivate an archived one and another active type has its name, rename one of them first.

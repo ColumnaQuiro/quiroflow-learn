@@ -5,21 +5,23 @@ collection: billing-payments
 order: 5
 ---
 
-A membership is a plan the patient pays periodically, for example a "Mantenimiento mensual" at 49 € a month. Unlike a [bono](/articles/billing-payments/selling-a-package-bono), it has no number of sessions: it is paid every period while it is active. You create plans in **Settings › Memberships** and activate them from the patient's **Money** tab.
+A membership is a plan the patient pays periodically, for example a "Mantenimiento mensual" at 49 € a month. Unlike a [bono](/articles/billing-payments/selling-a-package-bono), it has no number of sessions: it is paid every period while it is active. You create plans in **Settings › What you sell › Memberships** and activate them from the patient's **Money** tab.
 
-You need the **Sell and edit bonos and memberships** permission to activate them for a patient.
+You need the **Sell and edit bonos and memberships** permission to activate them for a patient. To create and edit the plans in Settings, **Open Settings** and **Billing**.
 
 ## Creating a plan
 
 ::help-video{clip="billing--membership-plan" caption="Creating a monthly membership plan"}
 ::
 
-1. Go to **Settings › Memberships**.
-2. Click **New plan**.
-3. Enter the **Name**, the **Price (€)** and, under **Every**, how often it is paid: **Week**, **Month**, **3 months**, **6 months** or **Year**.
+1. Go to **Settings › What you sell › Memberships** and click **New plan**.
+2. In the panel, enter the **Name** (for example "Mantenimiento mensual") and the **Price**.
+3. Under **Charged every**, choose how often it is paid: **Week**, **Month**, **3 months**, **6 months** or **Year**.
 4. Click **Create plan**.
 
-At the top you'll see **Active members** and **Recurring each month**. To retire a plan, open it and click **Stop offering**.
+The plan is created with the panel still open and, from there, **it saves itself**: each change is saved when you leave the field. The list shows each plan with its price and period ("49,00 € / month"). How many members each plan has and what memberships bring in each month are in **Reports › Memberships**, not on this page.
+
+To retire a plan, open it, click **⋯** and choose **Stop offering**.
 
 > **Good to know:** changing or removing a plan only affects patients who sign up from now on. Those who already have it keep their price until you end it on their record.
 

@@ -7,19 +7,19 @@ order: 8
 
 With gift vouchers, anyone can buy an amount, a service or a bono on your public page to give to someone else. They're paid by card through your Stripe and arrive by email with a code. The person who receives it redeems it when booking online or at the clinic, from their **Money** tab.
 
-To sell them online you need Stripe connected under **Settings › Payments** ([Payment methods and Stripe](/articles/settings/connecting-stripe)). If it isn't, the page says "Connect Stripe in Settings › Payments to sell them online."
+To sell them online you need Stripe connected: it is connected in **Settings › Connections › Integrations**, and **Settings › Payments & invoices › Payments** shows its status ([Payment methods and Stripe](/articles/settings/connecting-stripe)). If it isn't connected, the gift vouchers page tells you ("Connect Stripe to sell them online: they are paid by card.") with a **Connect Stripe** button.
 
 ## Setting up gift vouchers
 
-::help-video{clip="billing--gift-settings" caption="Turning on online gift vouchers and choosing what is sold"}
+::help-video{clip="billing--gift-settings" caption="Opening online gift voucher sales and choosing what is sold"}
 ::
 
-1. Go to **Settings › Gift vouchers**.
-2. Turn on **Sell gift vouchers online**. Below it you'll see **Your page:** with the link you can share.
-3. Under **Amounts**, add the amounts people can give (enter one under **Amount in euros** and click **Add**). Optionally, tick **Allow another amount (20 to 300 €)**.
-4. Under **Services and bonos**, tick the appointment types and bonos that can be given.
-5. Under **Valid for**, choose how many months it lasts (6, 12, 18 or 24).
-6. Click **Save**.
+The **Settings › What you sell › Gift vouchers** page has two tabs, **Settings** and **Sold**. At the top you see the link to your gift page, with buttons to **Copy the link** and **Open the gift page**. Every change on **Settings** saves itself: you see "Saved" at the bottom.
+
+1. On **Settings**, the status box says **Online sales closed** or **Online sales open**. Click **Enable** to open it (and **Close** to close it). With Stripe not connected, you see **Connect Stripe** instead of **Enable**.
+2. Under **Amounts**, add the amounts that can be given: type one next to **Add an amount** and click **Add**; ✕ removes one. With **Another amount** turned on, the buyer can choose a free amount from 20 to 300 €.
+3. Under **Services and bonos**, turn on the appointment types and bonos that can be given. Six are shown; click **See all N** to see them all. An appointment type with no price can't be given.
+4. Under **Validity**, choose in **Expires after** how many months it lasts (6, 12, 18 or 24).
 
 When redeemed, an amount or a service becomes credit on the patient's account (a service, for its price), and a bono becomes that bono.
 
@@ -38,7 +38,10 @@ When done they see a confirmation, and the voucher is sent on the chosen date. T
 
 ## Seeing the vouchers sold
 
-In **Settings › Gift vouchers**, under **Sold**, each voucher is listed with its **Code**, what it is, **For**, **From** and its **Status**: **Not redeemed**, **Redeemed**, **Expired**, **Not sent yet** or the date it will go out. Click **Resend** if someone didn't receive it, or **Send now** to skip the scheduled date.
+::help-video{clip="settings--gift-sold" caption="The Sold tab of the gift vouchers"}
+::
+
+On the **Sold** tab (with the number in brackets) each voucher is listed with its **Code**, which **Gift** it is (an amount, or the service or bono), **For**, **From** and its **Status**: **Redeemed …**, **Expired**, **Goes out …** (or **Not sent yet**) and **Not redeemed · expires …**. Only people who can see payments see this tab. If someone didn't receive it, click the **Resend** icon; if it was still scheduled, **Send now** sends it without waiting for the date.
 
 ## Redeeming a gift voucher at the clinic
 

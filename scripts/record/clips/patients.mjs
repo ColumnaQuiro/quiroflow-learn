@@ -410,45 +410,21 @@ const clips = [
     },
   },
   {
-    id: 'patients--doc-template',
-    path: '/settings/docs',
-    ready: 'text=Nueva plantilla',
-    async prepare() {
-      await q(db.from('doc_templates').delete().eq('account_id', await accountId()).in('title', ['Consentimiento de punción seca', 'Plantilla sin títuloConsentimiento de punción seca']))
-    },
-    async run(h) {
-      const p = h.page
-      await h.click(p.getByRole('button', { name: 'Nueva plantilla' }), { after: 900 })
-      const title = p.getByPlaceholder('Plantilla sin título').or(p.getByLabel('Nombre')).first()
-      await title.fill('')
-      await h.type(title, 'Consentimiento de punción seca')
-      await h.select(p.getByLabel('Categoría'), { label: 'Consentimiento' })
-      await h.type(p.getByLabel('Válido durante (meses)'), '12')
-      await h.click(p.getByRole('button', { name: 'Añadir bloque' }).last())
-      await h.click(p.getByRole('menuitem', { name: 'Texto' }).or(p.getByRole('button', { name: 'Texto', exact: true })).first())
-      await h.type(p.getByPlaceholder('Contenido de texto…').last(), 'Me han explicado en qué consiste la punción seca y sus posibles molestias.', { delay: 25 })
-      await h.click(p.getByRole('button', { name: 'Añadir bloque' }).last())
-      await h.click(p.getByRole('menuitem', { name: 'Firma' }).or(p.getByRole('button', { name: 'Firma', exact: true })).first())
-      await h.click(p.getByRole('button', { name: 'Guardar', exact: true }).first(), { after: 1400 })
-      await h.moveAway()
-    },
-  },
-  {
     id: 'patients--letter',
     path: '/patients',
-    ready: 'text=Nuevo paciente',
+    ready: 'text=Todos los pacientes',
     async prepare(h) {
       const id = await patientId('Marta', 'Gil Herrero')
       await q(db.from('patient_letters').delete().eq('patient_id', id))
       await h.page.goto(new URL(`/patients/${id}?tab=attachments`, h.page.url()).toString(), { waitUntil: 'networkidle' })
-      await h.page.getByRole('button', { name: 'Nueva carta' }).waitFor()
-      await h.page.getByRole('button', { name: 'Nueva carta' }).scrollIntoViewIfNeeded()
+      await h.page.locator('[data-cy="letter-new"]').waitFor()
+      await h.page.locator('[data-cy="letter-new"]').scrollIntoViewIfNeeded()
     },
     async run(h) {
-      await h.click(h.page.getByRole('button', { name: 'Nueva carta' }))
+      await h.click(h.page.locator('[data-cy="letter-new"]'))
       await h.click(h.page.getByText('Informe para su médico', { exact: true }).last(), { after: 1600 })
       await h.scroll(250)
-      await h.click(h.page.getByRole('button', { name: 'Guardar carta' }), { after: 1400 })
+      await h.click(h.page.getByRole('button', { name: 'Guardar informe' }), { after: 1400 })
       await h.moveAway()
     },
   },
@@ -667,31 +643,6 @@ const clips = [
     },
   },
   {
-    id: 'clinical--exercise-library',
-    path: '/settings/exercises',
-    ready: 'text=Catálogo de QuiroFlow',
-    async prepare(h) {
-      // Take the shoulder programme back out of the library, if an earlier take added it.
-      const acc = await accountId()
-      await q(db.from('exercise_programs').delete().eq('account_id', acc).eq('name', 'Movilidad de hombro'))
-      const slugs = ['pendulum', 'cross-body-stretch', 'shoulder-external-rotation', 'wall-angels', 'scapular-retraction']
-      const ex = await q(db.from('exercises').select('id').eq('account_id', acc).in('starter_key', slugs))
-      for (const e of ex) {
-        const used = await q(db.from('patient_exercises').select('id').eq('exercise_id', e.id).limit(1))
-        const inProgram = await q(db.from('exercise_program_items').select('id').eq('exercise_id', e.id).limit(1))
-        if (!used.length && !inProgram.length) await q(db.from('exercises').delete().eq('id', e.id))
-      }
-      await h.page.reload({ waitUntil: 'networkidle' })
-      await h.page.getByText('Catálogo de QuiroFlow').scrollIntoViewIfNeeded()
-    },
-    async run(h) {
-      const card = h.page.locator('li, article, div').filter({ hasText: 'Movilidad de hombro' }).filter({ has: h.page.getByRole('button', { name: 'Añadir programa' }) }).last()
-      await card.scrollIntoViewIfNeeded()
-      await h.click(card.getByRole('button', { name: 'Añadir programa' }), { after: 2000 })
-      await h.moveAway()
-    },
-  },
-  {
     id: 'clinical--exercise-assign',
     path: '/patients',
     ready: 'text=Nuevo paciente',
@@ -707,28 +658,6 @@ const clips = [
       await h.click(h.page.locator('[data-cy=exercise-group]').filter({ hasText: 'Lumbalgia básica' }).first(), { after: 1200 })
       await h.scroll(250)
       await h.click(h.page.getByRole('button', { name: /^Asignar \d+$/ }), { after: 1600 })
-      await h.moveAway()
-    },
-  },
-  {
-    id: 'clinical--education-library',
-    path: '/settings/education',
-    ready: 'text=Nueva lectura',
-    async prepare(h) {
-      // Two starter readings, never sent, taken back out so "Añadir las 2" shows.
-      const acc = await accountId()
-      const rows = await q(db.from('learn_articles').select('id').eq('account_id', acc).in('starter_key', ['frio-o-calor', 'levantar-peso']))
-      for (const r of rows) {
-        const sent = await q(db.from('learn_sends').select('id').eq('article_id', r.id).limit(1))
-        if (!sent.length) await q(db.from('learn_articles').delete().eq('id', r.id))
-      }
-      await h.page.reload({ waitUntil: 'networkidle' })
-      await h.page.getByRole('button', { name: /^Añadir las \d+$/ }).waitFor()
-    },
-    async run(h) {
-      await h.hover(h.page.getByText(/Empieza con \d+ lecturas de QuiroFlow/))
-      await h.click(h.page.getByRole('button', { name: /^Añadir las \d+$/ }), { after: 1600 })
-      await h.scroll(350)
       await h.moveAway()
     },
   },
@@ -752,33 +681,6 @@ const clips = [
   },
 
   // ---------------------------------------------------------------- patient app & portal
-  {
-    id: 'portal--app-settings',
-    path: '/settings/app',
-    ready: 'text=Compartir la app',
-    async run(h) {
-      await h.hover(h.page.getByText('Código de la clínica'))
-      await h.click(h.page.getByRole('button', { name: 'Copiar código' }), { after: 900 })
-      await h.scroll(400)
-      await h.hover(h.page.getByText('Qué pueden hacer los pacientes'))
-      await h.scroll(300)
-      await h.moveAway()
-    },
-  },
-  {
-    id: 'portal--app-announcement',
-    path: '/settings/app',
-    ready: 'text=Enviar un aviso',
-    async prepare(h) {
-      await h.page.getByText('Enviar un aviso').scrollIntoViewIfNeeded()
-    },
-    async run(h) {
-      await h.type(h.page.getByPlaceholder('Tu título').or(h.page.getByLabel('Título')).first(), 'Cerrado el lunes 8 por festivo')
-      await h.type(h.page.getByLabel('Mensaje').first(), 'El lunes 8 la clínica estará cerrada. Si tenías cita, te escribimos para cambiarla.', { delay: 30 })
-      await h.pause(600)
-      await h.hover(h.page.getByRole('button', { name: /^Enviar a \d+ paciente/ }))
-    },
-  },
   {
     id: 'portal--login',
     path: '/portal/login',

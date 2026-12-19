@@ -1,36 +1,43 @@
 ---
 title: Saved replies
-description: Write the answers you repeat most (opening hours, prices, how to find you) once, and the team inserts them in the Inbox with a click.
+description: Prepare once the answers you repeat most (opening hours, prices, directions) and the team inserts them in the Inbox with one click.
 collection: communications
 order: 5
 ---
 
-**Saved replies** are answers the team inserts in the Inbox instead of retyping them: opening hours, prices, how to find you, what the first visit includes. They are shared: one person creates them and the whole team sees and uses them.
+**Saved replies** are texts the team inserts in the Inbox instead of retyping them each time: opening hours, prices, directions, what a first visit includes. They are shared: the ones one person creates are seen and used by the whole team.
 
-They're written in **Settings › Communication › Saved Replies**. You need the **Open Settings** and **Communication and Growth** permissions; to use them, the **Inbox** permission is enough.
+They are prepared in **Settings › Communication › Saved replies**. You need the **Access Settings** and **Communication & Growth** permissions; using them only needs the **Inbox** permission.
 
-## Creating a reply
+## The list
 
-::help-video{clip="comms--saved-reply-create" caption="Creating a saved reply"}
+Each reply is a row: its name and, in grey, the start of its text. Click a row to open it in a panel on the right. When there are more than five, a search box appears («Search N replies») that filters by name or text.
+
+## Create a reply
+
+::help-video{clip="comms--saved-reply-create" caption="Create a saved reply"}
 ::
 
-1. Go to **Settings › Communication › Saved Replies**.
-2. Click **New reply**.
-3. Type a short **Name** for it (for example "Horario").
-4. Type the **Message**. Below it you see how it will look **In the Inbox**.
-5. Click **Save**.
+1. Go to **Settings › Communication › Saved replies**.
+2. Click **New reply**. The panel opens with a reply called «Untitled reply», its name already selected.
+3. Type the **Name**, short, that identifies it (for example, «Opening hours»).
+4. Type the **Message**. Below you see **How it looks in the Inbox**.
 
-To change one, open it in the list, edit it and click **Save**. To remove it, click **Delete** and confirm with **Delete reply**: it disappears from the Inbox for the whole team, and messages already sent with it are not affected.
+There is no save button: the reply saves itself a moment after you stop typing, and also when you close the panel or open another reply. You will see «Saved». If a save fails, the panel stays open with what you wrote.
 
-## Using it in the Inbox
+## Change or delete a reply
+
+Open the reply from the list, edit it and that is it. To remove it, click **Delete reply** at the foot of the panel and confirm with **Delete reply**: it disappears from the Inbox for the whole team, and messages already sent with it do not change.
+
+## Use it in the Inbox
 
 1. Open the conversation.
 2. Click the **Saved replies** icon next to the reply box.
-3. Pick the reply: its text goes into the box and you can adjust it (to add the patient's name, say).
+3. Choose the reply: its text goes into the box and you can tweak it (for example, to add the patient's name).
 4. Click **Send**.
 
-There's a clip of this in [The Inbox](/articles/communications/the-shared-inbox).
+You can watch it on video in [The shared inbox](/articles/communications/the-shared-inbox).
 
-> **Good to know:** a saved reply is free text, so on WhatsApp it can only be sent within 24 hours of the patient's last message. Outside that window you need a template.
+> **Good to know:** a saved reply is free text, so on WhatsApp it can only be sent within 24 hours of the patient's last message. After that you have to use a template.
 
-> **Good to know:** saved replies don't fill in details on their own (name, date). For a personalised automatic message, use [automations](/articles/communications/automations).
+> **Good to know:** saved replies do not fill in details (name, date) by themselves. If you want a personalised automatic message, use [automations](/articles/communications/automations).

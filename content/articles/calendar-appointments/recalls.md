@@ -48,13 +48,26 @@ Tick several rows (or **Select all**) and a bar appears with:
 
 ## Who follows up
 
-Each patient on the list can have one person in charge of them. Change it on the row itself. For newcomers, go to **Settings › Communication › Recalls** and choose under **Who follows up new recalls**:
+Each patient on the list can have one person in charge of them. Change it on the row itself. For newcomers, the setting is in **Settings › Acquisition › Recalls** (the page has the same name as the side menu, **Recalls**).
 
-- **Their practitioner**;
-- **Nobody**: "They wait unassigned, and whoever takes one picks it up.";
-- **One person**: "Everyone new goes to the same person, say reception."
+::help-video{clip="settings--recalls" caption="Assign newcomers to one person and add a reason for stopping care"}
+::
 
-Assigning by hand on the list always wins over this setting. On the same page, **Reasons for stopping care** is the list of reasons offered when you dismiss someone (for example "Pregnancy"); you can add, rename, reorder and delete them, and **Reports › Retention** counts them.
+Under **Who follows up new recalls**, choose:
+
+- **Their practitioner**: the patient's usual one; those without one stay unassigned;
+- **Nobody**: they wait unassigned, and whoever takes one assigns it to themselves;
+- **One person**: everyone new goes to the same person, say reception. **Person** appears so you can choose them.
+
+It saves itself. Assigning by hand on the list always wins over this setting.
+
+## Reasons for stopping care
+
+On the same page, **Reasons for stopping care** is the list of reasons offered when you dismiss someone in Recalls or on their record (for example, «Moved away»). **Reports › Retention** counts them. Record them only when the patient has told you.
+
+- **New reason** adds one at the end of the list (for example, «Pregnancy»); press Enter or the tick to save it.
+- **Drag** each row's handle to change the order: it is the order in which they are offered.
+- The pencil **renames** a reason and the bin **deletes** it. Patients already recorded with it stay in the reports, as «No reason», and it stops being offered from then on.
 
 ## Good to know
 
@@ -62,6 +75,6 @@ Assigning by hand on the list always wins over this setting. On the same page, *
 
 > **Good to know:** the list doesn't show an exact total, only how many are shown ("N shown").
 
-> **Good to know:** Recalls shows for people with the **Recalls, waitlist and plan alerts** permission. The recall settings need the communications configuration permission.
+> **Good to know:** Recalls shows for people with the **Recalls, waitlist and plan alerts** permission. The Recalls settings (Settings › Acquisition) need the communications configuration permission.
 
 Patients whose care plan has fallen behind have their own list, **Care Plan Alerts**: see [Care plans](/articles/clinical/care-plans). Appointment reminders (the message sent before each visit) are something else: see [Confirmations and reminders](/articles/communications/confirmations-and-reminders).

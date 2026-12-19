@@ -41,4 +41,4 @@ La conversación sigue a la vista en la [Bandeja de entrada](/es/articles/commun
 
 ## Contactos que vienen de anuncios
 
-Quien rellena un formulario de tus anuncios de Facebook o Instagram queda con consentimiento si el propio formulario lo pide, o si activas en **Ajustes › Leads** que enviar el formulario cuente como consentimiento (solo si el texto de privacidad de tu formulario lo dice). Consulta [Ajustes de leads y anuncios de Facebook](/es/articles/growth/lead-settings).
+Quien rellena un formulario de tus anuncios de Facebook o Instagram queda con consentimiento si el propio formulario lo pide, o si activas, en el panel **Formularios de Meta** de **Ajustes › Conexiones › Integraciones**, que enviar el formulario cuente como consentimiento (solo si el texto de privacidad de tu formulario lo dice). Consulta [Ajustes de leads y anuncios de Facebook](/es/articles/growth/lead-settings).

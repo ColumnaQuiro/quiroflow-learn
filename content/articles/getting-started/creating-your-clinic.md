@@ -43,7 +43,7 @@ On **Set up your practice** you fill in the basics:
 6. **Phone numbers are mostly from**: the country QuiroFlow assumes when a phone number has no country code. It is filled in from your browser; change it if it isn't yours.
 7. Click **Create practice**.
 
-> **Good to know:** your answer to **Do you see patients yourself?** decides whether you appear in the calendar and take a practitioner seat. You can change it later in **Settings → Team**, on your own page (**Sees patients**). See [Managing team members](/articles/team-roles/managing-team-members).
+> **Good to know:** your answer to **Do you see patients yourself?** decides whether you appear in the calendar and take a practitioner seat. You can change it later in **Settings › Clinic › Team**, on your own page, **Schedule** tab (**Sees patients**). See [Managing team members](/articles/team-roles/managing-team-members).
 
 > **Good to know:** going back from step 3 edits the practice you already created; it doesn't make a second one. The button then reads **Save and continue**. Renaming here doesn't change your booking page address.
 
@@ -56,7 +56,7 @@ On **Make QuiroFlow yours**:
 
 1. **Appearance**: **Light**, **Dark** or **System** (follows your computer).
 2. **Language**: **English** or **Español**. It's the language you'll see QuiroFlow in, and also the language of your messages to patients, such as reminders.
-3. Click **Continue**. You can change both whenever you like: appearance with the **Appearance** button in the top bar, language in **Account Settings**.
+3. Click **Continue**. You can change both whenever you like: appearance with the **Appearance** button in the top bar, language in **Account settings**.
 
 ## Step 4: all set
 

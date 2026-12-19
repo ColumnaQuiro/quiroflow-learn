@@ -48,13 +48,26 @@ Marca las casillas de varias filas (o **Seleccionar todos**) y aparece una barra
 
 ## Quién hace el seguimiento
 
-Cada paciente de la lista puede tener asignada una persona que se encarga de él. Se cambia en la propia fila. Para los que entran nuevos, en **Ajustes › Comunicación › Recordatorios**, elige en **Quién hace el seguimiento de los nuevos**:
+Cada paciente de la lista puede tener asignada una persona que se encarga de él. Se cambia en la propia fila. Para los que entran nuevos, el ajuste está en **Ajustes › Captación › Recuperaciones** (la página tiene el mismo nombre que el menú lateral, **Recuperaciones**).
 
-- **Su profesional**;
-- **Nadie**: "Esperan sin asignar y quien coge uno se lo asigna.";
-- **Una persona**: "Todos los nuevos van a la misma persona, por ejemplo recepción."
+::help-video{clip="settings--recalls" caption="Asignar los nuevos a una persona y añadir un motivo de baja"}
+::
 
-Asignar a mano en la lista siempre manda sobre este ajuste. En la misma página, **Motivos de baja** es la lista de motivos que se ofrecen al descartar (por ejemplo "Embarazo"); puedes añadirlos, renombrarlos, ordenarlos y borrarlos, e **Informes › Retención** los cuenta.
+En **Quién sigue a los nuevos**, elige:
+
+- **Su profesional**: el habitual del paciente; los que no tienen quedan sin asignar;
+- **Nadie**: esperan sin asignar y quien coge uno se lo asigna;
+- **Una persona**: todos los nuevos van a la misma persona, por ejemplo recepción. Aparece **Persona** para elegirla.
+
+Se guarda solo. Asignar a mano en la lista siempre manda sobre este ajuste.
+
+## Motivos de baja
+
+En la misma página, **Motivos de baja** es la lista de motivos que se ofrecen al descartar a alguien en Recuperaciones o en su ficha (por ejemplo, «Se mudó»). **Informes › Retención** los cuenta. Regístralos solo cuando el paciente te lo haya dicho.
+
+- **Nuevo motivo** añade uno al final de la lista (por ejemplo, «Embarazo»); pulsa Intro o la marca para guardarlo.
+- **Arrastra** el asa de cada fila para cambiar el orden: es el orden en que se ofrecen.
+- El lápiz **renombra** un motivo y la papelera lo **elimina**. Los pacientes que ya se registraron con él siguen en los informes, como «Sin motivo», y deja de ofrecerse a partir de ese momento.
 
 ## Ten en cuenta
 
@@ -62,6 +75,6 @@ Asignar a mano en la lista siempre manda sobre este ajuste. En la misma página,
 
 > **Ten en cuenta:** la lista no muestra un total exacto, sino cuántos se están mostrando ("N mostrados").
 
-> **Ten en cuenta:** Recordatorios aparece a quien tiene el permiso **Recordatorios, lista de espera y alertas de plan**. Los ajustes de recordatorios necesitan el permiso de configuración de comunicaciones.
+> **Ten en cuenta:** Recordatorios aparece a quien tiene el permiso **Recordatorios, lista de espera y alertas de plan**. Los ajustes de Recuperaciones (Ajustes › Captación) necesitan el permiso de configuración de comunicaciones.
 
 Los pacientes con un plan de cuidados que se ha retrasado tienen su propia lista, **Alertas de plan**: consulta [Planes de cuidados](/es/articles/clinical/care-plans). Los recordatorios de cita (el mensaje que se envía antes de cada visita) son otra cosa: consulta [Confirmaciones y recordatorios](/es/articles/communications/confirmations-and-reminders).

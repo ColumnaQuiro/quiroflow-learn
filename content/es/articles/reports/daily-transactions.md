@@ -34,7 +34,7 @@ Lo que **no es dinero que entra** se lista en la tabla pero no se suma:
 - **Recibo**: el número del recibo que paga. Un guion (—) significa que el cobro no paga ningún recibo concreto, como la venta de un bono o dinero a cuenta.
 - **Concepto**: para qué era el dinero: **Visita**, **Bono**, **Membresía** o **A cuenta**. Ayuda a distinguir dos cobros iguales del mismo paciente: ¿es un cobro doble o una visita más un pago adelantado?
 - **Profesional**: el de la visita; si no hay visita, el profesional asignado al paciente; si no tiene, **Sin asignar**. Es la misma regla que [Ingresos y pagos](/es/articles/reports/income-and-payments).
-- **Método**: cómo se cobró, con los nombres de Ajustes › Pagos.
+- **Método**: cómo se cobró, con los nombres de Ajustes › Cobros y facturas › Pagos.
 
 > **Ten en cuenta:** el día va de las 00:00 a las 23:59 del día elegido, según la hora a la que se registró el cobro. Un pago registrado al día siguiente sale en el día siguiente, aunque la visita fuera la víspera.
 

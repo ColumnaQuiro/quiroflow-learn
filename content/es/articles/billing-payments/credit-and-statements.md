@@ -52,7 +52,7 @@ Condonar salda un recibo sin cobrarlo: útil para una deuda pequeña que decides
 1. En **Libro de cuenta**, en la fila del recibo, abre su menú y pulsa **Condonar** (indica el importe, por ejemplo **Condonar 5,00 €**).
 2. Confirma: «Esto salda el recibo sin cobrar el pago».
 
-No entra dinero ni se emite factura. En el turno de caja y en **Ajustes › Pagos** este movimiento aparece como **Baja contable**.
+No entra dinero ni se emite factura. En el turno de caja y en los informes de pagos este movimiento aparece como **Baja contable**.
 
 Necesitas el permiso **Corregir cobros ya hechos** en la opción **Siempre**.
 

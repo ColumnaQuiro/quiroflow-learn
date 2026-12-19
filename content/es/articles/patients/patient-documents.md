@@ -1,11 +1,11 @@
 ---
-title: Formularios, consentimientos y cartas
-description: Envía formularios para que el paciente los rellene y firme desde su móvil, crea tus plantillas y escribe cartas como informes para su médico.
+title: Formularios, consentimientos e informes
+description: Envía formularios para que el paciente los rellene y firme desde su móvil, crea tus plantillas y escribe informes clínicos como un informe para su médico.
 collection: patients
 order: 8
 ---
 
-En la pestaña **Adjuntos** de la ficha hay tres apartados, uno debajo de otro: **Documentos** (los formularios que el paciente rellena y firma: consentimiento informado, protección de datos, anamnesis…), **Cartas** (lo que escribe la clínica: un informe para su médico, un justificante de tratamiento) y **Archivos** (lo que subís vosotros; consulta [Archivos y fotos del paciente](/es/articles/patients/patient-files)).
+En la pestaña **Adjuntos** de la ficha hay tres apartados, uno debajo de otro: **Documentos** (los formularios que el paciente rellena y firma: consentimiento informado, protección de datos, anamnesis…), **Informes clínicos** (lo que escribe la clínica: un informe para su médico, un justificante de tratamiento) y **Archivos** (lo que subís vosotros; consulta [Archivos y fotos del paciente](/es/articles/patients/patient-files)).
 
 Los formularios se preparan una vez como plantilla y luego se envían a cada paciente con un enlace. El paciente los rellena y firma en su propio móvil, sin cuenta ni contraseña.
 
@@ -52,37 +52,51 @@ Para eliminar un formulario necesitas el permiso **Eliminar documentos**.
 
 ## Crear las plantillas
 
-Las plantillas están en **Ajustes › Documentos** (necesitas el permiso **Comunicación y Growth**).
+Las plantillas están en **Ajustes › Contenido clínico › Documentos** (necesitas el permiso **Comunicación y Growth**). La tabla lista cada plantilla con su **Nombre**, **Categoría**, cuándo **Caduca** y sus **Idiomas**; en cada fila puedes **Editar**, **Duplicar** o **Eliminar**. **Crear con IA** te prepara un borrador (se abre sin guardar y hay que leerlo entero, sobre todo cualquier texto legal, antes de guardarlo o enviarlo).
 
 ::help-video{clip="patients--doc-template" caption="Crear una plantilla de consentimiento"}
 ::
 
-1. Pulsa **Nueva plantilla** y ponle un **Nombre**.
+1. Pulsa **Nueva plantilla** (se abre el editor a pantalla completa) y ponle un **Nombre**.
 2. Elige una **Categoría**: **Ninguna**, **Protección de datos** o **Consentimiento**. Con categoría, **Informes** puede listar a los pacientes a los que aún les falta ese formulario.
-3. Si el consentimiento caduca, pon **Válido durante (meses)**. Las copias firmadas a punto de caducar salen en **Ajustes › Privacidad**.
-4. Añade el contenido con **Añadir bloque**: **Título**, **Texto**, **Respuesta corta**, **Respuesta larga**, **Casilla de verificación**, **Opciones**, **Escala numérica**, **Valoración**, **Fecha**, **Firma** e **Imagen para dibujar** (sube un diagrama, como un esquema corporal, para que el paciente marque dónde le duele).
+3. Si el consentimiento caduca, pon **Válido durante (meses)**. Las copias firmadas a punto de caducar salen en **Ajustes › Datos y seguridad › Privacidad**.
+4. Añade el contenido con **Añadir campo**: **Título**, **Texto**, **Respuesta corta**, **Respuesta larga**, **Casilla de verificación**, **Opciones**, **Escala numérica**, **Valoración**, **Fecha**, **Firma** e **Imagen para dibujar** (sube un diagrama, como un esquema corporal, para que el paciente marque dónde le duele).
 5. En cada pregunta puedes marcar **Obligatorio** y, con **Vincular a**, enlazarla a un dato de la ficha. Con **Insertar campo** metes datos del paciente en el texto (su nombre, la fecha…).
-6. Pulsa **Guardar**.
+6. Pulsa **Guardar**. A la derecha, **Como lo ve el paciente** te enseña el resultado mientras lo montas.
 
-En **Otros idiomas** puedes añadir una versión en otro idioma: cada paciente recibe la versión de su idioma preferido. Traduce los textos, pero mantén las mismas preguntas.
+Arriba del editor, junto a **Español original**, **+ Añadir idioma** crea una versión en otro idioma: cada paciente recibe el formulario en el idioma de su ficha si está traducido, y en español si no. Las preguntas que añades llegan a todos los idiomas; tradúcelas en su pestaña.
 
 > **Ten en cuenta:** editar una plantilla solo cambia lo que se envíe a partir de ahora; los formularios ya enviados conservan sus preguntas. Eliminar una plantilla no borra los ya enviados, pero **Informes** deja de contarlos en su categoría.
 
-## Cartas: informes y justificantes
+## Informes clínicos: informes y justificantes
 
-Las cartas son documentos que escribe la clínica para el paciente o para otro profesional: un informe para su médico, un certificado de tratamiento.
+Los informes clínicos son documentos que escribe la clínica para el paciente o para otro profesional: un informe para su médico, un certificado de tratamiento.
 
-::help-video{clip="patients--letter" caption="Escribir una carta desde una plantilla"}
+::help-video{clip="patients--letter" caption="Escribir un informe clínico desde una plantilla"}
 ::
 
-1. En la ficha, abre **Adjuntos** y, en el apartado **Cartas**, pulsa **Nueva carta**.
-2. Elige **Desde plantilla** › la plantilla, o **Carta en blanco**.
+1. En la ficha, abre **Adjuntos** y, en el apartado **Informes clínicos**, pulsa **Nuevo informe**.
+2. Elige **Desde plantilla** › la plantilla, o **Informe en blanco**.
 3. Revisa el **Título** y el texto, que ya viene con los datos del paciente. Deja marcado **Imprimir el logotipo de la clínica** si quieres el logo.
-4. Pulsa **Guardar carta**.
+4. Pulsa **Guardar informe**.
 5. Usa **Descargar** (PDF) o **Imprimir**.
 
-El nombre, el NIF y la dirección de la clínica encabezan cada carta, tomados de **Ajustes › Clínicas**. Las plantillas de cartas se crean en **Ajustes › Cartas** con **Nueva plantilla**: **Nombre**, **Membrete** y **Texto de la plantilla**, donde puedes insertar datos del paciente.
+El nombre, el NIF y la dirección de la clínica encabezan cada informe, tomados de **Ajustes › Clínica › Clínicas**. Las plantillas se crean en **Ajustes › Contenido clínico › Informes clínicos**; consulta [Plantillas de informe clínico](#plantillas-de-informe-clinico) más abajo.
 
-> **Ten en cuenta:** si la plantilla incluye el motivo de consulta o el diagnóstico y quien escribe la carta no puede ver notas clínicas, esos datos se dejan en blanco y QuiroFlow lo avisa.
+> **Ten en cuenta:** si la plantilla incluye el motivo de consulta o el diagnóstico y quien escribe el informe no puede ver notas clínicas, esos datos se dejan en blanco y QuiroFlow lo avisa.
 
-Eliminar una carta la quita de la ficha; las copias ya impresas o enviadas no cambian.
+Eliminar un informe la quita de la ficha; las copias ya impresas o enviadas no cambian.
+
+## Plantillas de informe clínico
+
+::help-video{clip="settings--clinical-report-template" caption="Crear una plantilla de informe clínico con un dato del paciente"}
+::
+
+En **Ajustes › Contenido clínico › Informes clínicos** (permiso **Comunicación y Growth**), la tabla muestra cada plantilla con su **Nombre**, si lleva **Logotipo** (Sí o No) y cuándo fue **Editada**. En cada fila puedes **Editar**, **Duplicar** o **Eliminar**; los informes ya escritos con una plantilla eliminada se quedan en la ficha de cada paciente.
+
+1. Pulsa **Nueva plantilla**. Se abre un editor a pantalla completa.
+2. Escribe el **Nombre**.
+3. **Imprimir el logotipo** decide si el informe lleva el logo de la clínica.
+4. En **Texto de la plantilla** escribe el texto, con negrita, cursiva, subrayado y listas. **Insertar un dato** mete datos del paciente (su nombre, la fecha…) que se rellenan solos al escribir el informe.
+5. A la derecha, **Vista previa con un paciente de ejemplo** te enseña cómo sale, con el nombre, el NIF y la dirección de la clínica arriba.
+6. Pulsa **Guardar** (verás **Guardado**). Si sales con cambios sin guardar, te lo pregunta.

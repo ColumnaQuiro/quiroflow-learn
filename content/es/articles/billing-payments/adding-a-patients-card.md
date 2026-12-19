@@ -5,7 +5,7 @@ collection: billing-payments
 order: 6
 ---
 
-Con Stripe conectado, un paciente puede dejar su tarjeta guardada y QuiroFlow la cobra sola en las fechas que marques: los plazos de un bono o cada periodo de una membresía. Los pacientes también pueden pagar online un recibo pendiente. Todo esto necesita que hayas conectado Stripe en **Ajustes › Pagos** ([Métodos de pago y Stripe](/es/articles/settings/connecting-stripe)). Los pagos en efectivo, con tarjeta en tu datáfono o con saldo a favor funcionan sin Stripe.
+Con Stripe conectado, un paciente puede dejar su tarjeta guardada y QuiroFlow la cobra sola en las fechas que marques: los plazos de un bono o cada periodo de una membresía. Los pacientes también pueden pagar online un recibo pendiente. Todo esto necesita que hayas conectado Stripe en **Ajustes › Conexiones › Integraciones** (su estado se ve en **Ajustes › Cobros y facturas › Pagos**: [Métodos de pago y Stripe](/es/articles/settings/connecting-stripe)). Los pagos en efectivo, con tarjeta en tu datáfono o con saldo a favor funcionan sin Stripe.
 
 ## Guardar la tarjeta de un paciente
 

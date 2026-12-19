@@ -9,8 +9,8 @@ You can put your booking page inside your own website, so patients book without 
 
 ## Copying the code
 
-1. Go to **Settings › Clinic › Online Booking**.
-2. In the card at the top, next to **Website embed**, click **Copy**.
+1. Go to **Settings › For your patients › Online Booking** and open the **Advanced** tab.
+2. Under **On your website**, below **Website embed code**, click the copy button.
 
 You'll get something like this, with your clinic's name instead of `your-clinic`:
 
@@ -56,6 +56,29 @@ The block may look empty in the editor; that's normal. Booking shows on the publ
 
 Squarespace doesn't run scripts while you edit, so the block looks empty. Check the published page. On some Squarespace plans, code blocks don't run scripts; if booking doesn't show, use one of the options under [If your website won't run the script](#if-your-website-wont-run-the-script).
 
+## A link for each place
+
+If you want to know where bookings come from, or send a patient straight to one practitioner or service, don't use the same link everywhere. On the **Advanced** tab, **Make a link** prepares it for you:
+
+1. Under **Locations** (if you have several), **Practitioners** and **Services**, tick only what you want offered. A group with nothing ticked offers everything; with a single option left, the patient skips that step.
+2. Under **Where it goes**, choose where you'll put it: Google Maps, Instagram, Facebook, Website, WhatsApp, Email or Other (with Other you type the name). Bookings made with that link show in Growth with that source. For example "Gym flyer".
+3. For a specific campaign, type its name under **Campaign** (optional, for example "christmas").
+4. Under **Language**, leave **The visitor's** or fix Spanish, English or French.
+
+Below, you get the **Link** with **Copy**, a **Website embed** code with the same selection and **Try this link**. **Clear** starts over. The embed takes what it offers from here; where visitors came from and the language come from the website it is on.
+
+::help-video{clip="booking--link-builder" caption="Making a booking link for Instagram with a single practitioner"}
+::
+
+## Ad tracking and the thank-you page
+
+Also on **Advanced**, **Tracking** has two fields:
+
+- **Google Tag Manager**: your container ID (GTM-XXXXXXX). It's loaded on the booking page. Leave it empty if you don't run ads.
+- **Thank-you page**: to send patients, once they've booked, to a page on your website (and record the conversion there) instead of QuiroFlow's confirmation. The booking, type, value and currency are added to the address.
+
+**Page background** (also on **Advanced**) changes the colour around the booking page, so it blends into your website when embedded.
+
 ## Checking it works
 
 1. Open the published page in a private window or on your phone.
@@ -77,14 +100,14 @@ Squarespace doesn't run scripts while you edit, so the block looks empty. Check 
 
 Some platforms don't let you paste scripts. There are two alternatives:
 
-**A box without the script.** Paste this, replacing `your-clinic` with what comes after `/book/` in the card's **Link**:
+**A box without the script.** Paste this, replacing `your-clinic` with what comes after `/book/` in your page's address (at the very top, next to the title):
 
 ```html
 <iframe src="https://app.quiroflow.com/book/your-clinic" title="Book an appointment" allow="payment" style="width:100%;min-height:780px;border:0"></iframe>
 ```
 
-**A button.** Put a "Book now" button on your website that goes to the card's **Link**. It works on any website, and the same link works for Instagram, Google or WhatsApp.
+**A button.** Put a "Book now" button on your website that goes to your booking page's address. It works on any website, and the same link works for Instagram, Google or WhatsApp.
 
-> **Good to know:** without the script, QuiroFlow can't tell which bookings come from Google or Meta ads that lead to your website. If you run ads, the full code is worth it; if your website won't allow it, point the ads straight at the booking **Link**, which does record it.
+> **Good to know:** without the script, QuiroFlow can't tell which bookings come from Google or Meta ads that lead to your website. If you run ads, the full code is worth it; if your website won't allow it, point the ads straight at the booking link, which does record it.
 
 To decide what can be booked and how the page looks, see [Setting up online booking](/articles/online-booking/setting-up-online-booking) and [Customising the booking page](/articles/online-booking/customizing-the-booking-page).

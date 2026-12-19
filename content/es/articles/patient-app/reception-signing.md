@@ -16,7 +16,7 @@ Esta función está en la app del equipo de QuiroFlow (iPhone, iPad o Android), 
 3. La primera vez en ese dispositivo, crea un **Código de recepción de este dispositivo** de 4 a 6 cifras y **Repítelo**. Es el código para quien recoja el dispositivo; se pide una sola vez en ese dispositivo.
 4. Toca **Entregar al paciente · N formularios** y dale el dispositivo.
 
-> **Ten en cuenta:** las plantillas de formularios se crean en la web, en **Ajustes › Documentos**. Si no hay formularios pendientes ni plantillas, la app te avisa de que no hay nada que firmar. Consulta [Formularios, consentimientos y cartas](/es/articles/patients/patient-documents).
+> **Ten en cuenta:** las plantillas de formularios se crean en la web, en **Ajustes › Contenido clínico › Documentos**. Si no hay formularios pendientes ni plantillas, la app te avisa de que no hay nada que firmar. Consulta [Formularios, consentimientos e informes](/es/articles/patients/patient-documents).
 
 ## Lo que hace el paciente
 

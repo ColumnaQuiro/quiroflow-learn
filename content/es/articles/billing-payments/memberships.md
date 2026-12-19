@@ -5,21 +5,23 @@ collection: billing-payments
 order: 5
 ---
 
-Una membresía es un plan que el paciente paga de forma periódica, por ejemplo un «Mantenimiento mensual» de 49 € al mes. A diferencia de un [bono](/es/articles/billing-payments/selling-a-package-bono), no tiene un número de sesiones: se paga cada periodo mientras esté activa. Creas los planes en **Ajustes › Membresías** y los activas desde la pestaña **Dinero** del paciente.
+Una membresía es un plan que el paciente paga de forma periódica, por ejemplo un «Mantenimiento mensual» de 49 € al mes. A diferencia de un [bono](/es/articles/billing-payments/selling-a-package-bono), no tiene un número de sesiones: se paga cada periodo mientras esté activa. Creas los planes en **Ajustes › Lo que vendes › Membresías** y los activas desde la pestaña **Dinero** del paciente.
 
-Necesitas el permiso **Vender y editar bonos y membresías** para activarlas en un paciente.
+Necesitas el permiso **Vender y editar bonos y membresías** para activarlas en un paciente. Para crear y editar los planes en Ajustes, **Entrar en Ajustes** y **Facturación**.
 
 ## Crear un plan
 
 ::help-video{clip="billing--membership-plan" caption="Crear un plan de membresía mensual"}
 ::
 
-1. Ve a **Ajustes › Membresías**.
-2. Pulsa **Nuevo plan**.
-3. Escribe el **Nombre**, el **Precio (€)** y, en **Cada**, cada cuánto se paga: **Semana**, **Mes**, **3 meses**, **6 meses** o **Año**.
+1. Ve a **Ajustes › Lo que vendes › Membresías** y pulsa **Nuevo plan**.
+2. En el panel, escribe el **Nombre** (por ejemplo, «Mantenimiento mensual») y el **Precio**.
+3. En **Se cobra cada**, elige cada cuánto se paga: **Semana**, **Mes**, **3 meses**, **6 meses** o **Año**.
 4. Pulsa **Crear plan**.
 
-Arriba verás los **Miembros activos** y los **Ingresos recurrentes al mes**. Para retirar un plan, ábrelo y pulsa **Dejar de ofrecer**.
+El plan queda creado con el panel abierto y, desde ahí, **se guarda solo**: cada cambio se guarda al salir del campo. La lista muestra cada plan con su precio y su periodo («49,00 € / mes»). Cuántos miembros tiene cada plan y lo que ingresan las membresías al mes están en **Informes › Membresías**, no en esta página.
+
+Para retirar un plan, ábrelo, pulsa **⋯** y elige **Dejar de ofrecer**.
 
 > **Ten en cuenta:** cambiar o eliminar un plan solo afecta a los pacientes que se apunten a partir de ahora. Quienes ya lo tienen conservan su precio hasta que lo finalices en su ficha.
 

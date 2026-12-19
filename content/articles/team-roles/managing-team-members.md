@@ -1,87 +1,88 @@
 ---
 title: Managing team members
-description: Each team member's page -- role, owner status, whether they see patients, their clinics and security -- and how to deactivate someone who leaves.
+description: Each team member's page -- profile, role, owner status, whether they see patients, their clinics and security -- and how to deactivate someone who leaves.
 collection: team-roles
 order: 2
 ---
 
-**Settings → Team** shows the whole team: their role, whether they see patients, which clinics they work at and whether they have two-factor authentication. Click someone to open their page. Everything about them is there, in sections: **Profile**, **Access**, **Sees patients**, **Away**, **Security** and **Deactivate**.
+**Settings › Clinic › Team** lists everyone on the team. Each row shows the name, **Owner** if they are one, their role, whether they **see patients** or **do not see patients**, whether they are on **online booking**, whether they follow the **clinic's hours** or have **their own hours**, and a warning dot **No two-factor** if they haven't set it up. Click a person to open their page.
 
-You need the **Team** permission. Some things only an owner can do; each case says so.
+You need the **Team** permission. Some things only an owner can do; each is marked.
 
-> **Good to know:** the page has one save button for all its fields. When you change something, **Unsaved changes** appears at the bottom with **Discard** and **Save changes**. If you try to leave without saving, QuiroFlow asks **Leave without saving?**.
+> **Good to know:** the page **saves itself**. There is no save button: every change is saved the moment you make it, and **Saved** appears beside the field.
 
-## Searching the list
+## Searching and filtering the list
 
-Above the list you can **Search by name** and filter by **All**, **Practitioners** or **Without two-factor**. If your plan has a limit, the seat bar shows how many practitioner seats you use (staff who don't see patients take no seat) and offers **Add seats**.
+Above the list you can **Search by name** and filter by **All**, **See patients** or **No two-factor**. If your plan has a limit, the **Seats used** bar shows how many practitioner seats you use (staff who don't see patients take no seat) and offers **Add seats**. To invite someone new, see [Inviting your team](/articles/team-roles/inviting-your-team).
 
-## Profile: photo, name and colour
+## The page: two tabs
 
-1. Click the photo to change it, or **Remove photo**.
-2. Correct the **Name**: it shows in the calendar, on online booking and in appointment messages.
-3. Choose their **Colour on the calendar**.
-4. Click **Save changes**.
+A person's page has two tabs, **Profile and access** and **Schedule**. In the header, an owner also sees **Staff file**, and the **⋯** menu (**More actions**) holds **Mark as away**, **Send a password reset email** and **Deactivate**.
 
-The sign-in **Email** isn't changed here: only that person can change it, from their **Account Settings**.
+## Profile and access
 
-## Changing someone's role
-
-::help-video{clip="team--change-role" caption="Changing someone's role from their page"}
+::help-video{clip="team--change-role" caption="Changing a person's role from their page"}
 ::
 
-1. Under **Access**, choose the **Role**. **See permissions** shows what that role can do.
-2. Click **Save changes**. The change applies at once.
+**Profile**: the **Photo**, the **Name** (shown in the calendar, on online booking and in appointment messages) and the **Colour in the calendar** (click **Change**). The **Email** is shown but isn't changed here: only that person can change it, from their account.
 
-You can't change your own role: another person with the **Team** permission has to. See [Roles and permissions](/articles/team-roles/roles-and-permissions).
+**Access**:
+
+- **Role**: choose it from the list. The arrow **See its permissions** takes you to the role. You can't change your own role: someone else with the **Team** permission has to. See [Roles and permissions](/articles/team-roles/roles-and-permissions).
+- **Owner**: see below.
+- **Two-step verification**: **Set up** or **Not set up**. If they've lost their phone, click **Reset** and confirm.
+- **Last signed in**.
 
 ## Making someone an owner
 
-Owners can do everything whatever their role: they also manage the subscription and appoint other owners. There can be several, and there's always at least one. Only an owner can change this.
+Owners can do everything whatever their role: they also manage the subscription and name other owners. There can be several, and there is always at least one. Only an owner can change this.
 
 ::help-video{clip="team--make-owner" caption="Making a colleague an owner"}
 ::
 
-1. Under **Access**, turn on **Owner**.
+1. Under **Access**, switch on **Owner**.
 2. Confirm with **Make owner**. That person will be able to do everything, including the subscription, billing and removing you as an owner.
 
-To undo it, turn **Owner** off and confirm with **Remove owner**: they keep their role and permissions but stop managing the subscription and owners. **Access** also shows when they **Last signed in** and since when they've been **On the team since**.
+To undo it, switch **Owner** off and confirm with **Remove**: they keep their role and its permissions but no longer manage the subscription and owners.
 
-## If they see patients
+## Schedule: whether they see patients
 
-Under **Sees patients**:
+The **Schedule** tab (it also opens with `#agenda` at the end of the page's address) has four blocks:
 
-- **Sees patients**: they show in the calendar as a practitioner and take a practitioner seat on your plan. Front desk and admin staff don't. If no seat is free when you save, you'll see **Add a seat**.
-- **Can be booked online**: patients can pick them on your booking page.
-- **Clinics**: which clinics they work at (at least one).
-- **Their hours**: by default they follow their clinic's; you can give them their own. See [A practitioner's working hours](/articles/team-roles/practitioner-working-hours).
-- **Their own durations and prices**: if an appointment type takes longer or costs differently with them. These are edited on each appointment type, under **By practitioner**. See [Appointment types and services](/articles/settings/appointment-types-and-services).
+- **On the calendar**: **Sees patients** (they appear in the calendar and take a practitioner seat; front desk and admin don't), **Bookable online** (patients can choose them on your booking page), **Clinics** (which ones they work at, at least one) and **First visit at the end of another visit** (**Never**, or the **last 5, 10, 15, 20 or 30 min** of another visit, to fit in first visits).
+- **Their hours**: **The location's** or **Own**. See [A practitioner's working hours](/articles/team-roles/practitioner-working-hours). For someone who doesn't see patients you'll see **Their shift** (**No shift** / **Set their shift**) instead: the planned schedule their clocking is compared with in [Working time](/articles/team-roles/working-time-log).
+- **Days with different hours**: a single day with other hours (**Add a day**).
+- **Their own durations and prices**: if an appointment type lasts or costs something different with this person; they're edited on each type, under **By practitioner** (**Edit in Appointment types**). See [Appointment types and services](/articles/settings/appointment-types-and-services).
 
-For someone who doesn't see patients, instead of hours you'll see **Their shift**: the planned hours their clocking is compared with on the **Turnos** tab. See [Working time log](/articles/team-roles/working-time-log).
+If there are no seats left when you switch on **Sees patients**, it says so and you can **Add seats**.
 
 ## Absences
 
-Sick leave, holidays or a training course are recorded under **Away**. See [Team absences](/articles/team-roles/absences).
+Sick leave, holidays or training are recorded with **Mark as away**, in the page's **⋯** menu. [Team absences](/articles/team-roles/absences) explains it.
 
-## Security: password and two-factor
+## Forgotten password
 
-- **Forgot their password? Send them an email to set a new one.** Click **Send reset email** and confirm with **Send**. They get an email to create a new one; their current password keeps working until then.
-- **Two-factor authentication: set up / not set up**. If they've lost their phone, click **Reset two-factor** and confirm. Their authenticator app stops working for QuiroFlow and they'll set it up again next time they sign in (or sign in with just their password, if your clinic doesn't require it).
+In the **⋯** menu, **Send a password reset email** sends them an email to create a new one; their current password keeps working until then. For your own password, see [Your account](/articles/getting-started/account-settings).
 
-Only an owner can reset another owner's two-factor. For your own password and two-factor, go to your **Account Settings**.
+> **Good to know:** only an owner can reset another owner's two-step verification.
 
 ## Deactivating someone who leaves
 
-::help-video{clip="team--deactivate" caption="Deactivating a practitioner and passing her appointments to a colleague"}
+::help-video{clip="team--deactivate" caption="Deactivating a practitioner and passing their appointments to a colleague"}
 ::
 
-When someone stops working at the clinic, deactivate them. They can no longer sign in, they leave the calendar and their seat is freed; everything they did (appointments, notes, payments) is kept under their name.
+When someone stops working at the clinic, deactivate them. They can't sign in, leave the calendar and free their seat; everything they did (appointments, notes, payments) stays under their name.
 
-1. On their page, go to **Deactivate** and click **Deactivate** followed by their name.
+1. In the **⋯** menu on their page, choose **Deactivate**.
 2. If they have future appointments, the dialog says how many. Under **Pass their appointments to**, choose who will see them, or **Nobody — I will move them myself** to move them one by one.
-3. Click **Deactivate**. Their session is closed at once.
+3. Click **Deactivate**. Their session closes immediately.
 
-In **Settings → Team** they appear under **Deactivated**, with the date. To bring them back, click **Reactivate** (in the list or on the notice on their page).
+In **Settings › Clinic › Team** they appear under **Deactivated**, with the date. To bring them back, click **Reactivate**.
 
-> **Good to know:** reactivating a practitioner needs a free seat on your plan. While they're deactivated, they can't be booked online.
+> **Good to know:** reactivating a practitioner needs a free seat on your plan. While deactivated, they can't be booked online.
 
-> **Good to know:** you can't deactivate yourself, and only an owner can deactivate another owner. Someone who wants to remove their own access can do so from their **Account Settings** (**Remove my access**).
+> **Good to know:** you can't deactivate yourself. Only an owner can deactivate another owner. Anyone who wants to remove their own access can do it from their account (**Delete my access**).
+
+## Requiring two-step verification for everyone
+
+At the bottom of the **Team** page, under **Security**, the **Require two-factor authentication** switch makes it compulsory for everyone. See [Two-step verification](/articles/security-privacy/two-factor-login).

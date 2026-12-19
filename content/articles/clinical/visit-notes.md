@@ -15,12 +15,14 @@ Visit notes are the patient's clinical history: one note per appointment, with t
 1. Open **My Day** and click the patient's appointment.
 2. Under **Today**, set **Pain today** from 0 to 10. If the patient already gave it when checking in, you'll see "The patient gave N at check-in."
 3. Write the note in its four sections: **Subjective**, **Objective**, **Action** and **Plan**. To help you:
-   - **Quick add**: common phrases inserted with one click.
+   - **Quick text**: common phrases inserted with one click, or by typing "/" and their name. You prepare them in **Settings › Clinical content › Quick text** (see [Note templates and quick text](/articles/clinical/note-templates-and-quick-text)).
    - **Datestamp**, **New Line**, **Undo Last** and **Clear All**.
    - **Listings**: tap the segments adjusted; they write themselves into **Action**. **Same as last time** repeats the previous visit's, and **+ Extremities** adds the extremities.
 4. **Last visit** shows last time's note and listing. Click **Bring over** on a section to copy it into today's note, or **Use today** on the listing to repeat it. **Copy last note**, at the top, copies the whole previous note.
 5. If the patient has filled in forms, under **Forms** you can **Bring** their answers into **Subjective**.
 6. Click **Save note** to save without closing the visit, or **Sign & complete** to save the note and mark the appointment completed.
+
+> **Good to know:** if the appointment type has a note template, the visit opens with that template's fields instead of the four SOAP boxes; on any other visit you can pick a template by hand. See [Note templates and quick text](/articles/clinical/note-templates-and-quick-text).
 
 Alongside you have the patient's attendance, their care plan, their **Flags**, a **Quick Note**, the **Notes History** and **Files & Documents**. **View profile →** opens their record.
 
@@ -48,7 +50,7 @@ If a patient has no notes yet, you'll see "No visit notes yet — these are writ
 
 ## Editing and deleting notes
 
-Treat notes as what they are, a clinical record: correct them if there's a mistake, but don't use them as a draft. What each person can do is set by their role in **Settings › Roles & Permissions**:
+Treat notes as what they are, a clinical record: correct them if there's a mistake, but don't use them as a draft. What each person can do is set by their role in **Settings › Clinic › Roles & Permissions**:
 
 - **See visit notes**: without it, notes don't appear on the record or on the appointment.
 - **Write and edit notes**.

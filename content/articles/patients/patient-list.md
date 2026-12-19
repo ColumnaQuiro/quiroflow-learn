@@ -53,6 +53,6 @@ Click **Export** to download a CSV file of every patient matching the current fi
 ## Also from here
 
 - **New patient** opens the form to register someone. See [Adding a patient](/articles/patients/adding-a-patient).
-- **Import** takes you to **Settings › Import**, to bring patients across from another system. See [Importing your data](/articles/settings/importing-your-data).
+- **Import** takes you to **Settings › Data & security › Import**, to bring patients across from another system. See [Importing your data](/articles/settings/importing-your-data).
 
 You need the **Patients** permission set to **All** or **Only their own**. With **Only their own**, the list shows patients who have an appointment with you or have you as their usual practitioner.

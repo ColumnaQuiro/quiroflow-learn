@@ -28,8 +28,8 @@ When booking an appointment, search for the patient in the booking panel; if the
 
 ## Which fields appear
 
-Which fields the form shows, and which are required, is set by your clinic in **Settings › New Patient Fields**: each field can be **Hidden**, **Optional** or **Required**. Your clinic's own fields (for example "Sport they play") are created in **Settings › Custom Fields** and can also be asked for at registration. See [New patient fields and referral sources](/articles/settings/patient-intake-fields).
+Which fields the form shows, and which are required, is set by your clinic in **Settings › Patient record › Fields**: each field, in the **When adding** column, can be **Hidden**, **Optional** or **Required**. Your clinic's own fields (for example "Sport they play") are created on that same page, under **Your own**, and can also be asked for at registration. See [Patient fields](/articles/settings/patient-intake-fields) and [Your own fields](/articles/settings/custom-fields).
 
-The **Referral source** options are your clinic's referral sources (Google, Instagram, Recommendation…), managed in **Settings › Referral Sources**.
+The **Referral source** options are your clinic's origins (Google, Instagram, Recommendation…), managed in **Settings › Patient record › Origin**; **Tags** are managed under **Tags**. See [Patient types, origin and tags](/articles/settings/patient-types-and-tags).
 
 > **Good to know:** if the phone or one of your own fields couldn't be saved, the patient is still created and you'll see a notice starting "Patient created, but…". Open their record and add what was missing.

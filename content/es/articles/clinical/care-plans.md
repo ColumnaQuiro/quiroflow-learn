@@ -22,6 +22,8 @@ Un plan es informativo: nunca impide reservar ni cobrar una visita fuera de su r
 6. En **Cómo se paga**, elige **Por visita** (cada visita a su precio habitual), **Bono** o **Membresía**, y cuál. Si no tiene ninguno abierto, véndeselo primero en **Dinero**.
 7. Pulsa **Guardar**.
 
+> **Ten en cuenta:** si repites los mismos planes, guárdalos como plantilla en **Ajustes › Contenido clínico › Planes de cuidados** y elígela al crear el plan. Consulta [Plantillas de plan de cuidados](/es/articles/clinical/care-plan-templates).
+
 La caja del plan te propone al momento **Plan guardado. ¿Reservas ya sus visitas?** con el botón **Reservar las N visitas que faltan →**, que abre el calendario preparado para repetir el ritmo del plan.
 
 > **Ten en cuenta:** al reservar, el calendario te avisa si una visita es de revisión ("Visita N del plan · Revisión") y te ofrece usar el tipo de cita que pide el plan. Si se reserva con otro tipo, la cita lo indica y te deja cambiarla.

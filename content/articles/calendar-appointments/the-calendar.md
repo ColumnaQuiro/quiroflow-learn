@@ -28,7 +28,7 @@ Hours nobody works are hatched and labelled **Nobody working**, and blocked time
 
 The view and tab you choose are remembered in that browser the next time you open the calendar.
 
-> **Good to know:** month occupancy is worked out from the practitioners' hours. If nobody has hours set, you'll see "Set working hours in Settings › Team to see how full each day is." See [Practitioner working hours](/articles/team-roles/practitioner-working-hours).
+> **Good to know:** month occupancy is worked out from the practitioners' hours. If nobody has hours set, you'll see "Set working hours in Settings › Clinic › Team to see how full each day is." See [Practitioner working hours](/articles/team-roles/practitioner-working-hours).
 
 In **Day** view up to six overlapping visits sit side by side, and up to four in the week views. Beyond that they collapse into a "+N more" button that opens that time in Day view. In week view, each day's header also shows how many visits are **unconfirmed** and how many patients **owe** money.
 

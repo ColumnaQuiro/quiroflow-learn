@@ -42,7 +42,7 @@ Cada nombre lleva la fecha y hora de la cita y abre la ficha del paciente.
 
 > **Ten en cuenta:** el periodo solo cambia las cifras de entrega. Las confirmaciones son siempre las de las citas que están por venir, sea cual sea el periodo elegido.
 
-> **Ten en cuenta:** las respuestas solo se registran si las respuestas de WhatsApp llegan a QuiroFlow (Ajustes → WhatsApp). Si no, las citas se quedan en **Pendientes** aunque el paciente haya contestado. Para configurar los mensajes, ver [Confirmaciones y recordatorios](/es/articles/communications/confirmations-and-reminders).
+> **Ten en cuenta:** las respuestas solo se registran si las respuestas de WhatsApp llegan a QuiroFlow (conectado en **Ajustes › Conexiones › Integraciones**). Si no, las citas se quedan en **Pendientes** aunque el paciente haya contestado. Los mensajes se configuran en **Ajustes › Comunicación › Mensajes**; ver [Confirmaciones y recordatorios](/es/articles/communications/confirmations-and-reminders).
 
 ## Quién puede verlo
 

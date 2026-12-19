@@ -13,7 +13,7 @@ El portal del paciente es la app del paciente en el navegador, para quien no qui
 ::
 
 1. El paciente va a la página de inicio de sesión de QuiroFlow y elige la opción de paciente (**Entra como paciente**).
-2. La primera vez escribe el **Código de tu clínica** (el mismo de la app; lo tienes en **Ajustes › App móvil**). Después ya no hace falta.
+2. La primera vez escribe el **Código de tu clínica** (el mismo de la app; lo tienes en **Ajustes › Para tus pacientes › App de pacientes**). Después ya no hace falta.
 3. Si aún no tiene cuenta, pulsa **Crea tu cuenta de paciente**, escribe su correo y una contraseña y pulsa **Crear cuenta**. Le llega un enlace de confirmación (**Revisa tu correo**); si no llega, puede pulsar **Reenviar enlace** pasados unos segundos.
 4. Con su cuenta, escribe **Correo electrónico** y **Contraseña** y pulsa **Entrar**. Si la ha olvidado, **¿La has olvidado?**.
 
@@ -32,7 +32,7 @@ El portal del paciente es la app del paciente en el navegador, para quien no qui
 - **Documentos**: los archivos que le hayas compartido (los marcados como **Personalizado** en **Adjuntos** › **Archivos**). Consulta [Archivos y fotos del paciente](/es/articles/patients/patient-files).
 - **Mensajes**: "Escribe a tu clínica y lee sus respuestas aquí." Lo que escribe llega a la **Bandeja de entrada** de la clínica.
 
-> **Ten en cuenta:** los formularios para firmar (consentimientos, anamnesis) no aparecen en **Documentos**: le llegan solo por enlace. Consulta [Formularios, consentimientos y cartas](/es/articles/patients/patient-documents).
+> **Ten en cuenta:** los formularios para firmar (consentimientos, anamnesis) no aparecen en **Documentos**: le llegan solo por enlace. Consulta [Formularios, consentimientos e informes](/es/articles/patients/patient-documents).
 
 ## Registrar la llegada
 

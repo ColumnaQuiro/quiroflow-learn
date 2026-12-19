@@ -13,7 +13,7 @@ The patient portal is the patient app in a browser, for people who'd rather not 
 ::
 
 1. The patient goes to QuiroFlow's sign-in page and chooses the patient option (**Patient sign in**).
-2. The first time, they enter your **clinic code** (the same as the app's; you'll find it in **Settings › Mobile App**). After that it isn't needed.
+2. The first time, they enter your **clinic code** (the same as the app's; you'll find it in **Settings › For your patients › Patient app**). After that it isn't needed.
 3. If they don't have an account yet, they click **Create your patient account**, enter their email and a password and click **Create account**. A confirmation link is sent to them (**Check your email**); if it doesn't arrive, they can click **Resend link** after a few seconds.
 4. With an account, they enter their **Email** and **Password** and click **Sign in**. If they've forgotten it, **Forgot your password?**.
 
@@ -32,7 +32,7 @@ The patient portal is the patient app in a browser, for people who'd rather not 
 - **Documents**: the files you've shared with them (those set to **Custom** under **Attachments** › **Files**). See [Patient files and photos](/articles/patients/patient-files).
 - **Messages**: "Write to your clinic and see their replies here." What they write reaches the clinic's **Inbox**.
 
-> **Good to know:** forms to sign (consents, intake history) don't appear under **Documents**: they reach the patient only by link. See [Forms, consents and letters](/articles/patients/patient-documents).
+> **Good to know:** forms to sign (consents, intake history) don't appear under **Documents**: they reach the patient only by link. See [Forms, consents and reports](/articles/patients/patient-documents).
 
 ## Checking in
 

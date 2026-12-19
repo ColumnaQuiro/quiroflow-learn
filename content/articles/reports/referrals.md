@@ -14,10 +14,10 @@ order: 9
 
 A patient appears here when their record says who referred them. That happens in two ways:
 
-- They arrived with another patient's referral link, with the referral programme switched on in **Settings › Online Booking** (see [Setting up online booking](/articles/online-booking/setting-up-online-booking)). The **Programme settings** link, at the top right of the report, takes you there.
+- They arrived with another patient's referral link, with the referral programme switched on in **Settings › For your patients › Online Booking** (see [Setting up online booking](/articles/online-booking/setting-up-online-booking)). The **Programme settings** link, at the top right of the report, takes you there.
 - Someone at the clinic set **Referred by** on the patient's record.
 
-If there are none, the report says so: "No referrals yet. Switch the programme on in Settings › Online Booking, or set "Referred by" on a patient.".
+If there are none, the report says so: "No referrals yet. Switch the programme on in Settings › For your patients › Online Booking, or set "Referred by" on a patient.".
 
 ## Reading the report and giving the reward
 

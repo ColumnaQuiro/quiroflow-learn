@@ -26,7 +26,7 @@ Las automatizaciones (recordatorios, cumpleaños, recuperar pacientes) están en
 
 - **Leads nuevos este mes**, con los de los últimos 90 días debajo.
 - **Coste por lead**, **Coste por paciente nuevo** e **ROAS**: aparecen en cuanto hay gasto en anuncios registrado este mes.
-- **Ingresos atribuidos**: el valor estimado de los leads convertidos en pacientes. Es una estimación (el valor que pusiste a cada lead, o el valor por defecto de **Ajustes › Leads**), no lo facturado.
+- **Ingresos atribuidos**: el valor estimado de los leads convertidos en pacientes. Es una estimación (el valor que pusiste a cada lead, o el valor por defecto de **Ajustes › Captación › Leads**), no lo facturado.
 - **Embudo de captación**: cuántos leads llegaron a cada paso, de nuevo a convertido, y dónde se pierden más («Mayor pérdida: N leads no llegaron a…»). **Revisar el embudo** te lleva al tablero de contactos.
 - **Canales**: por cada origen (Meta Ads, Google Ads, Instagram, Web…), el **Gasto**, los **Contactos**, las **Reservas**, las asistencias y el **Coste por paciente nuevo**.
 - **Requiere atención**: leads esperando más de una semana, respuestas de IA que esperan aprobación, leads sin origen o que no hay gasto registrado.
@@ -44,6 +44,6 @@ Para que el coste por paciente sea real, el panel necesita saber cuánto gastast
 2. Escribe el importe del mes y pulsa Intro.
 3. Los costes por lead y por paciente nuevo se recalculan.
 
-Si prefieres que se rellene solo, conecta el **Gasto en Meta Ads** en **Ajustes › Comunicación › WhatsApp** con el ID de tu cuenta publicitaria y un token de solo lectura. Nada ahí puede gastar dinero.
+Si prefieres que se rellene solo, conecta el **Gasto en Meta Ads** en **Ajustes › Conexiones › Integraciones** con el ID de tu cuenta publicitaria y un token de solo lectura. Nada ahí puede gastar dinero.
 
 > **Ten en cuenta:** el panel cuenta el mes en curso y no se puede filtrar por fechas. Los leads sin origen cuentan en el embudo, pero en ningún canal. El informe completo está en **Informes**.

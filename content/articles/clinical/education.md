@@ -1,5 +1,5 @@
 ---
-title: Patient education
+title: Readings for your patients
 description: Prepare short readings and videos for your patients (or start with QuiroFlow's) and send them from the record to their app, by email or as a link.
 collection: clinical
 order: 7
@@ -9,24 +9,27 @@ Readings are short texts and videos that explain to patients what's going on and
 
 ## Set up the library
 
-Go to **Settings › Education** (you need the **Clinic and diary** permission).
+Go to **Settings › Clinical content › Readings** (you need the **Clinic and diary** permission). The library list has a search box (**Search readings**), an **Every tag** filter and a **Who sees it** filter (**Everyone** or **Whoever you send it to**); each row shows the kind, the minutes, the tags and whether it's from QuiroFlow. On each row you can **Edit** and **Archive** (if it has been sent, so patients keep it) or **Delete** (if it was never sent). Archived ones can be brought back with **Restore**.
 
-::help-video{clip="clinical--education-library" caption="Adding QuiroFlow's readings to your library"}
+::help-video{clip="clinical--education-library" caption="Adding the QuiroFlow readings you're missing to your library"}
 ::
 
-**Start with QuiroFlow's.** If you don't have them yet, you'll see an offer to start with QuiroFlow's readings (first visit, low back, neck, headache, posture at work, pregnancy…). Click **Add the N** and they land in your library for you to edit as you like.
+**Start with QuiroFlow's.** If you're missing some of QuiroFlow's readings (first visit, low back, neck, headache, posture at work, pregnancy…), you'll see a notice "Start with N readings from QuiroFlow". Click **Add the N** and they're in your library for you to edit as you like.
 
-**Write your own.** Click **New article** and fill in:
+**Write your own.** Click **New reading**. A full-page editor opens with:
 
 1. **Title** and one line on what it's about (optional).
-2. **Text**: a blank line starts a new paragraph.
-3. **Video link, YouTube or Vimeo (optional)**: only those two play inside the reading; any other link is shown as a link.
-4. **Reasons for visit it is for**: which cases it's for (used to suggest it on the record).
-5. **Minutes** of reading (1 to 60).
-6. **Exercise programme to go with it (optional)**.
-7. Click **Save**.
+2. The text, in a block editor (headings, lists, bold…).
+3. A cover: **Add a cover: photo or video** (**Upload a photo** or **Upload a video**, up to 200 MB) or a **YouTube or Vimeo link**. Only YouTube and Vimeo play inside the reading; other links are shown as a link.
+4. **Tags**: your own, to filter the library.
+5. **Reading time**: worked out from the text, at about 200 words a minute, and it's what the patient sees beside the title.
+6. **Exercises with it**: exercises from your library offered alongside the reading.
+7. **Habits**: the app's habits it goes with (**Drink water**, **Breathe**, **Stretch**, **Get up and move**, **Posture**…). Under the reading, the patient sees "Add to my habits"; in **My habits**, each one links back to the reading.
+8. **Who sees it**: **Everyone** (every patient, in their app and portal under "Habits and advice") or **Whoever you send it to** (only whoever you send it to from their record).
+9. **Tell them when it is published**: one notification, when you save. Editing it later never sends another.
+10. **Languages of this article**: **Add a language** to translate it; **Still to translate** marks what's missing.
 
-The **In the library** list can be filtered by reason (**Filter by reason for visit**) and shows how many times each reading has been sent. From there you can **Edit**, **Archive** or **Delete**; archived ones can be brought back with **Restore**.
+Click **Save** (you'll see "Saved."). If you leave with unsaved changes, it asks "Leave without saving your changes?".
 
 ## Send a reading to a patient
 

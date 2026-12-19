@@ -9,9 +9,9 @@ A group class is a session with several places, such as Pilates or back school, 
 
 ## Before you start: an appointment type with places
 
-Classes come from an appointment type with places. In **Settings › Appointment Types**, open the type (or create one, for example "Pilates suelo") and under **Group class** set the number of places (between 2 and 200). See [Appointment types and services](/articles/settings/appointment-types-and-services).
+Classes come from an appointment type with places. In **Settings › Scheduling › Appointment Types**, open the type (or create one, for example "Pilates suelo") and under **Group session** set the number of places (between 2 and 200). See [Appointment types and services](/articles/settings/appointment-types-and-services).
 
-If there's none, the class dialog reminds you: "No appointment type is a class yet. Give one places in Settings › Appointment types."
+If there's none, the class dialog reminds you: "No appointment type is a class yet. Give one places in Settings › Scheduling › Appointment types."
 
 ## Put a class on the calendar
 
