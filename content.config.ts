@@ -5,6 +5,14 @@ const articleSchema = z.object({
   description: z.string(),
   collection: z.string(),
   order: z.number().default(0),
+  // Filled in at build time by the content:file:afterParse hook in
+  // nuxt.config.ts, never written by hand: the day the file last changed in
+  // git and an estimate of how long it takes to read.
+  updated: z.string().optional(),
+  minutes: z.number().optional(),
+  // Nuxt Content fills a field with this exact name with the Markdown
+  // source, which «Copy for AI» puts on the clipboard.
+  rawbody: z.string(),
 })
 
 export default defineContentConfig({

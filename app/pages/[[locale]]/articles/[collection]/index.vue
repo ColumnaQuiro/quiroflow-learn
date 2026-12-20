@@ -10,28 +10,33 @@ if (!meta) {
 }
 
 const { data: articles } = await useAsyncData(`collection-${locale.value}-${slug}`, () =>
-  queryCollection(locale.value === 'es' ? 'articlesEs' : 'articles').where('collection', '=', slug).order('order', 'ASC').all(),
+  queryCollection(locale.value === 'es' ? 'articlesEs' : 'articles')
+    .where('collection', '=', slug)
+    .select('path', 'title', 'description', 'order')
+    .order('order', 'ASC')
+    .all(),
 )
 
-useHead({ title: `${meta.title} - ${t.value.siteTitle}` })
+useHead({ title: `${meta.title} - ${t.value.siteTitle}`, meta: [{ name: 'description', content: meta.description }] })
 </script>
 
 <template>
-  <main class="container page">
-    <NuxtLink :to="localePath('/')" class="back">{{ t.allCollections }}</NuxtLink>
-    <div class="head">
-      <span class="icon">{{ meta.icon }}</span>
-      <div>
-        <h1>{{ meta.title }}</h1>
-        <p>{{ meta.description }}</p>
-      </div>
-    </div>
+  <main class="page">
+    <nav class="breadcrumb" :aria-label="t.breadcrumb">
+      <NuxtLink :to="localePath('/')">{{ t.helpCenter }}</NuxtLink>
+    </nav>
+    <h1 class="page-title">{{ meta!.title }}</h1>
+    <p class="page-lead">{{ meta!.description }}</p>
+    <p class="count">{{ t.articleCount(articles?.length ?? 0) }}</p>
 
-    <ul v-if="articles && articles.length > 0" class="list">
+    <ul v-if="articles && articles.length > 0" class="rows">
       <li v-for="a in articles" :key="a.path">
-        <NuxtLink :to="a.path">
-          <span class="title">{{ a.title }}</span>
-          <span class="desc">{{ a.description }}</span>
+        <NuxtLink :to="a.path" class="row">
+          <span>
+            <span class="row-title">{{ a.title }}</span>
+            <span class="row-meta">{{ a.description }}</span>
+          </span>
+          <svg class="row-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m9 6 6 6-6 6" /></svg>
         </NuxtLink>
       </li>
     </ul>
@@ -41,68 +46,17 @@ useHead({ title: `${meta.title} - ${t.value.siteTitle}` })
 
 <style scoped>
 .page {
-  padding: 32px 0 64px;
+  max-width: 760px;
 }
-.back {
+.count {
+  margin: 20px 0 28px;
   font-size: 13px;
   color: var(--color-ink-muted);
 }
-.head {
-  display: flex;
-  gap: 14px;
-  align-items: flex-start;
-  margin: 18px 0 28px;
-}
-.icon {
-  font-size: 30px;
-  line-height: 1;
-}
-.head h1 {
-  font-size: 24px;
-  font-weight: 650;
-  color: var(--color-ink-900);
-  margin: 0 0 4px;
-}
-.head p {
-  color: var(--color-ink-muted);
-  margin: 0;
-  font-size: 14px;
-}
-.list {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-  display: grid;
-  gap: 10px;
-}
-.list a {
-  display: flex;
-  flex-direction: column;
-  gap: 3px;
-  padding: 14px 16px;
-  background: var(--color-surface);
-  border: 1px solid var(--color-line);
-  border-radius: 10px;
-}
-.list a:hover {
-  border-color: var(--color-brand);
-  text-decoration: none;
-}
-.title {
-  font-size: 14.5px;
-  font-weight: 600;
-  color: var(--color-ink-900);
-}
-.desc {
-  font-size: 13px;
-  color: var(--color-ink-muted);
+.row {
+  padding: 18px 0;
 }
 .empty {
   color: var(--color-ink-muted);
-  font-size: 14px;
-  padding: 20px;
-  background: var(--color-surface);
-  border: 1px dashed var(--color-line);
-  border-radius: 10px;
 }
 </style>

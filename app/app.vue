@@ -1,51 +1,38 @@
+<script setup lang="ts">
+// The topics sidebar is for finding your way around a topic; the home and
+// search pages already list everything, full width, so it is left off there.
+const route = useRoute()
+const withSidebar = computed(() => Boolean(route.params.collection))
+</script>
+
 <template>
   <NuxtRouteAnnouncer />
   <SiteHeader />
-  <div class="shell">
-    <div class="shell-inner">
-      <CategorySidebar />
-      <div class="shell-main">
-        <NuxtPage />
-      </div>
+  <div class="wrap shell" :class="{ 'with-sidebar': withSidebar }">
+    <CategorySidebar v-if="withSidebar" />
+    <div class="shell-main">
+      <NuxtPage />
     </div>
   </div>
+  <SiteFooter />
+  <SearchDialog />
 </template>
 
 <style scoped>
-.shell-inner {
-  max-width: 1240px;
-  margin: 0 auto;
+.shell.with-sidebar {
   display: flex;
   align-items: flex-start;
-  gap: 0;
+  gap: 56px;
+  padding-top: 48px;
 }
 .shell-main {
   flex: 1;
   min-width: 0;
 }
-
-/* Sidebar is a direct child of shell-inner via CategorySidebar's <aside>,
-   sticky under the fixed-height 64px header so it scrolls independently
-   once the article list is taller than the viewport. */
-.shell-inner :deep(> .sidebar-wrap) {
-  flex-shrink: 0;
-  width: 248px;
-  padding: 24px 12px 24px 20px;
-  position: sticky;
-  top: 64px;
-  max-height: calc(100vh - 64px);
-  overflow-y: auto;
-}
-
-@media (max-width: 880px) {
-  .shell-inner {
+@media (max-width: 960px) {
+  .shell.with-sidebar {
     display: block;
-  }
-  .shell-inner :deep(> .sidebar-wrap) {
-    position: static;
-    max-height: none;
-    width: auto;
-    padding: 16px 16px 0;
+    padding-top: 24px;
   }
 }
 </style>
