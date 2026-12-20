@@ -1,85 +1,67 @@
 <script setup lang="ts">
 import { collectionBySlug } from '~/utils/collections'
 
+// Searching happens in the ⌘K dialog now. This page stays for links that
+// already point at /search?q=…
 const route = useRoute()
-const { locale, t, localePath } = useLocale()
+const { locale, t } = useLocale()
 const q = computed(() => (route.query.q as string) ?? '')
 
-const { data: all } = await useAsyncData(`search-all-${locale.value}`, () => queryCollection(locale.value === 'es' ? 'articlesEs' : 'articles').all())
+const { data: all } = await useAsyncData(`search-all-${locale.value}`, () =>
+  queryCollection(locale.value === 'es' ? 'articlesEs' : 'articles').select('path', 'title', 'description', 'collection').all(),
+)
+
+function fold(s: string) {
+  return s.normalize('NFD').replace(/\p{Diacritic}/gu, '').toLowerCase()
+}
 
 const results = computed(() => {
-  const needle = q.value.trim().toLowerCase()
-  if (!needle || !all.value) return []
-  return all.value.filter((a) => a.title.toLowerCase().includes(needle) || a.description.toLowerCase().includes(needle))
+  const words = fold(q.value).split(/\s+/).filter(Boolean)
+  if (words.length === 0 || !all.value) return []
+  return all.value.filter((a) => {
+    const hay = fold(`${a.title} ${a.description}`)
+    return words.every((w) => hay.includes(w))
+  })
 })
 
 useHead({ title: `${t.value.searchResultsFor}: ${q.value} - ${t.value.siteTitle}` })
 </script>
 
 <template>
-  <main class="container page">
-    <h1>{{ t.searchResultsFor }} &ldquo;{{ q }}&rdquo;</h1>
-    <ul v-if="results.length > 0" class="list">
+  <main class="page">
+    <h1 class="page-title">{{ t.searchResultsFor }} «{{ q }}»</h1>
+    <p class="count">{{ t.articleCount(results.length) }}</p>
+    <ul v-if="results.length > 0" class="rows">
       <li v-for="a in results" :key="a.path">
-        <NuxtLink :to="a.path">
-          <span class="tag">{{ collectionBySlug(locale, a.collection)?.title }}</span>
-          <span class="title">{{ a.title }}</span>
-          <span class="desc">{{ a.description }}</span>
+        <NuxtLink :to="a.path" class="row">
+          <span>
+            <span class="row-title">{{ a.title }}</span>
+            <span class="row-meta">{{ collectionBySlug(locale, a.collection)?.title }} · {{ a.description }}</span>
+          </span>
         </NuxtLink>
       </li>
     </ul>
-    <p v-else class="empty">{{ t.noResults(q) }} <NuxtLink :to="localePath('/')">{{ t.homePage }}</NuxtLink>.</p>
+    <p v-else class="empty">
+      {{ t.searchNothing(q) }} <a :href="`mailto:${SUPPORT_EMAIL}`">{{ SUPPORT_EMAIL }}</a>.
+    </p>
   </main>
 </template>
 
 <style scoped>
 .page {
-  padding: 32px 0 64px;
+  padding-top: 48px;
+  max-width: 720px;
 }
-h1 {
-  font-size: 20px;
-  font-weight: 620;
-  color: var(--color-ink-900);
-  margin: 0 0 20px;
-}
-.list {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-  display: grid;
-  gap: 10px;
-}
-.list a {
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
-  padding: 14px 16px;
-  background: var(--color-surface);
-  border: 1px solid var(--color-line);
-  border-radius: 10px;
-}
-.list a:hover {
-  border-color: var(--color-brand);
-  text-decoration: none;
-}
-.tag {
-  font-size: 11px;
-  font-weight: 650;
-  text-transform: uppercase;
-  letter-spacing: 0.02em;
-  color: var(--color-brand-text);
-}
-.title {
-  font-size: 14.5px;
-  font-weight: 600;
-  color: var(--color-ink-900);
-}
-.desc {
+.count {
+  margin: 20px 0 28px;
   font-size: 13px;
   color: var(--color-ink-muted);
 }
 .empty {
   color: var(--color-ink-muted);
-  font-size: 14px;
+}
+.empty a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 </style>

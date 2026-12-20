@@ -1,25 +1,25 @@
-/* Brand tokens copied from the main QuiroFlow app's theme.css (light palette only --
-   this is a public, unauthenticated site, so no dark-mode toggle for v1). */
+/* «Lujo y simplicidad», the same look as quiroflow.com and the app: a white
+   page, hairlines instead of boxes, ink headings, and the brand colour only
+   on the logo. Light palette only -- a public, signed-out site. */
 :root {
   --color-brand: #4f46e5;
-  --color-brand-hover: #4339ce;
-  --color-brand-text: #3b32c9;
-  --color-brand-tint: #eef0fe;
-  --color-brand-tint-border: #d8dcfb;
 
-  --color-surface-page: #f7f8fa;
   --color-surface: #ffffff;
-  --color-surface-subtle: #fafafb;
+  --color-surface-muted: #f4f5f7;
 
   --color-line: #e8e9ed;
   --color-line-divider: #f0f1f4;
+  --color-line-strong: #c9ccd5;
+  --color-sep: #d5d7de;
 
   --color-ink-900: #15171e;
-  --color-ink-700: #222530;
+  --color-ink-700: #22252f;
   --color-ink-600: #2b3040;
+  --color-ink-500: #4a4f5e;
   --color-ink-muted: #6b7180;
-  --color-ink-muted2: #8a8fa0;
   --color-ink-faint: #9ba0b0;
+
+  --header-height: 64px;
 }
 
 * {
@@ -32,82 +32,262 @@ body {
   padding: 0;
 }
 
+html {
+  scroll-padding-top: calc(var(--header-height) + 24px);
+}
+
 body {
-  background: var(--color-surface-page);
+  background: var(--color-surface);
   color: var(--color-ink-700);
-  font-family: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif;
+  font-family: 'IBM Plex Sans', ui-sans-serif, system-ui, sans-serif;
   font-size: 15px;
-  line-height: 1.6;
+  line-height: 1.55;
   -webkit-font-smoothing: antialiased;
 }
 
 a {
-  color: var(--color-brand-text);
+  color: var(--color-ink-900);
   text-decoration: none;
 }
 a:hover {
-  color: var(--color-brand-hover);
   text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+button {
+  font: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-ink-900);
+  outline-offset: 2px;
+  border-radius: 4px;
 }
 
 code,
 pre {
-  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
 }
 
-.container {
-  max-width: 880px;
+kbd {
+  font-family: inherit;
+  font-size: 12px;
+  color: var(--color-ink-muted);
+  background: var(--color-surface);
+  border: 1px solid var(--color-line);
+  border-radius: 5px;
+  padding: 0 6px;
+}
+
+.wrap {
+  max-width: 1320px;
   margin: 0 auto;
-  padding: 0 20px;
+  padding: 0 32px;
 }
 
-.prose h1 {
-  font-size: 28px;
-  font-weight: 650;
-  letter-spacing: -0.012em;
+@media (max-width: 640px) {
+  .wrap {
+    padding: 0 20px;
+  }
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+/* A page's own title. Same scale on the topic and the article pages. */
+.page-title {
+  margin: 14px 0 0;
+  font-size: 40px;
+  line-height: 1.15;
+  font-weight: 500;
+  letter-spacing: -0.8px;
   color: var(--color-ink-900);
+}
+.page-lead {
+  margin: 14px 0 0;
+  font-size: 18px;
+  line-height: 1.55;
+  color: var(--color-ink-muted);
+}
+.breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: 13px;
+  color: var(--color-ink-muted);
+}
+.breadcrumb a {
+  color: var(--color-ink-muted);
+}
+@media (max-width: 640px) {
+  .page-title {
+    font-size: 32px;
+    letter-spacing: -0.6px;
+  }
+  .page-lead {
+    font-size: 16px;
+  }
+}
+
+/* A list as rows divided by hairlines, never cards. */
+.rows {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid var(--color-line);
+}
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--color-line-divider);
+  color: var(--color-ink-900);
+}
+.row:hover {
+  text-decoration: none;
+}
+.row:hover .row-title {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.row-title {
+  display: block;
+  font-weight: 500;
+  color: var(--color-ink-900);
+}
+.row-meta {
+  display: block;
+  margin-top: 2px;
+  font-size: 13px;
+  color: var(--color-ink-muted);
+}
+.row-chevron {
+  flex: none;
+  color: var(--color-ink-faint);
+}
+
+.section-label {
   margin: 0 0 8px;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--color-ink-muted);
 }
-.prose h2 {
-  font-size: 19px;
-  font-weight: 620;
-  color: var(--color-ink-900);
-  margin: 32px 0 10px;
-}
-.prose h3 {
+
+/* Article body. Headings are ink, not brand; links are underlined in a
+   light hairline that darkens on hover. */
+.prose {
   font-size: 16px;
-  font-weight: 600;
-  color: var(--color-ink-900);
-  margin: 24px 0 8px;
+  line-height: 1.7;
+  color: var(--color-ink-600);
+}
+.prose > :first-child {
+  margin-top: 0;
 }
 .prose p {
-  margin: 0 0 14px;
+  margin: 0 0 16px;
+}
+.prose h2 {
+  margin: 56px 0 16px;
+  font-size: 24px;
+  line-height: 1.3;
+  font-weight: 500;
+  letter-spacing: -0.3px;
+  color: var(--color-ink-900);
+}
+.prose h3 {
+  margin: 36px 0 12px;
+  font-size: 18px;
+  line-height: 1.4;
+  font-weight: 500;
+  color: var(--color-ink-900);
+}
+.prose h2 a,
+.prose h3 a {
+  color: inherit;
+  text-decoration: none;
+}
+.prose a {
+  text-decoration: underline;
+  text-decoration-color: var(--color-line-strong);
+  text-underline-offset: 3px;
+}
+.prose a:hover {
+  text-decoration-color: var(--color-ink-900);
+}
+.prose strong {
+  font-weight: 600;
+  color: var(--color-ink-900);
 }
 .prose ul,
 .prose ol {
-  margin: 0 0 14px;
+  margin: 0 0 16px;
   padding-left: 22px;
 }
 .prose li {
-  margin: 0 0 6px;
+  margin: 0 0 10px;
+}
+.prose li > p {
+  margin: 0;
 }
 .prose img {
   max-width: 100%;
-  border-radius: 10px;
+  border-radius: 12px;
   border: 1px solid var(--color-line);
 }
 .prose code {
-  background: var(--color-surface-subtle);
+  font-size: 13px;
   border: 1px solid var(--color-line);
   border-radius: 5px;
-  padding: 1px 5px;
-  font-size: 13px;
+  padding: 1px 6px;
 }
+.prose hr {
+  border: 0;
+  border-top: 1px solid var(--color-line);
+  margin: 40px 0;
+}
+.prose table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0 0 20px;
+  font-size: 14px;
+}
+.prose th,
+.prose td {
+  text-align: left;
+  padding: 10px 12px 10px 0;
+  border-bottom: 1px solid var(--color-line-divider);
+  vertical-align: top;
+}
+.prose th {
+  font-weight: 500;
+  color: var(--color-ink-muted);
+  border-bottom-color: var(--color-line);
+}
+/* A note: an ink (!) in front, no tinted box. */
 .prose blockquote {
-  margin: 0 0 14px;
-  padding: 10px 16px;
-  background: var(--color-brand-tint);
-  border-left: 3px solid var(--color-brand);
-  border-radius: 0 8px 8px 0;
+  position: relative;
+  margin: 24px 0;
+  padding: 0 0 0 30px;
   color: var(--color-ink-600);
+}
+.prose blockquote::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 5px;
+  width: 18px;
+  height: 18px;
+  background: no-repeat center / 18px 18px
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2315171E' stroke-width='2' stroke-linecap='round'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='M12 8v5M12 16.5v.5'/%3E%3C/svg%3E");
+}
+.prose blockquote > :last-child {
+  margin-bottom: 0;
 }

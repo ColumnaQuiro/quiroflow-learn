@@ -90,14 +90,14 @@ onBeforeUnmount(() => observer?.disconnect())
 
 <style scoped>
 .help-video {
-  margin: 0 0 18px;
+  margin: 0 0 24px;
 }
 .frame {
   position: relative;
   overflow: hidden;
-  border-radius: 10px;
+  border-radius: 12px;
   border: 1px solid var(--color-line);
-  background: var(--color-surface-subtle);
+  background: var(--color-surface-muted);
   aspect-ratio: 16 / 10;
   cursor: pointer;
 }
@@ -114,12 +114,12 @@ onBeforeUnmount(() => observer?.disconnect())
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 34px;
-  height: 34px;
+  width: 40px;
+  height: 40px;
   border-radius: 999px;
-  border: none;
-  background: rgba(21, 23, 30, 0.66);
-  color: #fff;
+  border: 1px solid var(--color-line);
+  background: var(--color-surface);
+  color: var(--color-ink-900);
   cursor: pointer;
   opacity: 0;
   transition: opacity 0.15s ease;
@@ -130,9 +130,9 @@ onBeforeUnmount(() => observer?.disconnect())
   opacity: 1;
 }
 .caption {
-  margin-top: 8px;
+  margin-top: 10px;
   font-size: 13px;
+  line-height: 1.5;
   color: var(--color-ink-muted);
-  text-align: center;
 }
 </style>

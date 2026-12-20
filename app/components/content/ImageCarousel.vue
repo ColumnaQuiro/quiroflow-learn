@@ -71,9 +71,9 @@ function onTouchEnd(e: TouchEvent) {
 .viewport {
   position: relative;
   overflow: hidden;
-  border-radius: 10px;
+  border-radius: 12px;
   border: 1px solid var(--color-line);
-  background: var(--color-surface-subtle);
+  background: var(--color-surface-muted);
 }
 .track {
   display: flex;
@@ -102,8 +102,8 @@ function onTouchEnd(e: TouchEvent) {
 }
 .nav:hover {
   background: #fff;
-  color: var(--color-brand-text);
-  border-color: var(--color-brand-tint-border);
+  color: var(--color-ink-900);
+  border-color: var(--color-line-strong);
 }
 .nav.prev {
   left: 10px;
@@ -124,10 +124,9 @@ function onTouchEnd(e: TouchEvent) {
   letter-spacing: 0.01em;
 }
 .caption {
-  margin-top: 8px;
+  margin-top: 10px;
   font-size: 13px;
   color: var(--color-ink-muted);
-  text-align: center;
 }
 .dots {
   display: flex;
@@ -145,7 +144,7 @@ function onTouchEnd(e: TouchEvent) {
   cursor: pointer;
 }
 .dot.active {
-  background: var(--color-brand);
+  background: var(--color-ink-900);
   width: 18px;
   border-radius: 999px;
   transition: width 0.2s ease;
