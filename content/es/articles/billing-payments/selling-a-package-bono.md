@@ -5,23 +5,49 @@ collection: billing-payments
 order: 4
 ---
 
-Un bono es un paquete de sesiones que el paciente paga por adelantado a un precio cerrado, como un «Bono 10 sesiones». Primero creas los bonos que ofreces en **Ajustes › Paquetes / Bonos**; después los vendes desde la pestaña **Dinero** del paciente. Se puede pagar entero, en parte o nada el día de la venta: todas las sesiones se pueden usar desde el primer momento, y lo que falte por pagar queda pendiente en el propio bono.
+Un bono es un paquete de sesiones que el paciente paga por adelantado a un precio cerrado, como un «Bono 10 sesiones». Primero creas los bonos que ofreces en **Ajustes › Lo que vendes › Bonos**; después los vendes desde la pestaña **Dinero** del paciente. Se puede pagar entero, en parte o nada el día de la venta: todas las sesiones se pueden usar desde el primer momento, y lo que falte por pagar queda pendiente en el propio bono.
 
-Para vender, cobrar, compartir o eliminar bonos necesitas el permiso **Vender y editar bonos y membresías** (o el permiso **Facturación** de Ajustes).
+Para vender, cobrar, compartir o eliminar bonos necesitas el permiso **Vender y editar bonos y membresías** (o el permiso **Facturación** de Ajustes). Para crear y editar los bonos en Ajustes, **Entrar en Ajustes** y **Facturación**.
 
 ## Crear un bono
 
-::help-video{clip="billing--bono-create" caption="Crear un bono de 10 sesiones en Ajustes"}
+::help-video{clip="billing--bono-create" caption="Crear un bono de 10 sesiones con pago en dos plazos"}
 ::
 
-1. Ve a **Ajustes › Paquetes / Bonos**.
-2. Pulsa **Nuevo bono**.
-3. Escribe el **Nombre**, el número de **Sesiones** y el **Precio (€)**. Verás lo que sale cada sesión, por ejemplo «Son 40,00 € por sesión».
+1. Ve a **Ajustes › Lo que vendes › Bonos** y pulsa **Nuevo bono**.
+2. En el panel, escribe el **Nombre**, el número de **Sesiones** y el **Precio**. Verás lo que sale cada sesión, por ejemplo «40,00 € por sesión».
+3. Si quieres que la línea de la factura diga otra cosa que el nombre, rellena **Concepto en la factura** (la «i» te lo explica). Vacío, se usa el nombre.
 4. Pulsa **Crear bono**.
 
-En la lista verás cuántos has vendido y cuántos tienen sesiones pendientes. Para cambiar uno, púlsalo, edítalo y pulsa **Guardar**; para quitarlo, **Eliminar bono**.
+El bono queda creado con el panel abierto y, desde ahí, **se guarda solo**: cada campo se guarda al salir de él («Guardado», abajo del panel). En la lista cada fila muestra sus sesiones y su precio, lo que sale cada sesión y, si los tiene, sus plazos y su caducidad.
 
-> **Ten en cuenta:** cambiar o eliminar un bono solo afecta a las ventas futuras. Los bonos ya vendidos conservan sus sesiones y su precio.
+Para ver cuántos has vendido y cuántos tienen sesiones pendientes, usa **Informes › Bonos**: la página de Ajustes no muestra cifras de ventas.
+
+### Caducidad
+
+::help-video{clip="settings--bono-expiry" caption="Hacer que un bono caduque a los 12 meses de la primera sesión"}
+::
+
+En el panel, en **Caducidad**, elige **No caduca** (se puede usar hasta gastar las sesiones) o **Caduca**. Si caduca, indica **a los** cuántos **días**, **semanas**, **meses** o **años**, **contados desde** la compra o **la primera sesión**. Debajo verás un ejemplo con la fecha que saldría para un bono vendido hoy.
+
+### Pago en plazos
+
+En el panel, en **Pago en plazos** (opcional), pulsa **Añadir opción**: indica el número de plazos y el importe de cada uno (por ejemplo, «2 plazos de 210 €»). Con **Un importe distinto en cada uno** puedes poner un importe por plazo. Cada opción tiene su propio precio, que puede sumar más que pagar de una vez, y se ve con su total («… en total»). Sin opciones, el bono es «Solo pago de una vez». Con el lápiz editas una opción y con **✕** la quitas.
+
+Cómo se cobran los plazos de un paciente lo explica [Tarjeta guardada, pago automático y pago online](/es/articles/billing-payments/adding-a-patients-card).
+
+### Ordenar los bonos
+
+::help-video{clip="settings--bonos-order" caption="Cambiar el orden en que se ofrecen los bonos"}
+::
+
+Con varios bonos, el botón **Orden:** de arriba decide en qué orden se ofrecen al vender un bono, para todo el equipo: **Personalizado** (arrastras las filas por su asa, o con ↑ y ↓ cuando el asa está seleccionada), **Más vendidos** (últimos 90 días, se reordena solo), **Nombre (A–Z)**, **Precio, de menor a mayor**, **Precio, de mayor a menor** y **Sesiones, de menos a más**.
+
+### Eliminar un bono
+
+Abre el bono, pulsa **⋯** y elige **Eliminar bono**.
+
+> **Ten en cuenta:** cambiar o eliminar un bono solo afecta a las ventas futuras. Los bonos ya vendidos conservan sus sesiones, su precio, sus plazos y su fecha de caducidad.
 
 ## Vender un bono
 

@@ -16,7 +16,7 @@ This is in the QuiroFlow staff app (iPhone, iPad or Android), not on the web.
 3. The first time on that device, create a 4-to-6-digit **Reception code for this device** and enter it **Again**. It's the code for whoever takes the device back; it's asked for once on that device.
 4. Tap **Hand it over · N forms** and give them the device.
 
-> **Good to know:** form templates are created on the web, in **Settings › Docs**. If there are no pending forms and no templates, the app tells you there's nothing to sign. See [Forms, consents and letters](/articles/patients/patient-documents).
+> **Good to know:** form templates are created on the web, in **Settings › Clinical content › Docs**. If there are no pending forms and no templates, the app tells you there's nothing to sign. See [Forms, consents and reports](/articles/patients/patient-documents).
 
 ## What the patient does
 

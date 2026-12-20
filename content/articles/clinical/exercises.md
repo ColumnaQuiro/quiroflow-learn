@@ -9,12 +9,12 @@ Home exercises are set up once in the clinic's library and assigned to each pati
 
 ## Build the library
 
-Go to **Settings › Exercise Library** (you need the **Clinic and diary** permission).
+Go to **Exercises** in the side menu and open the **Library** tab (it used to be in Settings; it now lives with the exercises and the old address brings you here). You need the **Clinic and diary** permission. Inside, the tabs **Exercises**, **Programmes**, **Schedules**, **QuiroFlow catalogue** and **Archived** separate what's there; at the top are **Import CSV** and **New exercise**.
 
 ::help-video{clip="clinical--exercise-library" caption="Adding exercises from the QuiroFlow catalogue to your library"}
 ::
 
-**From the QuiroFlow catalogue.** Under **QuiroFlow catalogue** you'll find ready-made exercises with a demonstration video, and complete programmes. Click **Add** on an exercise or **Add programme** on a programme: it's copied into your library (you'll see **✓ In library**) and from there you can edit it like any other. Patients see the demonstration video unless you upload your own.
+**From the QuiroFlow catalogue.** On the **QuiroFlow catalogue** tab you'll find ready-made exercises with a demonstration video, and complete programmes. Choose a body area (neck, low back and core, hip…) or **Programmes**, and click **Add** on an exercise or **Add programme** on a programme: it's copied into your library (you'll see **✓ In library**, or **✓ Added** on a programme) and from there you can edit it like any other. Patients see the demonstration video unless you upload your own.
 
 **Your own exercises.** Click **New exercise** and fill in:
 
@@ -23,7 +23,7 @@ Go to **Settings › Exercise Library** (you need the **Clinic and diary** permi
 3. A video or photo: paste a **Video or image link (optional)** (it has to start with https://) or click **+ Upload a video or photo** (up to 50 MB).
 4. Click **Save**.
 
-**In the library** shows each exercise with its kind of video or photo and how many patients are doing it right now (**Doing it now**). A change to an exercise reaches every patient who has it, in the app and in the portal.
+The **Exercises** tab shows each exercise with its kind of video or photo and how many patients are doing it right now (**Doing it now**). A change to an exercise reaches every patient who has it, in the app and in the portal.
 
 **Programmes.** A programme is a set of exercises with their dose, assigned in one go (for example "Low back basics"). Click **New programme**, give it a **Name** and, if you like, **For (optional, only staff see it)**; add the exercises with **+ Add exercise**, each with **Sets**, **Reps or time**, **How often** or **Progressive**, and click **Save**. Editing a programme doesn't change what patients who were given it already have.
 

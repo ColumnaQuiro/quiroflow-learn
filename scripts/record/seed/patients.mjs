@@ -5,7 +5,8 @@
 // invented. Safe to run again: each block checks before it writes.
 import { randomUUID } from 'node:crypto'
 
-const APP = '/Users/rcluis/Developer/Projects/quiroflow-help-recording'
+// The QuiroFlow checkout the app is recorded from (its utils/ hold the exercise catalog).
+const APP = process.env.QUIROFLOW_DIR || '/Users/rcluis/Developer/Projects/quiroflow-help-build'
 
 // A one-page PDF with a few lines of text, so a file preview has something in it.
 export function makePdf(lines) {

@@ -9,8 +9,8 @@ Puedes poner tu página de reservas dentro de tu propia web, para que el pacient
 
 ## Copiar el código
 
-1. Ve a **Ajustes › Clínica › Reserva online**.
-2. En la tarjeta de arriba, junto a **Insertar en tu web**, pulsa **Copiar**.
+1. Ve a **Ajustes › Para tus pacientes › Reserva online** y abre la pestaña **Avanzado**.
+2. En **En tu web**, bajo **Código para insertar en tu web**, pulsa el botón de copiar.
 
 Tendrás algo así, con el nombre de tu clínica en lugar de `tu-clinica`:
 
@@ -56,6 +56,29 @@ En el editor el bloque puede verse vacío; es normal. La reserva aparece en la p
 
 Mientras editas, Squarespace no ejecuta los scripts, así que el bloque se ve vacío. Comprueba la página publicada. En algunos planes de Squarespace los bloques de código no ejecutan scripts; si la reserva no aparece, usa una de las opciones de [Si tu web no admite el script](#si-tu-web-no-admite-el-script).
 
+## Un enlace para cada sitio
+
+Si quieres saber de dónde llegan las reservas, o llevar al paciente directamente a un profesional o a un servicio, no uses el mismo enlace en todas partes. En la pestaña **Avanzado**, **Crear un enlace** te lo prepara:
+
+1. En **Sedes** (si tienes varias), **Profesionales** y **Servicios**, marca solo lo que quieres que se ofrezca. Un grupo sin nada marcado ofrece todo; si dejas una sola opción, el paciente se salta ese paso.
+2. En **Dónde va**, elige el sitio donde lo vas a poner: Google Maps, Instagram, Facebook, Web, WhatsApp, Email u Otro (con Otro escribes tú el nombre). Las reservas hechas con ese enlace salen en Growth con ese origen. «Otro» pide el nombre del sitio, por ejemplo «Flyer gimnasio».
+3. Si es para una campaña concreta, escribe su nombre en **Campaña** (opcional, por ejemplo «navidad»).
+4. En **Idioma**, deja **El del visitante** o fija Español, English o Français.
+
+Debajo aparece el **Enlace** con **Copiar**, un código **Insertar en tu web** con la misma selección y **Probar este enlace**. **Quitar selección** vuelve a empezar. El código para la web toma de aquí qué se ofrece; de dónde viene la visita y el idioma los pone la web donde lo insertes.
+
+::help-video{clip="booking--link-builder" caption="Crear un enlace de reservas para Instagram con un solo profesional"}
+::
+
+## Seguimiento de anuncios y página de agradecimiento
+
+También en **Avanzado**, **Seguimiento** tiene dos campos:
+
+- **Google Tag Manager**: el identificador de tu contenedor (GTM-XXXXXXX). Se carga en la página de reservas. Déjalo vacío si no haces anuncios.
+- **Página de agradecimiento**: para enviar al paciente, al terminar, a una página de tu web (y medir allí la conversión) en lugar de a la confirmación de QuiroFlow. Se añaden a la dirección la reserva, el tipo, el valor y la moneda.
+
+En **Fondo de la página** (también en **Avanzado**) puedes cambiar el color de fondo para que la reserva se funda con tu web cuando la insertas.
+
 ## Comprobar que funciona
 
 1. Abre la página publicada en una ventana privada o en el móvil.
@@ -77,14 +100,14 @@ Mientras editas, Squarespace no ejecuta los scripts, así que el bloque se ve va
 
 Algunas plataformas no dejan pegar scripts. Tienes dos alternativas:
 
-**Un recuadro sin script.** Pega esto, cambiando `tu-clinica` por lo que va detrás de `/book/` en el **Enlace** de la tarjeta:
+**Un recuadro sin script.** Pega esto, cambiando `tu-clinica` por lo que va detrás de `/book/` en la dirección de tu página (arriba del todo, junto al título):
 
 ```html
 <iframe src="https://app.quiroflow.com/book/tu-clinica" title="Reserva de cita" allow="payment" style="width:100%;min-height:780px;border:0"></iframe>
 ```
 
-**Un botón.** Pon en tu web un botón «Reservar cita» que lleve al **Enlace** de la tarjeta. Funciona en cualquier web, y ese mismo enlace sirve para Instagram, Google o WhatsApp.
+**Un botón.** Pon en tu web un botón «Reservar cita» que lleve a la dirección de tu página de reservas. Funciona en cualquier web, y ese mismo enlace sirve para Instagram, Google o WhatsApp.
 
-> **Ten en cuenta:** sin el script, QuiroFlow no sabe qué reservas llegan desde anuncios de Google o Meta que llevan a tu web. Si tienes anuncios, merece la pena el código completo; si tu web no lo permite, haz que los anuncios lleven directamente al **Enlace** de reservas, que sí lo registra.
+> **Ten en cuenta:** sin el script, QuiroFlow no sabe qué reservas llegan desde anuncios de Google o Meta que llevan a tu web. Si tienes anuncios, merece la pena el código completo; si tu web no lo permite, haz que los anuncios lleven directamente al enlace de reservas, que sí lo registra.
 
 Para decidir qué se puede reservar y cómo se ve la página, consulta [Configurar la reserva online](/es/articles/online-booking/setting-up-online-booking) y [Personalizar la página de reservas](/es/articles/online-booking/customizing-the-booking-page).

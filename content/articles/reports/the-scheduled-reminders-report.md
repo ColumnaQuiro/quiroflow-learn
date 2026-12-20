@@ -42,7 +42,7 @@ Each name carries the appointment's date and time and opens the patient's record
 
 > **Good to know:** the period only changes the delivery figures. Confirmations are always those of upcoming appointments, whatever period is chosen.
 
-> **Good to know:** replies are only recorded if WhatsApp replies reach QuiroFlow (Settings → WhatsApp). If they don't, appointments stay under **Pending** even if the patient has answered. To set up the messages, see [Confirmations and reminders](/articles/communications/confirmations-and-reminders).
+> **Good to know:** replies are only recorded if WhatsApp replies reach QuiroFlow (connected in **Settings › Connections › Integrations**). If they don't, appointments stay under **Pending** even if the patient has answered. The messages are set up in **Settings › Communication › Messages**; see [Confirmations and reminders](/articles/communications/confirmations-and-reminders).
 
 ## Who can see it
 

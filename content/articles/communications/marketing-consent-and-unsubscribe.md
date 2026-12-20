@@ -41,4 +41,4 @@ The conversation stays visible in the [Inbox](/articles/communications/the-share
 
 ## Contacts from ads
 
-Someone who fills in a form from your Facebook or Instagram ads has consent if the form itself asks for it, or if you turn on in **Settings › Leads** that submitting the form counts as consent (only if your form's privacy text says so). See [Lead settings and Facebook lead ads](/articles/growth/lead-settings).
+Someone who fills in a form from your Facebook or Instagram ads has consent if the form itself asks for it, or if you turn on, in the **Meta forms** panel of **Settings › Connections › Integrations**, that submitting the form counts as consent (only if your form's privacy text says so). See [Lead settings and Facebook lead ads](/articles/growth/lead-settings).

@@ -5,19 +5,25 @@ collection: billing-payments
 order: 9
 ---
 
-Cuando una aseguradora, una mutua o una empresa paga todo o parte de las visitas de un paciente, en QuiroFlow es un **tercero**. Al cobrar la visita repartes el importe: el paciente paga su parte (el copago) y el resto queda pendiente del tercero. Lo que deben los terceros se lleva aparte, en **Facturación › Terceros**, y nunca se suma a lo que debe el paciente.
+Cuando una aseguradora, una mutua o una empresa paga todo o parte de las visitas de un paciente, en QuiroFlow es un **tercero**. Al cobrar la visita repartes el importe: el paciente paga su parte (el copago) y el resto queda pendiente del tercero. Lo que deben los terceros se lleva aparte, en **Facturación › Terceros** (la página de dinero, no la de Ajustes), y nunca se suma a lo que debe el paciente.
 
 ## Dar de alta un tercero
 
-::help-video{clip="billing--third-party-create" caption="Dar de alta una mutua con su tarifa por tipo de visita"}
+::help-video{clip="billing--third-party-create" caption="Dar de alta una mutua con su tarifa por tipo de cita"}
 ::
 
-1. Ve a **Ajustes › Terceros** y pulsa **Nuevo tercero**.
-2. Escribe el **Nombre** y elige el **Tipo** (aseguradora, médico-legal o empresa). Si quieres, añade **CIF / NIF**, **Dirección**, **Email**, **Teléfono**, **Persona de contacto** y **Notas**.
-3. En **Tarifas por tipo de visita**, pulsa **Añadir tarifa**, elige el **Tipo de visita** e indica lo que **Paga el tercero (€)** y lo que **Paga el paciente (€)**.
-4. Pulsa **Guardar**.
+1. Ve a **Ajustes › Cobros y facturas › Terceros** y pulsa **Nuevo tercero**.
+2. En el panel lateral, escribe el **Nombre** y elige el **Tipo** (**Aseguradora**, **Médico-legal** o **Empresa**). Si quieres, añade **CIF / NIF**, **Email**, **Teléfono**, **Persona de contacto**, **Dirección** y **Notas**.
+3. Pulsa **Crear**.
+4. Ya creado, el panel muestra **Tarifas por tipo de cita**: pulsa **Añadir tarifa**, elige el **Tipo de cita** e indica lo que **Paga** el tercero y el **Copago** que pone el paciente. Pulsa **Añadir**.
 
-Un tercero que ya se usa no se puede eliminar: pulsa **Retirar**. Los retirados quedan abajo y puedes **Volver a usar** cualquiera.
+Desde que existe, el tercero **se guarda solo**: cada campo se guarda al salir de él. Las tarifas son opcionales: solo rellenan los importes al cobrar una visita, y se pueden cambiar allí.
+
+La lista muestra cada tercero con su tipo, su CIF / NIF y cuántas tarifas tiene. Pulsa una fila para abrir su panel. Arriba, las pestañas **Activos** y **Retirados** (con su número) separan los que usas de los que has dejado de usar.
+
+### Retirar un tercero
+
+Un tercero que ya se usa no se puede eliminar: en su panel, pulsa **Retirar** y confirma. Deja de ofrecerse en las visitas nuevas, pero los pacientes que cubre y lo que ya debe se quedan como están. Los retirados están en la pestaña **Retirados**: ábrelos para **Volver a usar** uno o, si nunca se usó, **Eliminar**lo.
 
 Necesitas los permisos **Entrar en Ajustes** y **Facturación** (en el apartado de Ajustes del rol).
 

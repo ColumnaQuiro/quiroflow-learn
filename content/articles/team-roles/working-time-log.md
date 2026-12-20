@@ -69,7 +69,7 @@ If someone doesn't have to clock (a self-employed practitioner renting a room, s
 
 On **Shifts**:
 
-- A table with each person's shift for the week. Click a day to change that day only (write it like 09:00-14:00, 16:00-19:00; empty means off) and **Save**, or go back to their usual hours with **Usual**. The weekly pattern is changed in **Settings › Team**.
+- A table with each person's shift for the week. Click a day to change that day only (write it like 09:00-14:00, 16:00-19:00; empty means off) and **Save**, or go back to their usual hours with **Usual**. The weekly pattern is changed in **Settings › Clinic › Team**.
 - **Requests waiting**: each request shows how many working days it is, how many they have left and how many visits they have booked on those days. Click **Approve and block the calendar** or **Reject**.
 - If they have visits on those days when you approve, you'll see that their calendar is already blocked but the visits still need moving. **Move or cancel them** opens [Unplanned absence](/articles/calendar-appointments/recurring-and-blocking-time) already filled in.
 - **Holiday this year**: the days each person has (you can change them), taken, approved and left.
@@ -79,4 +79,4 @@ On **Shifts**:
 
 > **Good to know:** only working days count, Monday to Friday. Days the whole clinic is closed don't use up holiday.
 
-> **Good to know:** a shift is different from the hours a practitioner can be booked. The shift is set in **Settings › Team**, on the person's page (**Their shift**); booking hours under **Their hours**. See [Practitioner working hours](/articles/team-roles/practitioner-working-hours).
+> **Good to know:** a shift is different from the hours a practitioner can be booked. The shift is set in **Settings › Clinic › Team**, on the person's **Schedule** tab (**Their shift**); booking hours under **Their hours**. See [Practitioner working hours](/articles/team-roles/practitioner-working-hours).

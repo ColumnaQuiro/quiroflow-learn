@@ -39,7 +39,7 @@ order: 2
 ## The breakdowns
 
 - **Revenue by month**: **Total paid**, month by month, as a line.
-- **By payment method**: what was paid, by how it was taken (Cash, Card, Bizum…), with the names you set in Settings › Payments.
+- **By payment method**: what was paid, by how it was taken (Cash, Card, Bizum…), with the names you set in Settings › Payments & invoices › Payments.
 - **By practitioner**: what was paid, by whose money it is. A payment for a visit counts for that visit's practitioner. With no visit behind it (a bono, money on account, a quick receipt), it counts for the practitioner assigned to the patient on their record. If the patient has none, it shows as **Unassigned**.
 - **By service**: what was paid for. It splits the receipts paid in the period by what is on them: the service or product, the bono the session came from, or the visit's appointment type. It counts each line's full amount, including when it was paid with credit, because a session paid from the balance is still a session delivered. Anything that can't be identified shows as **Not identified**. Bono sales themselves don't appear here, because they have no receipt.
 

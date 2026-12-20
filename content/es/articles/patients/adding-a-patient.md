@@ -28,8 +28,8 @@ Al reservar una cita, busca al paciente en el panel de reserva; si no aparece, p
 
 ## Qué campos aparecen
 
-Qué campos salen en el formulario, y cuáles son obligatorios, lo decide tu clínica en **Ajustes › Campos de nuevo paciente**: cada campo puede estar **Oculto**, ser **Opcional** u **Obligatorio**. Los campos propios de tu clínica (por ejemplo, "Deporte que practica") se crean en **Ajustes › Campos personalizados** y también se pueden pedir al dar de alta. Consulta [Campos de nuevo paciente y fuentes de referencia](/es/articles/settings/patient-intake-fields).
+Qué campos salen en el formulario, y cuáles son obligatorios, lo decide tu clínica en **Ajustes › Ficha del paciente › Campos**: cada campo, en la columna **Al dar de alta**, puede estar **Oculto**, ser **Opcional** u **Obligatorio**. Los campos propios de tu clínica (por ejemplo, "Deporte que practica") se crean en esa misma página, en **Los tuyos**, y también se pueden pedir al dar de alta. Consulta [Campos del paciente](/es/articles/settings/patient-intake-fields) y [Tus propios campos](/es/articles/settings/custom-fields).
 
-Las opciones de **Origen de la referencia** son las fuentes de referencia de tu clínica (Google, Instagram, Recomendación…), que se gestionan en **Ajustes › Fuentes de referencia**.
+Las opciones de **Origen de la referencia** son los orígenes de tu clínica (Google, Instagram, Recomendación…), que se gestionan en **Ajustes › Ficha del paciente › Origen**; las **Etiquetas** se gestionan en **Etiquetas**. Consulta [Tipos de paciente, origen y etiquetas](/es/articles/settings/patient-types-and-tags).
 
 > **Ten en cuenta:** si el teléfono o algún campo propio no se pudo guardar, el paciente se crea igualmente y verás un aviso que empieza por "Paciente creado, pero…". Abre su ficha y vuelve a añadir lo que faltó.

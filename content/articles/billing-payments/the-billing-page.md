@@ -39,7 +39,7 @@ A quick receipt is for charging something that isn't a calendar appointment.
 
 The receipt is left outstanding. Collect it from its page or from the patient's **Money** tab, and the factura is issued at that moment.
 
-> **Good to know:** a quick receipt only offers services. Products are sold from the **Money** tab, so that they come off stock and carry their IVA: see [Selling products and tracking stock](/articles/billing-payments/products-and-stock). Services are created in **Settings › Services & Products** ([Appointment types and services](/articles/settings/appointment-types-and-services)).
+> **Good to know:** a quick receipt only offers services. Products are sold from the **Money** tab, so that they come off stock and carry their IVA: see [Selling products and tracking stock](/articles/billing-payments/products-and-stock). Services are created in **Settings › What you sell › Services** ([Services](/articles/billing-payments/services)).
 
 ## A receipt's page
 
@@ -66,4 +66,4 @@ If the clinic has WhatsApp connected and your role includes the **Recalls, waitl
 
 Patients with no phone, under age, or who don't want to be contacted are left out; you'll see how many before sending.
 
-> **Good to know:** each receipt's number comes from the receipt series, set in **Settings › Invoicing › Numbering** ([Invoicing settings](/articles/settings/billing-configuration)).
+> **Good to know:** each receipt's number comes from the receipt series, set in **Settings › Payments & invoices › Receipts › Numbering** ([Invoicing settings](/articles/settings/billing-configuration)).

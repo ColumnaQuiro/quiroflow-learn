@@ -53,6 +53,6 @@ Pulsa **Exportar** para descargar un archivo CSV con todos los pacientes que cum
 ## Desde aquí también
 
 - **Nuevo paciente** abre el formulario para dar de alta a alguien. Consulta [Añadir un paciente](/es/articles/patients/adding-a-patient).
-- **Importar** te lleva a **Ajustes › Importar**, para traer pacientes desde otro programa. Consulta [Importar tus datos](/es/articles/settings/importing-your-data).
+- **Importar** te lleva a **Ajustes › Datos y seguridad › Importar**, para traer pacientes desde otro programa. Consulta [Importar tus datos](/es/articles/settings/importing-your-data).
 
 Necesitas el permiso **Pacientes** en **Todos** o **Solo los suyos**. Con **Solo los suyos**, la lista muestra los pacientes que tienen una cita contigo o te tienen como profesional habitual.

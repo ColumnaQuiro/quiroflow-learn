@@ -26,7 +26,7 @@ Automations (reminders, birthdays, winning patients back) are on every plan; see
 
 - **New leads this month**, with those of the last 90 days underneath.
 - **Cost per lead**, **Cost per new patient** and **ROAS**: they appear as soon as ad spend is recorded for this month.
-- **Revenue attributed**: the estimated value of leads converted into patients. It's an estimate (the value you gave each lead, or the default in **Settings › Leads**), not what was invoiced.
+- **Revenue attributed**: the estimated value of leads converted into patients. It's an estimate (the value you gave each lead, or the default in **Settings › Acquisition › Leads**), not what was invoiced.
 - **Acquisition funnel**: how many leads reached each step, from new to converted, and where most drop off ("Biggest drop-off: N leads did not reach…"). **Review the pipeline** takes you to the leads board.
 - **Channels**: for each source (Meta Ads, Google Ads, Instagram, Web…), the **Spend**, **Leads**, **Booked**, shows and **Cost per new patient**.
 - **Needs attention**: leads waiting more than a week, AI replies waiting for approval, leads with no source, or no ad spend recorded.
@@ -44,6 +44,6 @@ For the cost per patient to be real, the dashboard needs to know what you spent 
 2. Type the month's amount and press Enter.
 3. Cost per lead and per new patient are recalculated.
 
-To have it filled in for you, connect **Meta Ads spend** in **Settings › Communication › WhatsApp** with your ad account ID and a read-only token. Nothing there can spend money.
+To have it filled in for you, connect **Meta Ads spend** in **Settings › Connections › Integrations** with your ad account ID and a read-only token. Nothing there can spend money.
 
 > **Good to know:** the dashboard covers the month to date and can't be filtered by date. Leads with no source count in the funnel but in no channel. The full report is under **Reports**.

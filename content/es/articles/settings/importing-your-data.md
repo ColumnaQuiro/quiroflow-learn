@@ -1,64 +1,88 @@
 ---
 title: Importar tus datos
-description: Trae a QuiroFlow tus pacientes, citas, cobros, bonos, notas y archivos desde PracticeHub, o tus pacientes desde un archivo CSV de cualquier otro programa.
+description: Trae a QuiroFlow tus pacientes, citas, cobros, bonos, notas y archivos desde PracticeHub, Quirocitas, QuiroHiro o Mindbody, o tus pacientes desde un archivo CSV de cualquier otro programa.
 collection: settings
 order: 8
 ---
 
-Si tu clínica viene de otro programa, no hace falta empezar de cero. En **Ajustes › Importar** puedes traer los registros de **PracticeHub** paso a paso, o los pacientes de **cualquier otro sistema** desde un archivo CSV. Cada paso enseña primero una vista previa de lo que va a cambiar: no se escribe nada hasta que lo confirmas.
+Si tu clínica viene de otro programa, no hace falta empezar de cero. En **Ajustes › Datos y seguridad › Importar** eliges el sistema del que vienes y QuiroFlow te muestra sus pasos como filas: **Pacientes**, **Citas**, **Bonos**... Cada paso enseña primero una vista previa de lo que va a escribir: no se escribe nada hasta que lo confirmas.
 
 Necesitas el permiso **Datos**.
+
+## Cómo funciona la página
+
+1. En **Importar desde**, elige el sistema: **PracticeHub**, **Quirocitas**, **QuiroHiro**, **Mindbody** u **Otro sistema** (un archivo con tus pacientes).
+2. Si el sistema pide una conexión (una **Clave API** o un **Acceso web**), aparece como una fila de **Conexión** con un botón **Conectar**. Pulsa, rellena los datos en el panel de la derecha y la fila pasa a **Conectada**. Su menú **⋯** tiene **Cambiar la clave** (o **Cambiar el acceso**) y **Desconectar**; desconectar no cambia nada de lo ya importado.
+3. Arriba ves el avance: «2 de 16 pasos hechos» y la **Última sincronización**.
+4. **Siguiente** te propone el paso que toca. **Ver qué se importa** abre ese paso en un panel a la derecha, con su vista previa.
+5. Los pasos hechos aparecen en **Hecho**, con lo que hay en el sistema anterior frente a lo que hay en QuiroFlow, y una nota si no cuadra («12 sin importar»). Los que quedan, en **Falta**, cada uno con su botón **Importar**.
+
+Pulsa el nombre de un paso hecho, o el icono de abrir de su fila, para volver a verlo o importarlo otra vez. Si hace falta, el botón de arriba, **Sincronizar todo** (PracticeHub) o **Importar todo**, lo hace de una vez.
+
+> **Ten en cuenta:** puedes repetir cualquier paso sin miedo: los registros se reconocen por su referencia del sistema anterior (y los pacientes, si no, por el correo), y no se duplican.
 
 ## Importar pacientes desde un CSV
 
 ::help-video{clip="settings--import-csv" caption="Importar pacientes desde un archivo CSV"}
 ::
 
-Sirve para cualquier programa que pueda exportar sus pacientes a un archivo CSV (o a Excel, guardado después como CSV).
+Sirve para cualquier programa que pueda exportar sus pacientes a un archivo CSV o Excel (.xlsx).
 
 1. Exporta tus pacientes desde tu programa actual.
-2. En **Ajustes › Importar**, en **Importar desde**, elige **Otro sistema** (**Pacientes desde un archivo CSV**).
-3. Arrastra el archivo a la zona de carga, o pulsa **busca un archivo**. QuiroFlow te dice cuántas filas ha detectado.
-4. Relaciona cada **Campo de QuiroFlow** con la **Columna en tu archivo**. QuiroFlow propone las que reconoce; corrige las que falten. Como mínimo hace falta **Nombre**.
-5. Si quieres, elige en **Importar a la clínica** la sede a la que pertenecen, y pulsa **Continuar**.
-6. Revisa el resumen: **Filas totales**, **Se importarán**, **Se actualizarán** y **Sin cambios / sin nombre**, con una muestra de los cambios en pacientes que ya existían.
-7. Pulsa **Importar…** (el botón dice cuántos se importan y cuántos se actualizan). Al terminar, **Ver pacientes** te lleva a la lista; **Importar otro archivo** empieza de nuevo.
+2. En **Ajustes › Datos y seguridad › Importar**, en **Importar desde**, elige **Otro sistema**.
+3. Pulsa **Ver qué se importa** en el paso **Pacientes**. En el panel, arrastra el archivo a la zona de carga o pulsa **busca un archivo**. QuiroFlow te dice cuántas filas ha detectado.
+4. Relaciona cada **Campo de QuiroFlow** con la **Columna en tu archivo**. QuiroFlow propone las que reconoce; corrige las que falten. Como mínimo hace falta el **Nombre**.
+5. Si quieres, elige en **Importar a la clínica** la sede a la que pertenecen, o una lista a la que añadir a todos; y marca el **Consentimiento de publicidad** solo si esas personas aceptaron recibir publicidad de la clínica. Pulsa **Continuar**.
+6. Revisa el resumen: **Filas totales**, **Se importarán**, **Se actualizarán** y las que no tienen cambios o nombre, con una muestra de los cambios en pacientes que ya existían.
+7. Pulsa **Importar N, actualizar N** (el botón dice cuántos se importan y cuántos se actualizan). Al terminar, un aviso te dice cuántos pacientes nuevos se importaron y cuántos se actualizaron, y el panel te ofrece **Ver pacientes** o **Importar otro archivo**.
 
-> **Ten en cuenta:** si tu archivo tiene un identificador propio de cada paciente, relaciónalo con **ID de registro (opcional — permite reimportar sin duplicar)**. Así puedes volver a importar el mismo archivo más adelante y QuiroFlow actualiza a los pacientes en lugar de duplicarlos. Sin ese identificador, los reconoce por el correo.
+> **Ten en cuenta:** si tu archivo tiene un identificador propio de cada paciente, relaciónalo con **ID de registro** (opcional: permite reimportar sin duplicar). Así puedes volver a importar el mismo archivo más adelante y QuiroFlow actualiza a los pacientes en lugar de duplicarlos. Sin ese identificador, los reconoce por el correo.
 
 ## Importar desde PracticeHub
 
-Para las clínicas que vienen de PracticeHub, QuiroFlow se conecta a su API y trae mucho más que los pacientes. La lista de la izquierda tiene los pasos en el orden en que conviene hacerlos; cada uno dice **Aún sin ejecutar** o cuántos registros ha importado.
+Para las clínicas que vienen de PracticeHub, QuiroFlow se conecta a su API y trae mucho más que los pacientes.
 
 ### 1. Conectar
 
-1. Elige **PracticeHub** en **Importar desde** y abre **Configurar › Conexión**.
-2. Rellena la **URL de PracticeHub**, la **Clave API** (en PracticeHub, **Developers → API Keys**) y **Tu correo electrónico** (PracticeHub lo pide como identificador). Si tu clínica ya está en PracticeHub 2.0, añade también la **Clave API de PracticeHub 2.0**, la que empieza por phk_.
-3. Pulsa **Probar conexión** y después **Guardar**. La conexión queda guardada para todos los pasos.
+1. Elige **PracticeHub** en **Importar desde**. Verás dos conexiones:
+   - **Clave API**: la usan casi todos los pasos y **Sincronizar todo**. Se guarda una vez. En PracticeHub, la creas en **Developers → API Keys**.
+   - **Acceso web**: tu usuario y contraseña de PracticeHub. Solo lo necesitan **Originales de facturas** y **Formularios firmados**, porque la API de PracticeHub no los da.
+2. Pulsa **Conectar** en la fila de la clave, rellena los datos y guarda. Si tu clínica ya está en PracticeHub 2.0, añade también la clave que empieza por phk_.
 
-### 2. Los pasos, en orden
+### 2. Los pasos
 
-- **1 · Registros**: **Pacientes** (va primero: todo lo demás se empareja con su paciente), **Tipos de cita** y **Citas**.
-- **2 · Dinero**: **Libro mayor** (las facturas y pagos tal como los tiene PracticeHub), **Bonos** y **Planes 2.0** (solo lectura, por ahora). Primero los pagos, para que cada bono sepa lo que queda pendiente.
-- **3 · Clínico**: **Notas de tratamiento**, **Planes de cuidados**, **Registros de pacientes**, **Notas adhesivas**, **Respuestas de formularios** (crea también una plantilla de documento por formulario) y **Archivos** (escaneos, fotos y PDF).
-- **Comprobar**: **Comprobar migración** (qué llegó y qué no) y **Comprobar un paciente** (un paciente, los dos sistemas lado a lado). Es solo lectura.
+- **Pacientes** (va primero: todo lo demás se empareja con su paciente), **Tipos de cita** y **Citas**.
+- **Bonos** y **Libro mayor** (las facturas y pagos tal como los tiene PracticeHub), **Originales de facturas**, **Productos** y **Domiciliaciones**. Primero los pagos, para que cada bono sepa lo que queda pendiente.
+- **Notas de tratamiento**, **Planes de cuidados**, **Registros de pacientes**, **Notas adhesivas**, **Respuestas de formularios** (crea también una plantilla de documento por formulario), **Formularios firmados**, **Ejercicios** y **Archivos** (escaneos, fotos y PDF).
+- En el menú **⋯** de arriba: **Comprobar la migración** (qué llegó y qué no) y **Planes 2.0 de PracticeHub (solo lectura)**.
 
-En cada paso, pulsa el botón de leer, revisa la vista previa (**Muestra de cambios**) y confirma con el botón de importar.
+En cada paso, abre el panel, revisa la vista previa y confirma con el botón de importar.
 
-> **Ten en cuenta:** puedes repetir cualquier paso sin miedo: los pacientes se reconocen por su referencia de PracticeHub (y si no, por el correo), y nunca se duplican. Si sigues usando PracticeHub unos días mientras empiezas con QuiroFlow, vuelve a pasar los pasos para traer lo nuevo.
+> **Ten en cuenta:** si sigues usando PracticeHub unos días mientras empiezas con QuiroFlow, vuelve a pasar los pasos para traer lo nuevo.
 
-> **Ten en cuenta:** las citas importadas llevan el nombre del profesional de PracticeHub. Si ese nombre aún no es nadie de tu equipo, vincúlalo en **Ajustes › Equipo › Nombres importados sin vincular**. Consulta [Invitar a tu equipo](/es/articles/team-roles/inviting-your-team).
+> **Ten en cuenta:** las citas importadas llevan el nombre del profesional de PracticeHub. Si ese nombre aún no es nadie de tu equipo, vincúlalo en **Ajustes › Clínica › Equipo**. Consulta [Invitar a tu equipo](/es/articles/team-roles/inviting-your-team).
 
-Para dejar de usar la conexión, pulsa **Desconectar**: se borra la clave API y no cambia nada de lo ya importado.
+## Quirocitas, QuiroHiro y Mindbody
 
-## Archivos
+Funcionan igual: eliges el sistema, lo conectas (en Quirocitas y Mindbody con un **Acceso web**; en QuiroHiro con una **Clave API** de solo lectura) y recorres sus pasos.
 
-::help-video{clip="settings--files" caption="Comprimir los archivos de los pacientes"}
-::
+- **Quirocitas**: **Leer Quirocitas** hace primero una copia de cada ficha en el servidor (no escribe nada) y después **Pacientes**, **Citas**, **Historial clínico y llamadas**, **Archivos y fotos**, **Bonos** y **Pagos y facturas**. **Importar todo** los hace seguidos.
+- **QuiroHiro**: **Pacientes**, **Citas**, **Fichas y notas** y, solo si la clínica cobra con QuiroHiro, **Pagos y bonos**.
+- **Mindbody**: **Pacientes**, **Citas**, **Bonos** y **Pagos**.
 
-**Ajustes › Archivos** cuenta los escaneos, fotos y PDF de tus pacientes (**Archivos en pacientes**) y tiene dos trabajos para ordenarlos tras una migración:
+En QuiroHiro y Mindbody, abrir un paso te dice que «llega con Importar todo»: no hay pasos sueltos, se trae todo en una sola ejecución.
 
-- **Archivos que llegaron sin su contenido**: aparecen en la ficha con su nombre y fecha, pero no se pueden abrir. **Traer de PracticeHub** te lleva a **Importar › Archivos** para descargarlos, si PracticeHub aún los tiene; **Cuáles** te enseña la lista.
-- **Comprimir**: vuelve a guardar los PDF e imágenes con calidad alta, entre un 40 y un 60 % más pequeños sin diferencia en pantalla. Pulsa **Comprimir N archivos** y mantén la página abierta mientras trabaja; **Detener** lo para y puedes seguir otro día.
+## Archivos que llegaron sin su contenido
 
-> **Ten en cuenta:** los archivos que subes en QuiroFlow, y los que trae **Importar › Archivos**, ya se comprimen al llegar. Comprimir solo hace falta para los que llegaron antes.
+La página **Archivos** de Ajustes ya no existe. Con PracticeHub, el paso **Archivos** dice cuántos archivos llegaron sin contenido («124 sin contenido»; se ven en la ficha con su nombre y fecha, pero no se pueden abrir) y su fila tiene el botón **Traer N** para descargarlos, si PracticeHub aún los tiene.
+
+Los PDF y las imágenes se comprimen solos, en segundo plano, cuando termina una importación: no hay que hacer nada.
+
+## Probar antes de importar
+
+Si todavía no has elegido sistema, **Probar antes de importar** te deja conocer QuiroFlow con pacientes inventados.
+
+1. Pulsa **Cargar datos de ejemplo**. Se crean pacientes de prueba con sus citas, cobros y notas; llevan la marca «Ejemplo», nunca reciben mensajes y no generan facturas.
+2. Cuando quieras, pulsa **Borrar datos de ejemplo** y confirma. Lo que hayas creado tú se queda como está.
+
+Además, la primera vez que importes algo, QuiroFlow borra antes los datos de ejemplo («Antes se borrarán los datos de ejemplo»), para que nada de lo importado se empareje con ellos.

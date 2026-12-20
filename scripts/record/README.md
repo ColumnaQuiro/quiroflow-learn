@@ -53,8 +53,9 @@ NUXT_PUBLIC_HELP_VIDEO_BASE=http://localhost:3962 npm run dev
 SUPABASE_SERVICE_ROLE_KEY=... node scripts/record/upload.mjs [filter]
 ```
 
-Uploads to the public `help-videos` bucket of the production project (created
-on first run). Names are stable, so a re-record replaces the clip in place.
+Uploads to the public `help-videos` bucket of QuiroFlow's production Storage at
+`api.quiroflow.com` (created on first run), with the app's service-role key.
+Names are stable, so a re-record replaces the clip in place.
 
 ## Writing a clip
 

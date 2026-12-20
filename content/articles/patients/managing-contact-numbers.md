@@ -34,7 +34,7 @@ In the same dialog, the **Communication preferences** section decides how this p
 
 Click **Save** when you're done.
 
-> **Good to know:** if reminders are switched off for the whole clinic, you'll see a notice: none is sent until they're switched on in **Settings › Messages**. See [Confirmations and reminders](/articles/communications/confirmations-and-reminders).
+> **Good to know:** if reminders are switched off for the whole clinic, you'll see a notice: none is sent until they're switched on in **Settings › Communication › Messages**. See [Confirmations and reminders](/articles/communications/confirmations-and-reminders).
 
 ## Do not contact
 

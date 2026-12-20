@@ -5,21 +5,27 @@ collection: billing-payments
 order: 9
 ---
 
-When an insurer, a mutua or a company pays all or part of a patient's visits, in QuiroFlow it is a **third party**. When charging the visit you split the amount: the patient pays their share (the copago) and the rest is owed by the third party. What third parties owe is tracked separately, under **Billing › Third parties**, and is never added to what the patient owes.
+When an insurer, a mutua or a company pays all or part of a patient's visits, in QuiroFlow it is a **third party**. When charging the visit you split the amount: the patient pays their share (the copago) and the rest is owed by the third party. What third parties owe is tracked separately, under **Billing › Third parties** (the money page, not the Settings one), and is never added to what the patient owes.
 
 ## Adding a third party
 
-::help-video{clip="billing--third-party-create" caption="Adding a mutua with its rate per type of visit"}
+::help-video{clip="billing--third-party-create" caption="Adding a mutua with its rate per appointment type"}
 ::
 
-1. Go to **Settings › Third parties** and click **New third party**.
-2. Enter the **Name** and choose the **Type** (insurer, medico-legal or company). Optionally, add **CIF / NIF**, **Address**, **Email**, **Phone**, **Contact** and **Notes**.
-3. Under **Rates by type of visit**, click **Add rate**, choose the **Type of visit** and set what the **Third party pays (€)** and what the **Patient pays (€)**.
-4. Click **Save**.
+1. Go to **Settings › Payments & invoices › Third parties** and click **New third party**.
+2. In the side panel, enter the **Name** and choose the **Type** (**Insurer**, **Medico-legal** or **Company**). Optionally, add **CIF / NIF**, **Email**, **Phone**, **Contact**, **Address** and **Notes**.
+3. Click **Create**.
+4. Once created, the panel shows **Rates by appointment type**: click **Add rate**, choose the **Appointment type** and set what the third party **Pays** and the **Copago** the patient adds. Click **Add**.
 
-A third party already in use can't be deleted: click **Retire**. Retired ones are listed below and you can **Use again** any of them.
+From then on the third party **saves itself**: each field is saved when you leave it. Rates are optional: they only fill in the amounts when a visit is charged, and can be changed there.
 
-You need the **Open Settings** and Settings **Billing** permissions.
+The list shows each third party with its type, its CIF / NIF and how many rates it has. Click a row to open its panel. The **Active** and **Retired** tabs at the top (with their count) separate the ones you use from the ones you've stopped using.
+
+### Retiring a third party
+
+A third party already in use can't be deleted: in its panel, click **Retire** and confirm. It is no longer offered for new visits, but the patients it covers and what it already owes stay as they are. Retired ones are on the **Retired** tab: open one to **Use again** or, if it was never used, **Delete** it.
+
+You need the **Open Settings** and Settings **Billing** permissions (in the role's Settings section).
 
 ## Adding cover to a patient
 

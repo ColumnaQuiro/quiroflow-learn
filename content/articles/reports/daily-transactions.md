@@ -34,7 +34,7 @@ What **isn't money coming in** is listed in the table but not added up:
 - **Receipt**: the number of the receipt it pays. A dash (—) means the payment doesn't settle a particular receipt, such as a bono sale or money on account.
 - **For**: what the money was for: **Visit**, **Bono**, **Membership** or **On account**. It helps tell two identical payments from the same patient apart: is it a double charge, or a visit plus a prepayment?
 - **Practitioner**: the visit's; with no visit, the practitioner assigned to the patient; if none, **Unassigned**. It is the same rule as [Income & Payments](/articles/reports/income-and-payments).
-- **Method**: how it was taken, with the names from Settings › Payments.
+- **Method**: how it was taken, with the names from Settings › Payments & invoices › Payments.
 
 > **Good to know:** the day runs from 00:00 to 23:59 of the chosen date, by the time the payment was recorded. A payment recorded the next day shows on the next day, even if the visit was the day before.
 

@@ -28,7 +28,7 @@ Las horas en las que nadie trabaja aparecen rayadas con el texto **Fuera de hora
 
 La vista y la pestaña que elegiste se recuerdan en ese navegador la próxima vez que abras el calendario.
 
-> **Ten en cuenta:** la ocupación del mes se calcula con los horarios de los profesionales. Si nadie tiene horario, verás "Pon los horarios en Ajustes › Equipo para ver la ocupación de cada día." Consulta [Horario laboral de un profesional](/es/articles/team-roles/practitioner-working-hours).
+> **Ten en cuenta:** la ocupación del mes se calcula con los horarios de los profesionales. Si nadie tiene horario, verás "Pon los horarios en Ajustes › Clínica › Equipo para ver la ocupación de cada día." Consulta [Horario laboral de un profesional](/es/articles/team-roles/practitioner-working-hours).
 
 En la vista **Día** caben hasta seis citas solapadas una al lado de otra, y en las vistas de semana hasta cuatro; si hay más, se agrupan en un botón "+N más" que abre ese momento en vista Día. En la vista de semana, la cabecera de cada día indica también cuántas citas tiene **sin confirmar** y cuántos pacientes **deben** dinero.
 

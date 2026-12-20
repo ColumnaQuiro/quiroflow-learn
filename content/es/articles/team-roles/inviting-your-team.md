@@ -5,7 +5,7 @@ collection: team-roles
 order: 1
 ---
 
-Cada persona de tu clínica entra en QuiroFlow con su propio usuario. Para añadir a alguien le mandas una invitación desde **Ajustes › Equipo**: le llega un enlace y, al abrirlo, crea su usuario y entra directamente en tu clínica con el rol que elegiste. No compartáis un usuario entre varias personas: así cada uno ve lo que le toca y el [registro de actividad](/es/articles/security-privacy/activity-log) sabe quién hizo qué.
+Cada persona de tu clínica entra en QuiroFlow con su propio usuario. Para añadir a alguien le mandas una invitación desde **Ajustes › Clínica › Equipo**: le llega un enlace y, al abrirlo, crea su usuario y entra directamente en tu clínica con el rol que elegiste. No compartáis un usuario entre varias personas: así cada uno ve lo que le toca y el [registro de actividad](/es/articles/security-privacy/activity-log) sabe quién hizo qué.
 
 Necesitas el permiso **Equipo** (las personas propietarias lo tienen siempre).
 
@@ -14,7 +14,7 @@ Necesitas el permiso **Equipo** (las personas propietarias lo tienen siempre).
 ::help-video{clip="team--invite" caption="Invitar a una recepcionista que no atiende pacientes"}
 ::
 
-1. Ve a **Ajustes › Equipo** y pulsa **Invitar**. Se abre **Invitar al equipo**.
+1. Ve a **Ajustes › Clínica › Equipo** y pulsa **Invitar**. Se abre **Invitar al equipo**.
 2. **Email**: le enviamos el enlace a esa dirección. Si no tiene email, déjalo vacío y comparte tú el enlace (por WhatsApp, por ejemplo).
 3. **Nombre (opcional)**: para reconocer la invitación en la lista.
 4. **Rol**: **Propietario**, **Profesional**, **Recepción** o cualquier rol que hayas creado. Decide qué puede ver y hacer; puedes cambiarlo cuando quieras. Consulta [Roles y permisos](/es/articles/team-roles/roles-and-permissions).
@@ -40,7 +40,7 @@ Esto es lo que hace la persona invitada:
 
 ## Las invitaciones pendientes
 
-En **Ajustes › Equipo**, **Invitaciones pendientes** lista las que nadie ha aceptado todavía. En cada una puedes:
+En **Ajustes › Clínica › Equipo**, **Invitaciones pendientes** lista las que nadie ha aceptado todavía. En cada una puedes:
 
 - **Copiar enlace**, para mandarlo tú.
 - **Reenviar email**, si la invitación tenía correo.
@@ -60,4 +60,4 @@ Si has importado tus datos desde otro programa, puede que algunas citas lleguen 
 
 ## Y después
 
-Cuando alguien ya está en el equipo, todo lo demás (su rol, sus sedes, su horario, si se le puede reservar online, desactivarle cuando se va) está en su ficha. Consulta [Gestionar a las personas del equipo](/es/articles/team-roles/managing-team-members).
+Cuando alguien ya está en el equipo, todo lo demás (su rol, sus sedes, su horario, si se le puede reservar online, desactivarle cuando se va) está en su ficha, con sus pestañas **Perfil y acceso** y **Agenda**. Consulta [Gestionar a las personas del equipo](/es/articles/team-roles/managing-team-members).

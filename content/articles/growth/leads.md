@@ -32,11 +32,11 @@ The columns are the funnel stages: **New Lead**, **Contacted**, **Qualified**, *
 
 From there you can send a **Message** (opens their conversation in the Inbox), **Call** or **Book appointment**.
 
-> **Good to know:** many stages move on their own: to contacted when someone talks to them, to booked when an appointment is made, to showed when they check in. Leads only move forward; lost is set by hand and they never leave it. The rules are in **Settings › Leads**.
+> **Good to know:** many stages move on their own: to contacted when someone talks to them, to booked when an appointment is made, to showed when they check in. Leads only move forward; lost is set by hand and they never leave it. The rules are in **Settings › Acquisition › Leads**.
 
 ## Estimated value
 
-Each lead can have an **Estimated value** in euros (what you expect them to be worth as a patient). It feeds the board's total and the revenue attributed on the Overview. To change it, click the value on the lead, type the amount in **Estimated value in euros** and click **Save**. Leave it empty and the default from **Settings › Leads** is used, marked "(default)".
+Each lead can have an **Estimated value** in euros (what you expect them to be worth as a patient). It feeds the board's total and the revenue attributed on the Overview. To change it, click the value on the lead, type the amount in **Estimated value in euros** and click **Save**. Leave it empty and the default from **Settings › Acquisition › Leads** is used, marked "(default)".
 
 ## Converting to a patient
 
@@ -51,7 +51,7 @@ When the lead books or comes in, convert them: their patient record is created a
 
 Once converted, the button becomes **Open patient record**. You can also convert from the conversation in the [Inbox](/articles/communications/the-shared-inbox), with **Convert to patient**.
 
-> **Good to know:** in **Settings › Leads** you can make conversion automatic after one or more visits.
+> **Good to know:** in **Settings › Acquisition › Leads** you can make conversion automatic after one or more visits.
 
 ## If the board is empty
 

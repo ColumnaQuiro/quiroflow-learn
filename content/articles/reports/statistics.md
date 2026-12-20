@@ -12,9 +12,9 @@ order: 7
 
 ## Before you start: each appointment type's stage
 
-Statistics doesn't look at the appointment's name, but at the **Treatment stage** of its appointment type: **First visit**, **First visit (offer)**, **Report / exam findings**, **Revision / check-up**, **Maintenance**, **Adjustment** or **Other**. It's set in **Settings › Appointment Types**, when you open each type (see [Appointment types and services](/articles/settings/appointment-types-and-services)).
+Statistics doesn't look at the appointment's name, but at the **Which visit it is** of its appointment type: **First visit**, **First visit (offer)**, **Report / exam findings**, **Revision / check-up**, **Maintenance**, **Adjustment** or **Other**. It's set in **Settings › Scheduling › Appointment Types**, when you open each type (see [Appointment types and services](/articles/settings/appointment-types-and-services)).
 
-If any type has no stage, the report warns you at the top in yellow: "Not counted anywhere below, because they have no stage yet: …", with a link to **Settings → Appointment Types**.
+If any type has no stage, the report warns you at the top in yellow: "Not counted anywhere below, because they have no stage yet: …", with a link to **Settings › Scheduling › Appointment Types**.
 
 ## Reading the report
 

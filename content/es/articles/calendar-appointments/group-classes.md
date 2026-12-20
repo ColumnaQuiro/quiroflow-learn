@@ -9,9 +9,9 @@ Una clase en grupo es una sesión con varias plazas, como pilates o escuela de e
 
 ## Antes de empezar: un tipo de cita con plazas
 
-Las clases salen de un tipo de cita con plazas. En **Ajustes › Tipos de cita**, abre el tipo (o crea uno, por ejemplo "Pilates suelo") y en **Clase en grupo** indica las plazas (entre 2 y 200). Consulta [Tipos de cita y servicios](/es/articles/settings/appointment-types-and-services).
+Las clases salen de un tipo de cita con plazas. En **Ajustes › Agenda › Tipos de cita**, abre el tipo (o crea uno, por ejemplo "Pilates suelo") y en **Sesión en grupo** indica las plazas (entre 2 y 200). Consulta [Tipos de cita](/es/articles/settings/appointment-types-and-services).
 
-Si no hay ninguno, el diálogo de clases te lo recuerda: "Ningún tipo de cita es una clase todavía. Dale plazas en Ajustes › Tipos de cita."
+Si no hay ninguno, el diálogo de clases te lo recuerda: "Ningún tipo de cita es una clase todavía. Dale plazas en Ajustes › Agenda › Tipos de cita."
 
 ## Poner una clase en la agenda
 

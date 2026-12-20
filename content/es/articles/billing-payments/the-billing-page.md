@@ -39,7 +39,7 @@ Un recibo rápido sirve para cobrar algo que no es una cita del calendario.
 
 El recibo queda pendiente. Cóbralo desde su página o desde la pestaña **Dinero** del paciente, y en ese momento se emite la factura.
 
-> **Ten en cuenta:** en el recibo rápido solo se ofrecen servicios. Los productos se venden desde la pestaña **Dinero**, para que se descuenten del stock y lleven su IVA: lo explica [Vender productos y llevar el stock](/es/articles/billing-payments/products-and-stock). Los servicios se crean en **Ajustes › Servicios y productos** ([Tipos de cita y servicios](/es/articles/settings/appointment-types-and-services)).
+> **Ten en cuenta:** en el recibo rápido solo se ofrecen servicios. Los productos se venden desde la pestaña **Dinero**, para que se descuenten del stock y lleven su IVA: lo explica [Vender productos y llevar el stock](/es/articles/billing-payments/products-and-stock). Los servicios se crean en **Ajustes › Lo que vendes › Servicios** ([Servicios](/es/articles/billing-payments/services)).
 
 ## La página de un recibo
 
@@ -66,4 +66,4 @@ Si la clínica tiene WhatsApp conectado y tu rol incluye el permiso **Recordator
 
 Quedan fuera los pacientes sin teléfono, los menores de edad y los que no quieren ser contactados; antes de enviar verás cuántos.
 
-> **Ten en cuenta:** el número de cada recibo sale de la serie de recibos, que configuras en **Ajustes › Facturación › Numeración** ([Ajustes de facturación](/es/articles/settings/billing-configuration)).
+> **Ten en cuenta:** el número de cada recibo sale de la serie de recibos, que configuras en **Ajustes › Cobros y facturas › Recibos › Numeración** ([Ajustes de facturación](/es/articles/settings/billing-configuration)).

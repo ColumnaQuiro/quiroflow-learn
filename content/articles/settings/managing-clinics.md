@@ -1,82 +1,75 @@
 ---
 title: Managing your clinics
-description: Add locations and complete each one -- address and contact, opening hours, time zone, billing details, logo -- and archive them when they close.
+description: Add locations and complete each one -- address and contact, opening hours, time zone, fiscal data, logo -- and archive them when they close.
 collection: settings
-order: 2
+order: 4
 ---
 
-In QuiroFlow, each place you work from is a **location** (a clinic). Your account starts with the one you created when you signed up, and you can add more. Each location has its own opening hours, closures and holidays, contact details, time zone, rooms and check-in portal. Everything is managed in **Settings → Clinics**.
+In QuiroFlow, each place you work from is a **location** (a clinic). Your account starts with the one you created when you signed up and you can add more. Each location has its own hours, closures and holidays, contact details, time zone, rooms and check-in portal. It's all managed in **Settings › Clinic › Clinics**.
 
 You need the **Clinic and diary** permission.
 
-## The clinics list
+## The list of clinics
 
-Each card shows the essentials: whether it has **Online booking**, whether it's the one that **Issues facturas**, whether it has **No tax ID**, today's hours (**Closed today**, **No opening hours set**…), phone and address. Click one to open its page.
+Each row shows the location's initials, its name and a line with the address, phone, today's hours (**Closed today**, **No opening hours set**…) and time zone. On the right, a dot says whether **Online booking** is open or closed. Click a row to open its page.
 
-If your plan limits locations, the top of the page shows how many you use. There's no limit during the free trial.
+Below you see how many locations you use of those your plan includes (**N of M locations included in your plan**, with **See plans**). During the free trial there is no limit. If your account is a single taxpayer, a note reminds you that invoices carry the first location's details; they're changed in **Invoicing**.
 
-Who works at each location isn't set here but on each person's page, in **Settings → Team** (**Clinics**).
+Who works at each location isn't set here but on each person's page, in **Settings › Clinic › Team** (**Schedule** tab, **Clinics**).
 
 ## Adding a location
 
-::help-video{clip="settings--add-clinic" caption="Adding a second location and filling in its address"}
+::help-video{clip="settings--add-clinic" caption="Adding a second location and completing its address"}
 ::
 
 1. Click **Add location**.
-2. Enter the **Name** (your team sees it in the clinic picker and patients see it on online booking) and choose the **Time zone**.
-3. Click **Add location**. Its page opens.
-4. Fill in the **Address**, **Phone** and **Email**, and click **Save changes**.
-5. Don't forget the **Hours** (further down): a location without hours offers no slots to online booking.
+2. Type the **Name** (your team sees it in the clinic switcher and patients on online booking) and choose the **Time zone**.
+3. Confirm with **Add location**. Its page opens.
+4. Complete the **Address**, **Phone** and **Email** (they save themselves).
+5. Don't forget the **Hours** (below): a location without hours offers no slots to online booking.
 
-If your plan includes no more locations, you'll see **Your plan has no more locations** with **See plans**. See [Your subscription](/articles/settings/subscription).
+If your plan includes no more locations, you'll see **Your plan has no more locations** with **Go to Subscription**. See [Your subscription](/articles/settings/subscription).
 
 ## Each location's page
 
-The page is split into sections: **The location**, **Contact**, **Hours**, **Closures**, **Time zone**, **Billing details**, **Logo**, **Check-in portal** and **Close this location**. A single **Save changes** saves the fields; closures, the logo and the check-in portal save by themselves as soon as you change them.
+The page **saves itself**: every change is saved as you make it and you'll see **Saved**. It has two tabs: **The location** and **Hours and calendar**.
 
-### The location and contact
+### The «The location» tab
 
-- **Address**: shown on your invoices and receipts, and on online booking.
-- **Phone** and **Email**: shown to patients when they book online and at the foot of confirmation and reminder emails. Your WhatsApp templates and automatic emails can use them as the clinic's phone and address. Leave them empty to show nothing.
+- **Name**, **Address**, **Phone**, **Email** and **Country**. The address shows on your invoices and receipts and on online booking. The phone and email are shown to patients when they book and at the foot of confirmation and reminder emails; your templates can use them as **Clinic phone** and **Clinic address**. Leave them empty if you don't want to show them.
+- **Invoices and front desk**:
+  - **Fiscal details**: legal name and NIF. The whole account is a single taxpayer: every invoice carries the legal name and NIF of the first location you created, whichever location issues it; what changes per location is the address, the footer and the logo. They're edited in **Invoicing**, not here. See [Receipts, invoices and rectifications](/articles/invoices-verifactu/receipts-and-invoices).
+  - **Logo**: the clinic's brand logo, or **Use one of its own** for this location. It shows on the location's invoices and receipts.
+  - **Check-in portal**: a tablet at the front desk where patients say they've arrived. You switch it on here, per location; with it on, the tablet link appears (**Copy** or **Open**). How it works is in [Checking in](/articles/calendar-appointments/check-in).
 
-### Opening hours
+### The «Hours and calendar» tab
+
+It also opens with `#horario` at the end of the address. It has three blocks.
 
 ::help-video{clip="settings--clinic-hours" caption="Setting the clinic's opening hours"}
 ::
 
-1. Under **Hours**, switch on each day you open and set the opening and closing time.
-2. To close at lunchtime, click **+ Range** and add the afternoon range.
-3. **Copy Monday to Tuesday–Friday** repeats Monday across the rest of the week.
-4. Click **Save changes**.
+**Opening hours**
 
-These are the default hours: the calendar uses them, as do online booking when the patient picks "any practitioner", the API and every practitioner without hours of their own. Below, QuiroFlow tells you how many practitioners at that location have their own hours; for them, theirs apply, not these. See [A practitioner's working hours](/articles/team-roles/practitioner-working-hours).
+1. Switch on each day you open (for example **Open on Monday**) and set the opening and closing time.
+2. To close at midday, add a second range with the add-range button and set the afternoon one.
 
-### Closures and holidays
+These are the default hours: used by the calendar, by online booking when the patient picks "any practitioner", by the API and by every practitioner without their own hours. Below, QuiroFlow tells you how many practitioners at that location have their own hours (with **See in Team**); theirs apply, not these. See [A practitioner's working hours](/articles/team-roles/practitioner-working-hours).
 
-Whole days the location is closed (bank holidays, the clinic's holidays) are covered in [Holidays and closures](/articles/settings/holidays-and-closures).
+**Holidays and closures**
 
-### Time zone and calendar slot
+The whole days when the location is closed (holidays, the clinic's own breaks) are explained in [Holidays and closures](/articles/settings/holidays-and-closures).
 
-- **Time zone**: decides the times online booking offers and the time shown in confirmation and reminder emails. Changing it moves no appointment: each one keeps its exact moment.
-- **Calendar slot**: how finely the calendar grid is divided (10, 15, 20, 30 or 60 minutes). With 15 min you'll see 9:00, 9:15, 9:30… It doesn't change how long an appointment lasts: appointment types decide that.
+**Calendar**
 
-### Billing details
+- **Time zone**: decides the times online booking offers and the time shown in confirmation and reminder emails. Changing it doesn't move any appointment: each keeps its exact moment.
+- **Calendar slot**: how often the grid is divided (5, 10, 15, 20, 30 or 60 minutes). With 15 min you'll see 9:00, 9:15, 9:30… It doesn't change how long an appointment lasts: appointment types decide that.
 
-**Legal name**, **Tax ID** and **Invoice footer**. The whole account is a single taxpayer: every factura carries the legal name and tax ID of the first location you created, whichever location issues it. Other locations show that their facturas are issued under that first location's details; what changes per location is the address, the footer and the logo. Without a tax ID no factura can be issued. See [Receipts and invoices](/articles/invoices-verifactu/receipts-and-invoices).
+## Archiving or deleting a location
 
-### Logo
+In the location's header, the **⋯** menu (**More actions: archive or delete**) has two options:
 
-Click **Upload** (or **Replace**). It saves at once and is shown on invoices and the online booking page.
+- **Archive**: for a location you no longer use. It leaves the clinic switcher, the calendar and online booking, but its appointments, patients and invoices are kept, and you can reactivate it whenever you like: in the list, **Archived (N)** shows them with **Reactivate**.
+- **Delete**: only for a location with no appointments at all, such as one made by mistake. You're asked to type the location's name to confirm. It's removed entirely with its rooms and closures; its patients stay, with no location assigned.
 
-### Check-in portal
-
-A tablet at reception where patients say they've arrived. It's switched on and set up here, per location; how it works is covered in [Checking patients in](/articles/calendar-appointments/check-in).
-
-## Closing a location
-
-Under **Close this location** there are two options:
-
-- **Archive…**: for a location you no longer use. It disappears from the clinic picker, the calendar and online booking, but its appointments, patients and invoices are kept, and you can reactivate it whenever you like from **Archived** in the list.
-- **Delete…**: only for a location with no appointments at all, such as one created by mistake. It's removed entirely with its rooms and closures; its patients stay, with no location assigned.
-
-> **Good to know:** if the location has appointments from today on, move them to another location or cancel them before archiving, so no patient is left with an appointment at a closed location. You can't archive your only active location, or delete the location whose billing details go on your invoices.
+> **Good to know:** if the location has appointments from today on, move them to another location or cancel them before archiving, so no patient is left with an appointment at a closed location. You can't archive your only active location, nor delete the location whose fiscal details are on the invoices.

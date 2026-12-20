@@ -69,7 +69,7 @@ Si alguien no tiene que fichar (por ejemplo, un autónomo que alquila una sala),
 
 En **Turnos**:
 
-- Una tabla con el turno de cada persona en la semana. Pulsa un día para cambiar solo ese día (escríbelo así: 09:00-14:00, 16:00-19:00; vacío es libre) y **Guardar**, o vuelve a su horario con **Habitual**. El horario semanal se cambia en **Ajustes › Equipo**.
+- Una tabla con el turno de cada persona en la semana. Pulsa un día para cambiar solo ese día (escríbelo así: 09:00-14:00, 16:00-19:00; vacío es libre) y **Guardar**, o vuelve a su horario con **Habitual**. El horario semanal se cambia en **Ajustes › Clínica › Equipo**.
 - **Solicitudes pendientes**: cada solicitud dice cuántos días laborables son, cuántos le quedan y cuántas visitas tiene esos días. Pulsa **Aprobar y bloquear agenda** o **Rechazar**.
 - Si al aprobar tiene visitas esos días, verás que su agenda ya está bloqueada pero faltan por mover las visitas. **Moverlas o cancelarlas** abre la [Ausencia imprevista](/es/articles/calendar-appointments/recurring-and-blocking-time) ya rellenada.
 - **Vacaciones del año**: los días que tiene cada persona (puedes cambiarlos), los usados, los aprobados y los que le quedan.
@@ -79,4 +79,4 @@ En **Turnos**:
 
 > **Ten en cuenta:** solo cuentan los días laborables, de lunes a viernes. Los días que cierra toda la clínica no gastan vacaciones.
 
-> **Ten en cuenta:** el turno es distinto del horario en que se puede reservar a un profesional. El turno se pone en **Ajustes › Equipo**, en la página de la persona (**Su turno**); el horario de reservas, en **Su horario**. Consulta [Horario laboral de un profesional](/es/articles/team-roles/practitioner-working-hours).
+> **Ten en cuenta:** el turno es distinto del horario en que se puede reservar a un profesional. El turno se pone en **Ajustes › Clínica › Equipo**, en la pestaña **Agenda** de la persona (**Su turno**); el horario de reservas, en **Su horario**. Consulta [Horario laboral de un profesional](/es/articles/team-roles/practitioner-working-hours).

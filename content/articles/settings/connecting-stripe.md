@@ -1,28 +1,48 @@
 ---
 title: Payment methods and Stripe
-description: Choose which methods payments are recorded with, and connect Stripe to save cards, charge in instalments and sell online.
+description: Choose which methods payments are recorded with, see the status of Stripe and GoCardless, and connect Stripe to save cards, charge in instalments and sell online.
 collection: settings
 order: 8
 ---
 
-**Settings › Payments** brings together how money comes into your clinic: the **payment methods** staff choose when recording a payment (cash, card, Bizum…) and the **Stripe** connection for the card charges QuiroFlow makes for you.
+**Settings › Payments & invoices › Payments** brings together how money comes into your clinic: the **payment methods** staff choose when recording a payment (cash, card, Bizum…) and the status of **automatic payments** (Stripe for cards, GoCardless for SEPA direct debit).
 
-You need the **Open Settings** and Settings **Billing** permissions.
+The page **shows** those connections but **you don't connect them here**: Stripe and GoCardless are connected in **Settings › Connections › Integrations** ([Integrations](/articles/settings/integrations)).
+
+You need the **Open Settings** and Settings **Billing** permissions (in the role's Settings section).
 
 ## Payment methods
 
 ::help-video{clip="billing--payment-methods" caption="Adding a payment method and no longer offering another"}
 ::
 
-**Cash**, **Card**, **Bank transfer**, **Bizum** and **Other** come ready-made. Next to each you see how many times it has been used.
+**Cash**, **Card**, **Bank transfer**, **Bizum** and **Other** come ready-made. Next to each you see how many times it has been used ("79 payments" or "Not used").
 
-- **Add one**: type the name under **New payment method** (for example "Cheque") and click **Add**.
-- **Stop offering it**: turn off its **Offered** switch. It disappears from payment forms and payments already recorded keep it.
-- **Delete it**: only if it has never been used. If it has payments, turn it off instead.
+- **Add one**: click **Add method**, type the name (for example "Cheque") and click **Add**.
+- **Rename it**: with the pencil on its row.
+- **Stop offering it**: turn off its **Offer …** switch. It disappears from payment forms and payments already recorded keep it.
+- **Delete it**: only if it has never been used ("Not used"). If it has payments, turn it off instead.
 
-Below, under **Built in, always available**, are **Credit on account** and **Write-off**. They're tied to the patient's real balance, so they aren't managed here.
+**Credit on account** and **write-off** are tied to the patient's real balance, so they don't appear in this list.
 
 > **Good to know:** recording a payment with **Card** only notes that you took it on your terminal. For QuiroFlow to charge cards for you, you need Stripe.
+
+## Automatic payments: the status of Stripe and GoCardless
+
+::help-video{clip="settings--payments-status" caption="The Stripe status on Payments and the pay-from-the-app switch"}
+::
+
+Under **Automatic payments** there is one row per connection:
+
+- **Stripe** (card): its status is **Connected**, **Using API keys** (if you use your own keys) or **Not connected**. When connected, a line says "Card · account … · live mode" or "test mode".
+- **GoCardless** (SEPA direct debit for memberships): **Connected**, **Pending verification**, **Verification needed** or **Unavailable**.
+
+The ↗ icon on each row takes you to **Open in Integrations**, where it is connected or changed.
+
+With Stripe connected, the page also shows:
+
+- **Subscriptions you already had in Stripe**, with the **Pair** button, to link a subscription you were already charging from Stripe to a QuiroFlow patient.
+- The **Patients pay for their visits from the app** switch, which lets patients pay their visits from the app. It is only offered when Stripe is ready, and not to anyone who has a bono. It saves itself.
 
 ## What Stripe gives you
 
@@ -37,17 +57,18 @@ How it's used for each patient is covered in [Saved card, autopay and online pay
 
 ## Connecting Stripe
 
-1. Under **Card payments with Stripe**, click **Connect with Stripe**.
+It is done in **Settings › Connections › Integrations**:
+
+1. On the **Stripe** card ("Card at the desk, when booking online and in the app"), click **Connect**.
 2. Follow Stripe's steps: create your account or sign in to the one you already have.
-3. Back in QuiroFlow you'll see "Stripe account connected." and the status **Connected**, with your **Account** id.
-4. Click **Test connection** to check it works.
+3. Back in QuiroFlow, **Settings › Payments & invoices › Payments** shows "Stripe account connected." and the Stripe row as **Connected**.
 
 There are no API keys to copy and no webhook to set up.
 
-## Disconnecting Stripe
+## Testing, using your own keys or disconnecting
 
-Click **Disconnect** and confirm. Charge schedules already running stay in Stripe, but QuiroFlow can't charge new cards until you reconnect. Your receipts, payments and facturas don't change.
+On the Stripe card in **Integrations**, the **⋯** menu offers:
 
-## Using your own API keys
-
-If you'd rather not use the one-click connection, open **Advanced: use your own Stripe API keys instead**, paste the **Publishable key**, the **Secret key** and the **Webhook signing secret**, and click **Save keys**. In that case you need to register the webhook address the page shows in your Stripe dashboard, with the events it lists. Whenever you can, use **Connect with Stripe**.
+- **Test connection**: checks that it works.
+- **Use own keys**: if you'd rather not use the one-click connection, paste the **Publishable key**, the **Secret key** and the **Webhook signing secret**. In that case you need to register the webhook address the page shows in your Stripe dashboard, with the events it lists. Whenever you can, use **Connect**.
+- **Disconnect**: charge schedules already running stay in Stripe, but QuiroFlow can't charge new cards until you reconnect. Your receipts, payments and facturas don't change.

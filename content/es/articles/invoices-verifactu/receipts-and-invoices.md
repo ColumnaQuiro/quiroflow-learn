@@ -11,7 +11,7 @@ En QuiroFlow conviven dos documentos distintos, y entender la diferencia evita c
 
 Un recibo se crea al cobrar una visita desde el calendario o con un [recibo rápido](/es/articles/billing-payments/the-billing-page). Mueve el saldo del paciente (lo que ves en **Debe ahora**, en su pestaña **Dinero**) y pasa a **pagado** cuando los pagos cubren su importe.
 
-- Lleva su propio número, de una única serie (la configuras en **Ajustes › Facturación › Numeración**).
+- Lleva su propio número, de una única serie (la configuras en **Ajustes › Cobros y facturas › Recibos › Numeración**).
 - No es un documento fiscal: los impuestos los recoge la factura de cada pago.
 - Se puede anular o eliminar **solo mientras no tenga ningún pago registrado**. Si ya tiene un pago, primero hay que reembolsarlo o quitarlo.
 
@@ -68,6 +68,6 @@ Una factura nunca se edita ni se borra. Para corregirla:
 
 Los pasos están en [Reembolsos, rectificativas y anulaciones](/es/articles/invoices-verifactu/refunds-and-corrections).
 
-> **Ten en cuenta:** el IVA de las facturas sigue una única regla para toda la cuenta (**Exento**, por defecto, o **Con IVA**), salvo los productos, que llevan siempre su propio IVA. Los precios siempre incluyen el IVA. Se configura en [Ajustes › Facturación](/es/articles/settings/billing-configuration). Si dudas de qué opción te corresponde, consúltalo con tu gestoría.
+> **Ten en cuenta:** el IVA de las facturas sigue una única regla para toda la cuenta (**Exento**, por defecto, o **Con IVA**), salvo los productos, que llevan siempre su propio IVA. Los precios siempre incluyen el IVA. Se configura en [Ajustes › Cobros y facturas › Facturación](/es/articles/settings/billing-configuration). Si dudas de qué opción te corresponde, consúltalo con tu gestoría.
 
 > **Ten en cuenta:** si una factura no se puede emitir (por ejemplo, por un problema de conexión), el pago queda registrado igualmente y verás el aviso «El pago se ha registrado, pero no se ha podido emitir su factura: …».

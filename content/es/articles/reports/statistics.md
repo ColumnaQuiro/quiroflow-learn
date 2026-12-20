@@ -12,9 +12,9 @@ order: 7
 
 ## Antes de empezar: la etapa de cada tipo de cita
 
-Estadísticas no mira el nombre de la cita, sino la **Etapa del tratamiento** de su tipo de cita: **Primera visita**, **Primera visita con oferta**, **Informe**, **Revisión**, **Mantenimiento**, **Ajuste** u **Otro**. Se pone en **Ajustes › Tipos de cita**, al abrir cada tipo (ver [Tipos de cita y servicios](/es/articles/settings/appointment-types-and-services)).
+Estadísticas no mira el nombre de la cita, sino la **Qué visita es** de su tipo de cita: **Primera visita**, **Primera visita con oferta**, **Informe**, **Revisión**, **Mantenimiento**, **Ajuste** u **Otro**. Se pone en **Ajustes › Agenda › Tipos de cita**, al abrir cada tipo (ver [Tipos de cita y servicios](/es/articles/settings/appointment-types-and-services)).
 
-Si algún tipo no tiene etapa, el informe lo avisa arriba en amarillo: «No se cuentan en nada de lo de abajo, porque todavía no tienen etapa: …», con un enlace a **Ajustes → Tipos de cita**.
+Si algún tipo no tiene etapa, el informe lo avisa arriba en amarillo: «No se cuentan en nada de lo de abajo, porque todavía no tienen etapa: …», con un enlace a **Ajustes › Agenda › Tipos de cita**.
 
 ## Leer el informe
 

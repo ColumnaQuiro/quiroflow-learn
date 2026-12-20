@@ -1,46 +1,47 @@
 ---
 title: Instagram, Messenger and your website chat
-description: Receive and answer Instagram DMs, Messenger messages to your Facebook Page and a chat on your own website, all in the Inbox.
+description: Receive and reply in the Inbox to messages from Instagram, from your Facebook page and from a chat on your own website.
 collection: communications
 order: 2
 ---
 
-As well as WhatsApp, the **Inbox** can receive direct messages to your Instagram professional account, Messenger messages to your Facebook Page, and messages from a chat button you put on your website. They all land in the same list, with a channel badge (**IG**, **FB**, **WEB**), and the team answers from the same place. If the AI receptionist is on, it can answer on these channels too.
+Besides WhatsApp, the **Inbox** can receive the direct messages of your professional Instagram account, the Messenger messages of your Facebook page and those from a chat button you put on your website. Everything lands in the same list, with a channel tag (**IG**, **FB**, **WEB**), and the team replies from one place. If you have the AI receptionist on, it can also reply on these channels.
 
-It is set up in **Settings › Communication › WhatsApp**, below the templates. You need the **Open Settings** and **Communication and Growth** permissions.
+Instagram and Messenger are connected in **Settings › Connections › Integrations**; the website chat is set up in **Settings › Communication › Web chat**. You need the **Access Settings** and **Communication & Growth** permissions.
 
-## Connecting Instagram and Messenger
+## Connect Instagram and Messenger
 
-1. Under **Instagram messages**, click **Connect Instagram**.
-2. Sign in with Meta and tick your Instagram account and the Facebook Page it is linked to.
-3. If Meta shares more than one account, QuiroFlow asks "One more step: which Instagram account is this clinic's?". Pick yours; nothing is connected until you do.
-4. When it's done, the status changes to **Receiving and replying**.
+1. Go to **Settings › Connections › Integrations** and click **Connect** on the **Instagram and Messenger** row.
+2. Sign in with Meta and tick your Instagram account and the Facebook page it is linked to.
+3. If Meta shares more than one account, QuiroFlow asks «Which is this clinic's Instagram account?». Choose yours; nothing is connected until you do.
+4. When finished, the row shows your account as **Connected**.
 
-**Facebook Messenger** comes with that same connection: the Facebook Page you ticked receives Messenger in the Inbox too. There is no separate button.
+**Facebook Messenger** comes with that same connection: the Facebook page you ticked also receives Messenger in the Inbox. There is no separate connection. To change account, the row's **⋯** menu has **Reconnect**, and **Disconnect** removes Instagram and Messenger together.
 
-> **Good to know:** Instagram and Messenger have no templates. You can only reply within 24 hours of the person's last message; after that the Inbox blocks the reply until they write again.
+> **Good to know:** Instagram and Messenger have no templates. You can only reply within 24 hours of the person's last message; after that, the Inbox blocks the reply until they write again.
 
-## Adding the chat to your website
+## Put the chat on your website
 
-The chat is a button on your website. Whoever writes through it appears in the Inbox as a new contact, and the conversation stays there.
+The chat is a button that appears on your website. Whoever writes through it shows up in the Inbox as a new contact and the conversation continues there.
 
-::help-video{clip="comms--web-chat" caption="Switching on the website chat and copying its code"}
+::help-video{clip="comms--web-chat" caption="Turn on the website chat, set the greeting and copy its code"}
 ::
 
-1. Make sure your clinic has a booking page address (in **Settings › Online Booking**). Without one the chat can't be switched on.
-2. Under **Chat on your website**, turn on **Show the chat on my website**.
-3. Change the **Greeting** if you like: it's the first thing a visitor reads when they open the chat.
-4. Under **Code for your website**, click **Copy**.
-5. Click **Save changes**.
-6. Paste the code once, before `</body>`, on every page of your website. Whoever manages your website can do it in a minute.
+1. Check that your clinic has a booking address (in **Settings › For your patients › Online booking**). Without it, the chat does not show the code and reminds you.
+2. Go to **Settings › Communication › Web chat** and turn on **Show the chat on my website**.
+3. Write the **Greeting**, if you want: it is the first thing the visitor reads when opening the chat.
+4. Under **Code for your website**, click the **Copy** icon.
+5. Paste the code once, before `</body>`, on every page of your website. Whoever runs your site can do it in a minute.
 
-If you later turn off **Show the chat on my website**, the button disappears from your site even where the code is still pasted.
+There is no save button: the switch and the greeting save themselves.
 
-> **Good to know:** the chat recognises a visitor by their browser. Coming back from the same browser continues the same conversation; from another device it starts a new one.
+If you later turn off **Show the chat on my website**, the button disappears from your site even though the code is still pasted.
+
+> **Good to know:** the chat recognises the visitor by their browser. If they come back from the same browser, the same conversation continues; from another device, a new one starts.
 
 ## How they appear in the Inbox
 
-- With **Growth**, everyone who writes on these channels is a lead in **Growth › Leads**, and their conversation shows in the Inbox marked **Lead**. From there you can **Convert to patient** once they book. See [Leads](/articles/growth/leads).
-- Without Growth, the conversation shows as one with someone who isn't a patient yet, and you can link it to a record from the right-hand panel.
+- With **Growth**, each person who writes through these channels is a contact in **Growth › Contacts**, and their conversation appears in the Inbox tagged **Lead**. From there you can **Convert to patient** when they book. See [Contacts](/articles/growth/leads).
+- Without Growth, the conversation appears as that of someone who is not yet a patient, and you can link it to a record from the right-hand panel.
 
-For everything else (replying, internal notes, assigning, snoozing) see [The Inbox](/articles/communications/the-shared-inbox).
+For everything else (replying, internal notes, assigning, snoozing) see [The shared inbox](/articles/communications/the-shared-inbox).

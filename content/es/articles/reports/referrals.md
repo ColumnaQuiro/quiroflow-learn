@@ -14,10 +14,10 @@ order: 9
 
 Un paciente aparece aquí cuando su ficha dice quién le recomendó. Eso pasa de dos formas:
 
-- Llegó con el enlace de recomendación de otro paciente, con el programa de recomendaciones activado en **Ajustes › Reserva online** (ver [Configurar la reserva online](/es/articles/online-booking/setting-up-online-booking)). El enlace **Ajustes del programa**, arriba a la derecha del informe, te lleva ahí.
+- Llegó con el enlace de recomendación de otro paciente, con el programa de recomendaciones activado en **Ajustes › Para tus pacientes › Reserva online** (ver [Configurar la reserva online](/es/articles/online-booking/setting-up-online-booking)). El enlace **Ajustes del programa**, arriba a la derecha del informe, te lleva ahí.
 - Alguien de la clínica indicó **Recomendado por** en la ficha del paciente.
 
-Si no hay ninguno, el informe lo dice: «Aún no hay recomendaciones. Activa el programa en Ajustes › Reserva online, o indica «Recomendado por» en un paciente.».
+Si no hay ninguno, el informe lo dice: «Aún no hay recomendaciones. Activa el programa en Ajustes › Para tus pacientes › Reserva online, o indica «Recomendado por» en un paciente.».
 
 ## Leer el informe y dar el detalle
 

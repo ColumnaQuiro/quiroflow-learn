@@ -31,7 +31,7 @@ The language of the sign-in screen can be switched at the top right.
 
 > **Good to know:** the new password needs at least 8 characters and can't be one that has appeared in known breaches. If the link no longer works (**This link is invalid or has expired.**), click **Request a new one**.
 
-> **Good to know:** an owner, or whoever manages the team, can also send you the link from **Settings → Team**, on your page (**Forgot their password? Send them an email to set a new one.** › **Send reset email**). Your old password keeps working until you choose the new one.
+> **Good to know:** an owner, or whoever manages the team, can also send you the link from **Settings › Clinic › Team**, in the **⋯** menu on your page (**Send a password reset email**). Your old password keeps working until you choose the new one.
 
 ## Signing in with two-factor authentication
 
@@ -47,7 +47,7 @@ If your clinic requires two-factor and you don't have it yet, the screen reads *
 
 ## If you've lost your phone
 
-Without your phone you can't generate the code. Ask an owner of your clinic, or whoever manages the team, to **reset your two-factor authentication** from **Settings → Team**, on your page. Next time you sign in you can set it up on the new phone.
+Without your phone you can't generate the code. Ask an owner of your clinic, or whoever manages the team, to **reset your two-factor authentication** from **Settings › Clinic › Team**, on your page (**Profile and access**). Next time you sign in you can set it up on the new phone.
 
 If it's the only owner who lost their phone and nobody else can reset it, write to **hola@quiroflow.com** from the account's email address and we'll help you get back in.
 

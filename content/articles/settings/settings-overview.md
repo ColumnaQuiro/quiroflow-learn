@@ -1,88 +1,126 @@
 ---
 title: Settings map
-description: What's on each Settings page, who can open it and where it's explained.
+description: Every Settings page, grouped as you see them in the menu -- what each does, who can open it and where it's explained.
 collection: settings
 order: 1
 ---
 
-**Settings** (at the bottom of the side menu) is where the whole clinic is configured: locations, team, appointment types, payments, messages, imports... What you change here affects the whole team. What is only yours (your photo, your language, your password) is in **Account Settings**, in the menu under your photo: see [Your account](/articles/getting-started/account-settings).
+**Settings** (at the bottom of the side menu) is where the whole clinic is configured. What you change here affects the whole team. What is only yours (your photo, your language, your password) is in [Your account](/articles/getting-started/account-settings).
+
+::help-video{clip="settings--overview" caption="The Settings home: search and open a page"}
+::
+
+## How it's organised
+
+The home shows one card per group, in this order: **Scheduling**, **Payments & invoices**, **Communication**, **Clinic**, **What you sell**, **Patient record**, **For your patients**, **Clinical content**, **Acquisition**, **Connections**, **Data & security** and **Developers**. Hovering over a page shows a line saying what it's for, and some carry a grey note with their status (how many there are, **Closed**, or a warning such as a missing WhatsApp template).
+
+At the top, **Search settings** finds a page by name. Inside each page, the tabs along the top are the other pages of its group (a group with a single page, like **Connections**, has none). Detail pages (a location, a person, a role, an appointment type) don't show them: go back with the arrow at the top.
 
 ## Who sees what
 
-To enter Settings you need the **Open Settings** permission, and each group of pages also asks for its own permission (they're in the tables). Owners see everything. Pages your role can't open don't appear: neither in the menu nor on the Settings home page. See [Roles and permissions](/articles/team-roles/roles-and-permissions).
+To enter Settings you need the **Open Settings** permission, and each page also asks for its group's: **Clinic and diary**, **Team**, **Roles and permissions**, **Billing**, **Communication and Growth**, **Data** or **Developer API**. Owners see everything. Pages your role can't open don't appear. See [Roles and permissions](/articles/team-roles/roles-and-permissions).
 
-On the left you have the Settings menu, grouped; on a phone it opens with the **Sections** button. The Settings home page shows a card for each page, but not all of them: **Gift vouchers**, **Third parties**, **Education** and **Privacy** are only in the menu on the left.
-
-## Clinic
-
-**Clinic and diary** permission, except Team and Roles.
+## Scheduling
 
 | Page | What it's for | Article |
 |---|---|---|
-| **Clinics** | Your locations: hours, closures and holidays, contact, time zone, tax details, logo, arrival portal | [Managing your clinics](/articles/settings/managing-clinics) |
-| **Online Booking** | What can be booked online and how your page looks | [Online booking](/articles/online-booking/setting-up-online-booking) |
-| **Team** (**Team** permission) | Who signs in, with which role, who sees patients, invites | [Inviting your team](/articles/team-roles/inviting-your-team) |
-| **Roles & Permissions** (**Roles & Permissions** permission) | What each role can see and do | [Roles and permissions](/articles/team-roles/roles-and-permissions) |
-| **Appointment Types** | What gets booked: duration, price, colour, online booking | [Appointment types and services](/articles/settings/appointment-types-and-services) |
-| **Scheduling Policies** | Fees for cancellation, missed appointment or rescheduling, and reschedule reasons | [Scheduling policies and resources](/articles/settings/scheduling-and-resources) |
-| **Calendar Resources** | Each clinic's rooms | [Rooms](/articles/settings/rooms) |
-| **Mobile App** | The app for your patients: code, QR, what they can do, announcements | [The patient app](/articles/patient-app/mobile-app) |
-| **Referral Sources** | The "how did you hear about us" options | [New patient fields and referral sources](/articles/settings/patient-intake-fields) |
-| **Exercise Library** | The home exercises | [Exercises](/articles/clinical/exercises) |
-| **Education** | The educational content for patients | [Education](/articles/clinical/education) |
-| **New Patient Fields** | What the **Add patient** panel asks for | [New patient fields and referral sources](/articles/settings/patient-intake-fields) |
-| **Custom Fields** | Your own fields on the patient record | [Custom fields](/articles/settings/custom-fields) |
+| **Appointment Types** | Duration, colour and price of what gets booked | [Appointment types](/articles/settings/appointment-types-and-services) |
+| **Changes & cancellations** | What moving or cancelling costs, and the reasons | [Changes and cancellations](/articles/settings/scheduling-and-resources) |
+| **Rooms** | Where each appointment is booked | [Rooms](/articles/settings/rooms) |
 
-## Billing
+## Clinic
 
-**Billing** permission, except VeriFactu (owners only).
+| Page | What it's for | Article |
+|---|---|---|
+| **Clinics** | Locations, hours and holidays | [Managing your clinics](/articles/settings/managing-clinics), [Holidays and closures](/articles/settings/holidays-and-closures) |
+| **Clinic type** (owners only) | Your profession, its words and the modules you use | [Clinic type](/articles/settings/clinic-type) |
+| **Team** | Who signs in and what they do | [Inviting your team](/articles/team-roles/inviting-your-team), [Managing team members](/articles/team-roles/managing-team-members), [A practitioner's working hours](/articles/team-roles/practitioner-working-hours), [Absences](/articles/team-roles/absences) |
+| **Roles & Permissions** | What each role can see and do | [Roles and permissions](/articles/team-roles/roles-and-permissions) |
 
-| Page | What it's for |
-|---|---|
-| **Services & Products** | What you charge for besides appointments |
-| **Products & stock** | What you sell over the counter |
-| **Packages / Bonos** | The session bonos you sell |
-| **Gift vouchers** | Gift cards |
-| **Memberships** | Recurring payment plans |
-| **Third parties** | Insurers and others who pay for the patient |
-| **Payments** | Payment methods and card payments (Stripe) |
-| **Invoicing** | Tax details, numbering, IVA and what receipts show |
-| **VeriFactu** | Sending the invoicing records to the AEAT |
+## For your patients
 
-All of this is explained in [Billing and payments](/articles/billing-payments) and [Facturas and VeriFactu](/articles/invoices-verifactu).
+| Page | What it's for | Article |
+|---|---|---|
+| **Online Booking** | What's booked online and how your page looks | [Online booking](/articles/online-booking/setting-up-online-booking) |
+| **Patient app** | The app: code, QR, what they can do, alerts | [The patient app](/articles/patient-app/mobile-app) |
+
+## Patient record
+
+| Page | What it's for | Article |
+|---|---|---|
+| **Patient types**, **Tags** | How you classify patients | [Patient types and tags](/articles/settings/patient-types-and-tags) |
+| **Origin** | The "how did you hear about us" options | [Patient fields](/articles/settings/patient-intake-fields) |
+| **Fields** | What registration asks and your own fields | [Patient fields](/articles/settings/patient-intake-fields), [Your own fields](/articles/settings/custom-fields) |
+
+## Clinical content
+
+The first tab takes your plan's name from the clinic type (**Care plan**, **Treatment plans**…).
+
+| Page | What it's for | Article |
+|---|---|---|
+| **Care plan** (or whatever it's called) | Plan templates | [Care plan templates](/articles/clinical/care-plan-templates) |
+| **Note templates**, **Quick text** | Ready-made visit notes | [Note templates and quick text](/articles/clinical/note-templates-and-quick-text) |
+| **Docs**, **Clinical reports** | Consents, forms and reports | [Forms, consents and reports](/articles/patients/patient-documents) |
+| **Readings** | Educational content for patients | [Readings for your patients](/articles/clinical/education) |
+
+## What you sell
+
+| Page | What it's for | Article |
+|---|---|---|
+| **Services** | What you charge besides appointments | [Services](/articles/billing-payments/services) |
+| **Products & stock** | What you sell at the desk | [Products and stock](/articles/billing-payments/products-and-stock) |
+| **Bonos** | Session bonos | [Selling a bono](/articles/billing-payments/selling-a-package-bono) |
+| **Gift vouchers** | Gift cards | [Gift vouchers](/articles/billing-payments/gift-vouchers) |
+| **Memberships** | Recurring payment plans | [Memberships](/articles/billing-payments/memberships) |
+
+## Payments & invoices
+
+For US clinics the group is called **Payments & superbills**.
+
+| Page | What it's for | Article |
+|---|---|---|
+| **Payments** | Payment methods and card payments | [Connecting Stripe](/articles/settings/connecting-stripe) |
+| **Invoicing** | Fiscal data, numbering and IVA | [Billing configuration](/articles/settings/billing-configuration) |
+| **Receipts** | Numbering, what receipts show and the receipt email | [Invoicing settings](/articles/settings/billing-configuration) |
+| **VeriFactu** (owners only) | Sending to the AEAT | [Setting up VeriFactu](/articles/invoices-verifactu/setting-up-verifactu) |
+| **Superbills** (US only) | Superbills for insurance | [Superbills](/articles/invoices-verifactu/superbills) |
+| **Third parties** | Insurers and others who pay for the patient | [Insurers and third parties](/articles/billing-payments/insurers-and-third-parties) |
 
 ## Communication
 
-**Communication and Growth** permission.
+| Page | What it's for | Article |
+|---|---|---|
+| **Messages** | What QuiroFlow sends on its own (confirmations, reminders, team alerts) and your WhatsApp templates | [Confirmations and reminders](/articles/communications/confirmations-and-reminders) |
+| **Website chat** | The chat on your site | [Instagram, Messenger and website chat](/articles/communications/instagram-messenger-web-chat) |
+| **Saved Replies** | Texts the team inserts in the inbox | [Saved replies](/articles/communications/saved-replies) |
 
-| Page | What it's for |
-|---|---|
-| **Messages** | Appointment confirmations and reminders |
-| **WhatsApp** | The WhatsApp connection and its templates |
-| **Saved Replies** | Texts the team inserts in the Inbox |
-| **Docs** | Consent and form templates |
-| **Letters** | Letter templates on your letterhead |
-| **Leads** | How new contacts move along and who gets notified |
-| **Recalls** | Who follows up patients who don't come back, and the reasons |
+## Acquisition
 
-Watch the word: here **Recalls** are the patients it's time to call back (what other programs call *recalls*), not the appointment reminders, which are under **Messages**. See [Communications](/articles/communications) and [Recalls](/articles/calendar-appointments/recalls).
+| Page | What it's for | Article |
+|---|---|---|
+| **Leads** | How new contacts advance and who is told | [Lead settings](/articles/growth/lead-settings) |
+| **Recalls** | Who follows up patients who don't come back | [Recalls: bringing back patients with no next visit](/articles/calendar-appointments/recalls) |
+| **Reviews** | Your link and review requests | [Reputation](/articles/growth/reputation) |
 
-## Data
+## Connections
 
-| Page | Permission | What it's for | Article |
+A single page, **Integrations**: WhatsApp, Instagram and Messenger, Stripe, Meta and Google. See [Integrations](/articles/settings/integrations).
+
+## Data & security
+
+| Page | Who | What it's for | Article |
 |---|---|---|---|
-| **Import** | **Data** | Bring in patients, appointments and more from PracticeHub or a CSV | [Importing your data](/articles/settings/importing-your-data) |
-| **Files** | **Data** | Files missing after a migration, and compressing the ones you have | [Importing your data](/articles/settings/importing-your-data) |
-| **Activity log** | Owners only | Who changed what, who opened each record, who signed in | [Activity log](/articles/security-privacy/activity-log) |
-| **Privacy** | Owners only | How long records are kept, and anonymising old ones | [Data retention](/articles/security-privacy/data-retention) |
+| **Import** | **Data** | Bring patients, appointments and more from another program or a CSV | [Importing your data](/articles/settings/importing-your-data) |
+| **Activity log** | Owners | Who changed what and who opened each record | [Activity log](/articles/security-privacy/activity-log) |
+| **Privacy** | Owners | How long records are kept, and anonymising | [Data retention](/articles/security-privacy/data-retention) |
 
 ## Developers
 
-**Developer API** permission.
+| Page | What it's for | Article |
+|---|---|---|
+| **API & Tokens** | Tokens so other programs can read or write your clinic | [API and webhooks](/articles/settings/webhooks-and-api) |
+| **Webhooks** | Tell another system when something changes | [API and webhooks](/articles/settings/webhooks-and-api) |
 
-| Page | What it's for |
-|---|---|
-| **API & Tokens** | Tokens so other programs can read or write in your clinic |
-| **Webhooks** | Tell another system when a patient, an appointment or a receipt changes |
+## Outside Settings
 
-See [API and webhooks](/articles/settings/webhooks-and-api).
+Your account (**Account settings**) and the **Subscription** are in the menu under your photo, top right: [Your account](/articles/getting-started/account-settings) and [Your subscription](/articles/settings/subscription).

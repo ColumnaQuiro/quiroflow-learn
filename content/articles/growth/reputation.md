@@ -33,12 +33,27 @@ A reply is drafted with AI for every new review. Those waiting are at the top, u
 
 Nothing posts without your approval. On a review without a draft, **Draft a reply with AI** prepares one. Answered reviews show as **Replied** or **Replied · AI drafted, approved**.
 
+## Your review page and where it is asked
+
+Everything that asks for a review (the message after the visit, the satisfaction survey and the patient app) sends your patients to the same place: your Google review page. It is set up in **Settings › Acquisition › Reviews**.
+
+::help-video{clip="settings--reviews" caption="Paste the link to your Google review page"}
+::
+
+1. Under **Your review page**, paste the link your Google Business Profile gives you under «Ask for reviews» (it must start with https://). It saves itself.
+2. Below, **Where it is asked** tells you, for each place, whether it is **On**, **Off** or **Not created**, and the icon on the right opens it:
+   - **Message after the visit**: the **Ask for a review** automation, in **Automations**.
+   - **Satisfaction question**: the **How did we do?** automation.
+   - **In the app**: **Patient app › Reviews**.
+
+This page does not send anything by itself: it only stores the link and shows you what is switched on. The reviews themselves are in **Growth › Reputation**.
+
 ## Asking patients for reviews
 
 Requests go out through an automation. The **Ask for a review** template writes to patients two days after their visit, only to those who had no incidents, with the link to your review page.
 
-1. Put your review link in **Settings › Communication › Messages › Google review link**.
-2. In **Automations**, click **Templates** and choose **Ask for a review**.
+1. Put your link in **Settings › Acquisition › Reviews** (above).
+2. In **Automations**, click **Templates** and choose **Ask for a review**. From **Reviews**, a **Not created** row takes you straight to the templates.
 3. Check the message and switch it on.
 
 Under **Review requests** you see how many were **Sent**, how many **Opened the link** and how many **Left a review**. Opening is counted because the link goes through QuiroFlow; whether they left a review can only be known with Google connected.

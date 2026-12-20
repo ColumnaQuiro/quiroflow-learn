@@ -1,8 +1,8 @@
 <script setup lang="ts">
 // A short, silent screen recording of one task, used in place of a static
 // screenshot. The clips are recorded by scripts/record against a fictional
-// demo clinic and live in the public `help-videos` bucket on Supabase
-// Storage, not in this repo: every re-record would otherwise grow git
+// demo clinic and live in the public `help-videos` bucket of QuiroFlow's
+// production Storage (api.quiroflow.com), not in this repo: every re-record would otherwise grow git
 // history, and serving video off Netlify spends deploy credits per GB.
 //
 // They behave like an animated screenshot rather than a video player: muted,

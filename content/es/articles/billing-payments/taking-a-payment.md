@@ -58,4 +58,4 @@ Si el paciente tiene crédito, en **Método** aparece **Crédito en cuenta** con
 
 > **Ten en cuenta:** el método **Tarjeta** solo apunta que cobraste con tu propio datáfono. QuiroFlow no cobra la tarjeta en ese momento. Los cobros automáticos con una tarjeta guardada se explican en [Tarjeta guardada, pago automático y pago online](/es/articles/billing-payments/adding-a-patients-card).
 
-> **Ten en cuenta:** los métodos que aparecen en **Método** se configuran en **Ajustes › Pagos**. Lo explica [Métodos de pago y Stripe](/es/articles/settings/connecting-stripe).
+> **Ten en cuenta:** los métodos que aparecen en **Método** se configuran en **Ajustes › Cobros y facturas › Pagos**. Lo explica [Métodos de pago y Stripe](/es/articles/settings/connecting-stripe).

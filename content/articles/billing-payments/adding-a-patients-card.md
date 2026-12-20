@@ -5,7 +5,7 @@ collection: billing-payments
 order: 6
 ---
 
-With Stripe connected, a patient can leave a card on file and QuiroFlow charges it by itself on the dates you set: a bono's instalments or each period of a membership. Patients can also pay an outstanding receipt online. All of this needs Stripe connected under **Settings › Payments** ([Payment methods and Stripe](/articles/settings/connecting-stripe)). Payments in cash, by card on your own terminal or with credit work without Stripe.
+With Stripe connected, a patient can leave a card on file and QuiroFlow charges it by itself on the dates you set: a bono's instalments or each period of a membership. Patients can also pay an outstanding receipt online. All of this needs Stripe connected under **Settings › Connections › Integrations** (its status is shown in **Settings › Payments & invoices › Payments**: [Payment methods and Stripe](/articles/settings/connecting-stripe)). Payments in cash, by card on your own terminal or with credit work without Stripe.
 
 ## Saving a patient's card
 

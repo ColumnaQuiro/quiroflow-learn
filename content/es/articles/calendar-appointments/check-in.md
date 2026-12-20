@@ -22,15 +22,14 @@ Tienes tres sitios para hacerlo, y los tres hacen lo mismo:
 
 El portal de llegada es una pantalla para una tablet en la entrada, donde el paciente escribe su fecha de nacimiento o su DNI/NIE, o enseña el código QR de su app, y queda registrado como llegado. Su profesional recibe un aviso.
 
-1. Ve a **Ajustes › Clínicas**, abre tu clínica y baja a **Portal de llegada**. (Necesitas el permiso de configuración de la clínica.)
-2. Pulsa **Activar**.
-3. En **Los pacientes se identifican con**, elige **Fecha de nacimiento** (seis cifras, DDMMAA) o **DNI / NIE** (más difícil de adivinar, pero no encuentra a quien no tenga el DNI en su ficha).
+1. Ve a **Ajustes › Clínica › Clínicas**, abre tu clínica y baja a **Facturas y recepción › Portal de llegada**. (Necesitas el permiso de configuración de la clínica.)
+2. Activa el interruptor **Portal de llegada**. Al encenderlo se crea el enlace de la tablet.
+3. En **Los pacientes se identifican con**, elige **Fecha de nacimiento** (seis cifras, DDMMAA) o **DNI / NIE** (más difícil de adivinar, pero no encuentra a quien no tenga el DNI en su ficha). Cada pista «i» te lo recuerda.
 4. Elige el **Idioma de la tablet**. El paciente puede cambiarlo en la tablet; vuelve a este después de cada uno.
 5. Si quieres, escribe tu propio texto para las pantallas **Bienvenida**, **Llegada registrada** y **Cita no encontrada**. Lo que dejes en blanco usa el texto estándar.
-6. Pulsa **Guardar**.
-7. En **Enlace para la tablet**, pulsa **Copiar** (o **Abrir**) y abre ese enlace en la tablet. Déjala ahí, enchufada.
+6. En **Enlace para la tablet**, pulsa **Copiar** (o **Abrir**) y abre ese enlace en la tablet. Déjala ahí, enchufada.
 
-El portal no necesita iniciar sesión: el enlace es la llave, así que úsalo solo en la tablet. Si se pierde la tablet o el enlace se comparte, pulsa **Nuevo enlace…**: el anterior deja de funcionar al momento. **Desactivar…** lo apaga; si lo vuelves a activar se crea un enlace nuevo, con el texto estándar.
+No hay botón de guardar: cada cambio se guarda solo, y la cabecera de la página lo indica. El portal no necesita iniciar sesión: el enlace es la llave, así que úsalo solo en la tablet. Si se pierde la tablet o el enlace se comparte, pulsa **Nuevo enlace…**: el anterior deja de funcionar al momento. Apagar el interruptor (**Desactivar**) lo apaga; si lo vuelves a activar se crea un enlace nuevo, con el texto estándar.
 
 > **Ten en cuenta:** el portal solo encuentra a pacientes con una cita en esa clínica que empieza en los próximos 90 minutos.
 
@@ -57,9 +56,9 @@ Los pacientes con la app de QuiroFlow o con acceso al portal del paciente pueden
 ::help-video{clip="checkin--print-sign" caption="Abrir el cartel de llegada para imprimirlo"}
 ::
 
-En **Ajustes › App móvil** tienes dos carteles A4 para recepción:
+En **Ajustes › Para tus pacientes › App de pacientes**, pestaña **General**, en **Carteles para recepción**, tienes dos carteles A4:
 
-- **Imprimir cartel de llegada**: "¿Acabas de llegar?" con un código QR. El paciente lo escanea y toca «Ya estoy aquí». Pulsa **Imprimir**.
-- **Imprimir un cartel**: invita a descargar la app y unirse a tu clínica con el código de la clínica. No registra llegadas, pero suele ir junto al anterior.
+- **Cartel de llegada**: "¿Acabas de llegar?" con un código QR. El paciente lo escanea y toca «Ya estoy aquí». Pulsa **Imprimir**.
+- **Cartel con el código**: invita a descargar la app y unirse a tu clínica con el código de la clínica. No registra llegadas, pero suele ir junto al anterior.
 
 > **Ten en cuenta:** el cartel de llegada sirve a quien tiene la app o el acceso al portal. Para pacientes sin ninguno de los dos, el portal de llegada en la tablet es la mejor opción.

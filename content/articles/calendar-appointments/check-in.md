@@ -22,15 +22,14 @@ There are three places to do it, and all three do the same thing:
 
 The check-in portal is a screen for a tablet at the entrance, where the patient types their date of birth or DNI/NIE, or shows the QR code from their app, and is checked in. Their practitioner gets a notification.
 
-1. Go to **Settings › Clinics**, open your clinic and scroll to **Check-in portal**. (You need the clinic configuration permission.)
-2. Click **Turn on**.
-3. Under **Patients identify themselves with**, choose **Date of birth** (six digits, DDMMYY) or **DNI / NIE** (harder to guess, but it can't find anyone without a DNI on their record).
+1. Go to **Settings › Clinic › Clinics**, open your clinic and scroll to **Invoices and front desk › Check-in portal**. (You need the clinic configuration permission.)
+2. Turn on the **Check-in portal** switch. Turning it on creates the tablet's link.
+3. Under **Patients identify themselves with**, choose **Date of birth** (six digits, DDMMYY) or **DNI / NIE** (harder to guess, but it can't find anyone without a DNI on their record). Each "i" help icon reminds you.
 4. Choose the **Tablet's language**. Patients can switch it on the tablet; it goes back to this one after each of them.
 5. If you like, write your own wording for the **Welcome**, **Checked in** and **Appointment not found** screens. Anything left blank uses the standard text.
-6. Click **Save**.
-7. Under **Link for the tablet**, click **Copy** (or **Open**) and open that link on the tablet. Leave it there, plugged in.
+6. Under **Link for the tablet**, click **Copy** (or **Open**) and open that link on the tablet. Leave it there, plugged in.
 
-The portal needs no login: the link is the key, so keep it to the tablet. If the tablet goes missing or the link is shared, click **New link…**: the old one stops working at once. **Turn off…** switches it off; turning it on again makes a new link, with the standard wording.
+There's no save button: every change saves itself, and the page header says so. The portal needs no login: the link is the key, so keep it to the tablet. If the tablet goes missing or the link is shared, click **New link…**: the old one stops working at once. Turning the switch off (**Turn off**) switches it off; turning it on again makes a new link, with the standard wording.
 
 > **Good to know:** the portal only finds patients with a visit at that clinic starting within the next 90 minutes.
 
@@ -57,9 +56,9 @@ Patients with the QuiroFlow app or access to the patient portal can check themse
 ::help-video{clip="checkin--print-sign" caption="Opening the check-in sign to print it"}
 ::
 
-In **Settings › Mobile App** there are two A4 signs for reception:
+In **Settings › For your patients › Patient app**, on the **General** tab, under **Signs for the desk**, there are two A4 signs:
 
-- **Print a check-in sign**: "Just arrived?" with a QR code. The patient scans it and taps "I'm here". Click **Print**.
-- **Print a desk sign**: invites patients to download the app and join your clinic with the clinic's code. It doesn't check anyone in, but it usually goes next to the other one.
+- **Check-in sign**: "Just arrived?" with a QR code. The patient scans it and taps "I'm here". Click **Print**.
+- **Sign with the code**: invites patients to download the app and join your clinic with the clinic's code. It doesn't check anyone in, but it usually goes next to the other one.
 
 > **Good to know:** the check-in sign works for people with the app or portal access. For patients with neither, the check-in portal on the tablet is the better choice.

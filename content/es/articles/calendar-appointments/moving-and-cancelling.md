@@ -32,7 +32,7 @@ Para salir sin mover nada, pulsa **Cancelar** en el aviso.
 
 En la hora antigua queda una marca tenue, **Movida al** y la fecha nueva; si haces clic en ella se abre la cita. El bloque movido lleva el icono **Movida antes**. Para alargar o acortar una cita, arrastra su borde inferior.
 
-En el diálogo **Cambiar fecha de la cita** también puede aparecer **Aplicar un cargo por política de citas al historial del paciente**, si tu clínica tiene una tarifa por reprogramar. Viene desmarcado: márcalo solo si quieres cobrarla, y se añade como un recibo pendiente. Las tarifas y los motivos se configuran en [Políticas de programación y salas](/es/articles/settings/scheduling-and-resources).
+En el diálogo **Cambiar fecha de la cita** también puede aparecer **Aplicar un cargo por política de citas al historial del paciente**, si tu clínica tiene una tarifa por reprogramar. Viene desmarcado: márcalo solo si quieres cobrarla, y se añade como un recibo pendiente. Las tarifas y los motivos se configuran en **Ajustes › Agenda › Cambios y cancelaciones** ([Cambios y cancelaciones](/es/articles/settings/scheduling-and-resources)).
 
 > **Ten en cuenta:** si la hora nueva coincide con otra cita o con un bloqueo, QuiroFlow pregunta primero (**Ese hueco está ocupado**: "Dos a la vez es posible, pero solo a propósito."). Elige **Moverla igualmente** o **Elegir otra hora**. Si la hora nueva queda fuera del horario del profesional, también pide confirmación.
 

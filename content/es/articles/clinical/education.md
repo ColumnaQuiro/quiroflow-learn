@@ -1,5 +1,5 @@
 ---
-title: Educación del paciente
+title: Lecturas para tus pacientes
 description: Prepara lecturas y vídeos cortos para tus pacientes (o empieza con los de QuiroFlow) y envíaselos desde la ficha a su app, por correo o con un enlace.
 collection: clinical
 order: 7
@@ -9,24 +9,27 @@ Las lecturas son textos y vídeos cortos que explican al paciente lo que le pasa
 
 ## Preparar la biblioteca
 
-Ve a **Ajustes › Educación** (necesitas el permiso **Clínica y agenda**).
+Ve a **Ajustes › Contenido clínico › Lecturas** (necesitas el permiso **Clínica y agenda**). La lista de la biblioteca tiene buscador (**Buscar lecturas**), un filtro **Todas las etiquetas** y un filtro **Quién la ve** (**Todos** o **A quien se la envíes**); cada fila muestra el tipo, los minutos, las etiquetas y si es de QuiroFlow. En cada fila puedes **Editar** y **Archivar** (si ya se envió, para que los pacientes la conserven) o **Eliminar** (si nunca se envió). Las archivadas se pueden **Recuperar**.
 
-::help-video{clip="clinical--education-library" caption="Añadir las lecturas de QuiroFlow a tu biblioteca"}
+::help-video{clip="clinical--education-library" caption="Añadir las lecturas de QuiroFlow que faltan en tu biblioteca"}
 ::
 
-**Empieza con las de QuiroFlow.** Si aún no las tienes, verás un aviso para empezar con las lecturas de QuiroFlow (primera visita, lumbar, cuello, cefalea, postura en el trabajo, embarazo…). Pulsa **Añadir las N** y quedan en tu biblioteca para editarlas a tu gusto.
+**Empieza con las de QuiroFlow.** Si te faltan lecturas de QuiroFlow (primera visita, lumbar, cuello, cefalea, postura en el trabajo, embarazo…), verás un aviso «Empieza con N lecturas de QuiroFlow». Pulsa **Añadir las N** y quedan en tu biblioteca para editarlas a tu gusto.
 
-**Escribe las tuyas.** Pulsa **Nueva lectura** y rellena:
+**Escribe las tuyas.** Pulsa **Nueva lectura**. Se abre una página a pantalla completa con:
 
 1. **Título** y una línea sobre de qué va (opcional).
-2. **Texto**: una línea en blanco empieza un párrafo nuevo.
-3. **Enlace a vídeo de YouTube o Vimeo (opcional)**: solo esos dos se ven dentro de la lectura; cualquier otro enlace se muestra como enlace.
-4. **Motivos de consulta**: para qué casos es (sirve para sugerirla en la ficha).
-5. **Minutos** de lectura (de 1 a 60).
-6. **Programa de ejercicios que lo acompaña (opcional)**.
-7. Pulsa **Guardar**.
+2. El texto, con un editor de bloques (títulos, listas, negrita…).
+3. Una portada: **Añadir portada: foto o vídeo** (**Subir una foto** o **Subir un vídeo**, hasta 200 MB) o un **Enlace de YouTube o Vimeo**. Solo YouTube y Vimeo se ven dentro de la lectura; otros enlaces se muestran como enlace.
+4. **Etiquetas**: las tuyas propias, para filtrar la biblioteca.
+5. **Tiempo de lectura**: se calcula con el texto, a unas 200 palabras por minuto, y es lo que ve el paciente junto al título.
+6. **Ejercicios que la acompañan**: ejercicios de tu biblioteca que se ofrecen junto a la lectura.
+7. **Hábitos**: los hábitos de la app con los que va (**Beber agua**, **Respirar**, **Estirar**, **Levantarse**, **Postura**…). Debajo de la lectura, el paciente ve «Añadir a mis hábitos»; en **Mis hábitos**, cada uno enlaza de vuelta a la lectura.
+8. **Quién la ve**: **Todos** (todos los pacientes, en su app y su portal, en «Hábitos y consejos») o **A quien se la envíes** (solo a quien se la mandes desde su ficha).
+9. **Avisar al publicar**: un solo aviso, al guardar. Si la editas después, no se repite.
+10. **Idiomas de esta lectura**: **Añadir idioma** para traducirla; **Por traducir** marca lo que falta.
 
-La lista **En la biblioteca** se puede filtrar por motivo (**Filtrar por motivo**) y muestra cuántas veces se ha enviado cada lectura. Desde ahí puedes **Editar**, **Archivar** o **Eliminar**; las archivadas se pueden **Recuperar**.
+Pulsa **Guardar** (verás «Guardada.»). Si sales con cambios sin guardar, te pregunta «¿Salir sin guardar los cambios?».
 
 ## Enviar una lectura a un paciente
 

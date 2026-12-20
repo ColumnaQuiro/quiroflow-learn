@@ -31,7 +31,7 @@ Arriba a la derecha puedes cambiar el idioma de la pantalla de entrada.
 
 > **Ten en cuenta:** la contraseña nueva necesita al menos 8 caracteres y no puede ser una que aparezca en filtraciones conocidas. Si el enlace ya no funciona (**Este enlace no es válido o ha caducado.**), pulsa **Pide uno nuevo**.
 
-> **Ten en cuenta:** una persona propietaria o quien gestiona el equipo también puede mandarte el enlace desde **Ajustes › Equipo**, en tu ficha (**¿Ha olvidado la contraseña?** › **Enviar email**). Tu contraseña antigua sigue funcionando hasta que elijas la nueva.
+> **Ten en cuenta:** una persona propietaria o quien gestiona el equipo también puede mandarte el enlace desde **Ajustes › Clínica › Equipo**, en el menú **⋯** de tu ficha (**Enviar correo para cambiar la contraseña**). Tu contraseña antigua sigue funcionando hasta que elijas la nueva.
 
 ## Entrar con verificación en dos pasos
 
@@ -47,7 +47,7 @@ Si tu clínica exige la verificación en dos pasos y tú aún no la tienes, la p
 
 ## Si has perdido el móvil
 
-Sin el móvil no puedes generar el código. Pide a una persona propietaria de tu clínica, o a quien gestiona el equipo, que **restablezca tu verificación en dos pasos** desde **Ajustes › Equipo**, en tu ficha. La próxima vez que entres podrás configurarla en el móvil nuevo.
+Sin el móvil no puedes generar el código. Pide a una persona propietaria de tu clínica, o a quien gestiona el equipo, que **restablezca tu verificación en dos pasos** desde **Ajustes › Clínica › Equipo**, en tu ficha (**Perfil y acceso**). La próxima vez que entres podrás configurarla en el móvil nuevo.
 
 Si quien ha perdido el móvil es la única persona propietaria y nadie más puede restablecerlo, escribe a **hola@quiroflow.com** desde el correo de la cuenta y te ayudamos a recuperar el acceso.
 
