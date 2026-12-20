@@ -22,7 +22,7 @@ const key = process.env.SUPABASE_SERVICE_ROLE_KEY
 if (!key || !/^(eyJ|sb_secret_)/.test(key)) {
   console.error(
     'Set SUPABASE_SERVICE_ROLE_KEY to the secret key (sb_secret_…) or the legacy service_role key (eyJ…), ' +
-      'of the production Storage API (the app's service-role key).',
+      'of the production Storage API (the app service-role key).',
   )
   process.exit(1)
 }
