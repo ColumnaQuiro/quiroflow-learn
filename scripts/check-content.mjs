@@ -45,6 +45,10 @@ for (const d of docs) {
   for (const key of ['title', 'description', 'collection', 'order']) {
     if (!new RegExp(`^${key}:`, 'm').test(fm)) problems.push(`${d.file}: missing frontmatter "${key}"`)
   }
+  // Unquoted, a ": " breaks the YAML, and Nuxt drops the page without a word.
+  for (const line of fm.split('\n')) {
+    if (/^\w+: [^"'].*: /.test(line)) problems.push(`${d.file}: quote this value, it has a ": " in it (${line.split(':')[0]})`)
+  }
   const col = /^collection:\s*(\S+)/m.exec(fm)?.[1]
   if (col && !known.has(col)) problems.push(`${d.file}: unknown collection "${col}"`)
   if (col && col !== d.rel.split('/')[0]) problems.push(`${d.file}: collection "${col}" but folder "${d.rel.split('/')[0]}"`)

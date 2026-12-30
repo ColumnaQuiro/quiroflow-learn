@@ -1,6 +1,6 @@
 ---
 title: El portal del paciente
-description: La versión web de la app del paciente: cómo entra, y qué ve en Inicio, Citas, Progreso, Facturación, Ejercicios, Documentos y Mensajes.
+description: "La versión web de la app del paciente: cómo entra, y qué ve en Inicio, Citas, Progreso, Facturación, Ejercicios, Documentos y Mensajes."
 collection: patient-app
 order: 2
 ---

@@ -1,6 +1,6 @@
 ---
 title: Superbills (US clinics)
-description: For clinics in the United States: what to set up in Settings so each visit can be handed over as a superbill and the patient can claim from their insurance.
+description: "For clinics in the United States: what to set up in Settings so each visit can be handed over as a superbill and the patient can claim from their insurance."
 collection: invoices-verifactu
 order: 5
 ---

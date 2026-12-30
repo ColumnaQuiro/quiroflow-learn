@@ -1,6 +1,6 @@
 ---
 title: "Recordatorios: recuperar pacientes sin próxima cita"
-description: La lista de pacientes que han dejado de venir y no tienen cita, y cómo trabajarla: escribirles, registrar llamadas, posponer, descartar y asignar.
+description: "La lista de pacientes que han dejado de venir y no tienen cita, y cómo trabajarla: escribirles, registrar llamadas, posponer, descartar y asignar."
 collection: calendar-appointments
 order: 11
 ---
