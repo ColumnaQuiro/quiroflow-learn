@@ -1,6 +1,6 @@
 ---
 title: Dolor y progreso
-description: La pestaña Progreso: cómo ha evolucionado el dolor del paciente visita a visita y el informe de revisión en PDF para entregárselo.
+description: "La pestaña Progreso: cómo ha evolucionado el dolor del paciente visita a visita y el informe de revisión en PDF para entregárselo."
 collection: clinical
 order: 4
 ---

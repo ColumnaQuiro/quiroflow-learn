@@ -25,7 +25,7 @@ const { data } = await useAsyncData(`home-${locale.value}`, async () => {
   return { start, counts }
 })
 
-useHead({ title: t.value.siteTitle })
+useHead({ title: t.value.siteTitle, meta: [{ name: 'description', content: t.value.heroSubtitle }] })
 </script>
 
 <template>

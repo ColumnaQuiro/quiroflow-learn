@@ -3,6 +3,7 @@
 //   - Spanish and English hold the same set of articles;
 //   - every internal link points at an article or collection that exists;
 //   - nothing still points at the retired /screenshots images;
+//   - every ::help-video clip has its facts in app/data/clips.json;
 //   - with --clips, every ::help-video names a clip present in
 //     scripts/record/out (i.e. one that has been recorded locally).
 //
@@ -44,6 +45,10 @@ for (const d of docs) {
   for (const key of ['title', 'description', 'collection', 'order']) {
     if (!new RegExp(`^${key}:`, 'm').test(fm)) problems.push(`${d.file}: missing frontmatter "${key}"`)
   }
+  // Unquoted, a ": " breaks the YAML, and Nuxt drops the page without a word.
+  for (const line of fm.split('\n')) {
+    if (/^\w+: [^"'].*: /.test(line)) problems.push(`${d.file}: quote this value, it has a ": " in it (${line.split(':')[0]})`)
+  }
   const col = /^collection:\s*(\S+)/m.exec(fm)?.[1]
   if (col && !known.has(col)) problems.push(`${d.file}: unknown collection "${col}"`)
   if (col && col !== d.rel.split('/')[0]) problems.push(`${d.file}: collection "${col}" but folder "${d.rel.split('/')[0]}"`)
@@ -65,6 +70,10 @@ for (const d of docs) {
 
 for (const s of slugs.es) if (!slugs.en.has(s)) problems.push(`no English article for es/${s}`)
 for (const s of slugs.en) if (!slugs.es.has(s)) problems.push(`no Spanish article for ${s}`)
+
+// Without its date and length a clip is invisible to search engines.
+const facts = JSON.parse(await readFile(join(root, 'app/data/clips.json'), 'utf8'))
+for (const id of clipIds) if (!facts[id]) problems.push(`clip not in app/data/clips.json (upload it, then npm run clips:facts): ${id}`)
 
 if (checkClips) {
   for (const id of clipIds) {

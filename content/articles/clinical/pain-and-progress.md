@@ -1,6 +1,6 @@
 ---
 title: Pain and progress
-description: The Progress tab: how the patient's pain has changed visit by visit, and the progress report PDF to hand them.
+description: "The Progress tab: how the patient's pain has changed visit by visit, and the progress report PDF to hand them."
 collection: clinical
 order: 4
 ---

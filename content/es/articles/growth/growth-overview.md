@@ -1,6 +1,6 @@
 ---
 title: El panel de Crecimiento
-description: Qué es Growth, qué incluye, y cómo leer el Resumen de captación del mes: leads, coste, conversión y canales.
+description: "Qué es Growth, qué incluye, y cómo leer el Resumen de captación del mes: leads, coste, conversión y canales."
 collection: growth
 order: 1
 ---

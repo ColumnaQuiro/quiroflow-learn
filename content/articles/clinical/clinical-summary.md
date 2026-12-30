@@ -1,6 +1,6 @@
 ---
 title: Clinical summary, flags and the patient note
-description: The record's Clinical tab: chief complaint, diagnosis, goals, red and yellow flags, and the patient's permanent note.
+description: "The record's Clinical tab: chief complaint, diagnosis, goals, red and yellow flags, and the patient's permanent note."
 collection: clinical
 order: 1
 ---

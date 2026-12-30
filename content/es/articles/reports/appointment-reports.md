@@ -1,5 +1,5 @@
 ---
-title: Informes de la agenda: Próximas visitas, Flujo de pacientes y Distribución de citas
+title: "Informes de la agenda: Próximas visitas, Flujo de pacientes y Distribución de citas"
 description: Cómo se reparte la agenda del mes, cuánto esperan los pacientes y cuánto duran las consultas, y qué turnos y horas rinden mejor.
 collection: reports
 order: 10

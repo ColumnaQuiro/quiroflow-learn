@@ -1,6 +1,6 @@
 ---
 title: The patient portal
-description: The web version of the patient app: how patients sign in, and what they see under Home, Appointments, Progress, Billing, Exercises, Documents and Messages.
+description: "The web version of the patient app: how patients sign in, and what they see under Home, Appointments, Progress, Billing, Exercises, Documents and Messages."
 collection: patient-app
 order: 2
 ---

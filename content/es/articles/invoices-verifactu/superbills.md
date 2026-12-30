@@ -1,6 +1,6 @@
 ---
 title: Superbills (clínicas de Estados Unidos)
-description: Para clínicas de EE. UU.: qué datos configurar en Ajustes para que cada visita pueda darse como superbill y el paciente reclame a su seguro.
+description: "Para clínicas de EE. UU.: qué datos configurar en Ajustes para que cada visita pueda darse como superbill y el paciente reclame a su seguro."
 collection: invoices-verifactu
 order: 5
 ---

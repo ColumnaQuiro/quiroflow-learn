@@ -1,6 +1,6 @@
 ---
 title: Resumen clínico, alertas y nota del paciente
-description: La pestaña Clínico de la ficha: motivo de consulta, diagnóstico, objetivos, señales rojas y amarillas, y la nota permanente del paciente.
+description: "La pestaña Clínico de la ficha: motivo de consulta, diagnóstico, objetivos, señales rojas y amarillas, y la nota permanente del paciente."
 collection: clinical
 order: 1
 ---

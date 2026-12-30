@@ -1,0 +1,870 @@
+{
+  "automations--from-template": {
+    "uploaded": "2026-11-04T16:52:31.000Z",
+    "seconds": 18
+  },
+  "automations--group-message": {
+    "uploaded": "2026-11-04T16:52:32.000Z",
+    "seconds": 28
+  },
+  "automations--person-journey": {
+    "uploaded": "2026-11-04T16:52:32.000Z",
+    "seconds": 15
+  },
+  "automations--send-test": {
+    "uploaded": "2026-11-04T16:52:33.000Z",
+    "seconds": 12
+  },
+  "billing--add-credit": {
+    "uploaded": "2026-11-04T16:52:34.000Z",
+    "seconds": 19
+  },
+  "billing--autopay": {
+    "uploaded": "2026-11-04T16:52:35.000Z",
+    "seconds": 13
+  },
+  "billing--bono-create": {
+    "uploaded": "2026-12-20T06:09:10.000Z",
+    "seconds": 22
+  },
+  "billing--bono-log-session": {
+    "uploaded": "2026-11-04T16:52:36.000Z",
+    "seconds": 12
+  },
+  "billing--bono-share": {
+    "uploaded": "2026-11-04T16:52:37.000Z",
+    "seconds": 10
+  },
+  "billing--cash-shift": {
+    "uploaded": "2026-11-04T16:52:37.000Z",
+    "seconds": 17
+  },
+  "billing--charge-visit": {
+    "uploaded": "2026-11-04T16:52:38.000Z",
+    "seconds": 14
+  },
+  "billing--find-unpaid": {
+    "uploaded": "2026-11-04T16:52:39.000Z",
+    "seconds": 11
+  },
+  "billing--gift-redeem": {
+    "uploaded": "2026-11-04T16:52:39.000Z",
+    "seconds": 12
+  },
+  "billing--gift-settings": {
+    "uploaded": "2026-12-20T06:09:10.000Z",
+    "seconds": 15
+  },
+  "billing--membership-activate": {
+    "uploaded": "2026-11-04T16:52:40.000Z",
+    "seconds": 11
+  },
+  "billing--membership-plan": {
+    "uploaded": "2026-12-20T06:09:11.000Z",
+    "seconds": 14
+  },
+  "billing--payment-methods": {
+    "uploaded": "2026-12-20T06:09:11.000Z",
+    "seconds": 12
+  },
+  "billing--product-create": {
+    "uploaded": "2026-12-20T06:09:12.000Z",
+    "seconds": 22
+  },
+  "billing--quick-receipt": {
+    "uploaded": "2026-11-04T16:52:43.000Z",
+    "seconds": 21
+  },
+  "billing--receipt-page": {
+    "uploaded": "2026-11-04T16:52:43.000Z",
+    "seconds": 20
+  },
+  "billing--sell-bono": {
+    "uploaded": "2026-11-04T16:52:43.000Z",
+    "seconds": 17
+  },
+  "billing--sell-product": {
+    "uploaded": "2026-11-04T16:52:44.000Z",
+    "seconds": 18
+  },
+  "billing--split-payment": {
+    "uploaded": "2026-11-04T16:52:44.000Z",
+    "seconds": 19
+  },
+  "billing--third-party-create": {
+    "uploaded": "2026-12-20T06:09:12.000Z",
+    "seconds": 21
+  },
+  "billing--third-party-payment": {
+    "uploaded": "2026-11-04T16:52:46.000Z",
+    "seconds": 20
+  },
+  "billing--write-off": {
+    "uploaded": "2026-11-04T16:52:46.000Z",
+    "seconds": 12
+  },
+  "booking--appearance": {
+    "uploaded": "2026-12-20T06:09:13.000Z",
+    "seconds": 10
+  },
+  "booking--book-as-patient": {
+    "uploaded": "2026-12-20T06:09:13.000Z",
+    "seconds": 24
+  },
+  "booking--copy-link-open": {
+    "uploaded": "2026-12-20T06:09:14.000Z",
+    "seconds": 11
+  },
+  "booking--discount-code": {
+    "uploaded": "2026-12-20T06:09:14.000Z",
+    "seconds": 12
+  },
+  "booking--link-builder": {
+    "uploaded": "2026-12-20T06:09:15.000Z",
+    "seconds": 12
+  },
+  "booking--page-texts": {
+    "uploaded": "2026-12-20T06:09:15.000Z",
+    "seconds": 11
+  },
+  "booking--referral-programme": {
+    "uploaded": "2026-12-20T06:09:16.000Z",
+    "seconds": 12
+  },
+  "booking--rules": {
+    "uploaded": "2026-12-20T06:09:16.000Z",
+    "seconds": 10
+  },
+  "calendar--block-time": {
+    "uploaded": "2026-11-04T16:52:50.000Z",
+    "seconds": 15
+  },
+  "calendar--book-clash": {
+    "uploaded": "2026-11-04T16:52:50.000Z",
+    "seconds": 16
+  },
+  "calendar--book-existing": {
+    "uploaded": "2026-11-04T16:52:51.000Z",
+    "seconds": 15
+  },
+  "calendar--book-new-patient": {
+    "uploaded": "2026-11-04T16:52:51.000Z",
+    "seconds": 17
+  },
+  "calendar--book-series": {
+    "uploaded": "2026-11-04T16:52:52.000Z",
+    "seconds": 21
+  },
+  "calendar--cancel-and-offer": {
+    "uploaded": "2026-11-04T16:52:52.000Z",
+    "seconds": 19
+  },
+  "calendar--check-in-to-checkout": {
+    "uploaded": "2026-11-04T16:52:53.000Z",
+    "seconds": 15
+  },
+  "calendar--class-attendance": {
+    "uploaded": "2026-11-04T16:52:54.000Z",
+    "seconds": 12
+  },
+  "calendar--count-filter": {
+    "uploaded": "2026-11-04T16:52:55.000Z",
+    "seconds": 8
+  },
+  "calendar--dashboard-layout": {
+    "uploaded": "2026-11-04T16:52:56.000Z",
+    "seconds": 12
+  },
+  "calendar--drag-reschedule": {
+    "uploaded": "2026-11-04T16:52:56.000Z",
+    "seconds": 12
+  },
+  "calendar--flow-tracker": {
+    "uploaded": "2026-11-04T16:52:57.000Z",
+    "seconds": 13
+  },
+  "calendar--hover-card": {
+    "uploaded": "2026-11-04T16:52:58.000Z",
+    "seconds": 8
+  },
+  "calendar--mark-confirmed": {
+    "uploaded": "2026-11-04T16:52:58.000Z",
+    "seconds": 10
+  },
+  "calendar--move-to-another-week": {
+    "uploaded": "2026-11-04T16:52:59.000Z",
+    "seconds": 17
+  },
+  "calendar--new-class": {
+    "uploaded": "2026-11-04T16:52:59.000Z",
+    "seconds": 19
+  },
+  "calendar--no-show-fee": {
+    "uploaded": "2026-11-04T16:53:00.000Z",
+    "seconds": 12
+  },
+  "calendar--policies-fees": {
+    "uploaded": "2026-12-20T06:09:16.000Z",
+    "seconds": 13
+  },
+  "calendar--privacy-mode": {
+    "uploaded": "2026-11-04T16:53:01.000Z",
+    "seconds": 7
+  },
+  "calendar--recalls-snooze": {
+    "uploaded": "2026-11-04T16:53:02.000Z",
+    "seconds": 20
+  },
+  "calendar--recalls-work": {
+    "uploaded": "2026-11-04T16:53:03.000Z",
+    "seconds": 13
+  },
+  "calendar--undo-step": {
+    "uploaded": "2026-11-04T16:53:03.000Z",
+    "seconds": 9
+  },
+  "calendar--unplanned-absence": {
+    "uploaded": "2026-11-04T16:53:05.000Z",
+    "seconds": 17
+  },
+  "calendar--views-and-tabs": {
+    "uploaded": "2026-11-04T16:53:06.000Z",
+    "seconds": 13
+  },
+  "calendar--waitlist-add": {
+    "uploaded": "2026-11-04T16:53:07.000Z",
+    "seconds": 14
+  },
+  "calendar--waitlist-settings": {
+    "uploaded": "2026-11-04T16:53:07.000Z",
+    "seconds": 10
+  },
+  "checkin--enable-portal": {
+    "uploaded": "2026-12-20T06:09:17.000Z",
+    "seconds": 12
+  },
+  "checkin--kiosk": {
+    "uploaded": "2026-11-04T16:53:09.000Z",
+    "seconds": 13
+  },
+  "checkin--print-sign": {
+    "uploaded": "2026-12-20T06:09:17.000Z",
+    "seconds": 6
+  },
+  "clinical--care-plan-alerts": {
+    "uploaded": "2026-11-04T16:53:10.000Z",
+    "seconds": 6
+  },
+  "clinical--care-plan-create": {
+    "uploaded": "2026-11-04T16:53:10.000Z",
+    "seconds": 15
+  },
+  "clinical--care-plan-progress": {
+    "uploaded": "2026-11-04T16:53:11.000Z",
+    "seconds": 10
+  },
+  "clinical--education-library": {
+    "uploaded": "2026-12-20T06:09:18.000Z",
+    "seconds": 7
+  },
+  "clinical--education-send": {
+    "uploaded": "2026-11-04T16:53:12.000Z",
+    "seconds": 8
+  },
+  "clinical--exercise-assign": {
+    "uploaded": "2026-11-04T16:53:13.000Z",
+    "seconds": 12
+  },
+  "clinical--exercise-library": {
+    "uploaded": "2026-12-20T06:09:18.000Z",
+    "seconds": 6
+  },
+  "clinical--pain-progress": {
+    "uploaded": "2026-11-04T16:53:14.000Z",
+    "seconds": 11
+  },
+  "clinical--posture": {
+    "uploaded": "2026-11-04T16:53:15.000Z",
+    "seconds": 14
+  },
+  "clinical--summary": {
+    "uploaded": "2026-11-04T16:53:15.000Z",
+    "seconds": 12
+  },
+  "clinical--visit-note-myday": {
+    "uploaded": "2026-11-04T16:53:16.000Z",
+    "seconds": 16
+  },
+  "clinical--visit-notes-history": {
+    "uploaded": "2026-11-04T16:53:16.000Z",
+    "seconds": 8
+  },
+  "comms--own-templates": {
+    "uploaded": "2026-12-20T06:09:19.000Z",
+    "seconds": 13
+  },
+  "comms--reminder-settings": {
+    "uploaded": "2026-12-20T06:09:19.000Z",
+    "seconds": 25
+  },
+  "comms--saved-reply-create": {
+    "uploaded": "2026-12-20T06:09:20.000Z",
+    "seconds": 14
+  },
+  "comms--web-chat": {
+    "uploaded": "2026-12-20T06:09:20.000Z",
+    "seconds": 12
+  },
+  "comms--whatsapp-templates": {
+    "uploaded": "2026-12-20T06:09:20.000Z",
+    "seconds": 14
+  },
+  "growth--lead-convert": {
+    "uploaded": "2026-11-04T16:53:19.000Z",
+    "seconds": 13
+  },
+  "growth--lead-settings": {
+    "uploaded": "2026-12-20T06:09:21.000Z",
+    "seconds": 14
+  },
+  "growth--leads-move-open": {
+    "uploaded": "2026-11-04T16:53:20.000Z",
+    "seconds": 12
+  },
+  "growth--overview-spend": {
+    "uploaded": "2026-11-04T16:53:21.000Z",
+    "seconds": 10
+  },
+  "growth--receptionist-approve-draft": {
+    "uploaded": "2026-11-04T16:53:21.000Z",
+    "seconds": 10
+  },
+  "growth--receptionist-knowledge": {
+    "uploaded": "2026-11-04T16:53:22.000Z",
+    "seconds": 13
+  },
+  "growth--receptionist-mode": {
+    "uploaded": "2026-11-04T16:53:23.000Z",
+    "seconds": 10
+  },
+  "growth--reputation-approve": {
+    "uploaded": "2026-11-04T16:53:23.000Z",
+    "seconds": 12
+  },
+  "growth--satisfaction-survey": {
+    "uploaded": "2026-11-04T16:53:24.000Z",
+    "seconds": 10
+  },
+  "inbox--note-assign-snooze": {
+    "uploaded": "2026-11-04T16:53:24.000Z",
+    "seconds": 23
+  },
+  "inbox--reply-saved-reply": {
+    "uploaded": "2026-11-04T16:53:25.000Z",
+    "seconds": 12
+  },
+  "inbox--send-template": {
+    "uploaded": "2026-11-04T16:53:25.000Z",
+    "seconds": 11
+  },
+  "invoices--annul": {
+    "uploaded": "2026-11-04T16:53:27.000Z",
+    "seconds": 20
+  },
+  "invoices--facturas-tab": {
+    "uploaded": "2026-11-04T16:53:28.000Z",
+    "seconds": 15
+  },
+  "invoices--fiscal-data": {
+    "uploaded": "2026-12-20T06:09:22.000Z",
+    "seconds": 21
+  },
+  "invoices--receipt-content": {
+    "uploaded": "2026-12-20T06:09:22.000Z",
+    "seconds": 13
+  },
+  "invoices--refund": {
+    "uploaded": "2026-11-04T16:53:30.000Z",
+    "seconds": 19
+  },
+  "invoices--verifactu-mode": {
+    "uploaded": "2026-12-20T06:09:23.000Z",
+    "seconds": 12
+  },
+  "invoices--verifactu-who-sends": {
+    "uploaded": "2026-12-20T06:09:23.000Z",
+    "seconds": 12
+  },
+  "jornada--approve-correction": {
+    "uploaded": "2026-11-04T16:53:32.000Z",
+    "seconds": 10
+  },
+  "jornada--approve-leave": {
+    "uploaded": "2026-11-04T16:53:33.000Z",
+    "seconds": 12
+  },
+  "jornada--clock-in": {
+    "uploaded": "2026-11-04T16:53:33.000Z",
+    "seconds": 11
+  },
+  "jornada--correction": {
+    "uploaded": "2026-11-04T16:53:34.000Z",
+    "seconds": 13
+  },
+  "myday--chart-and-sign": {
+    "uploaded": "2026-11-04T16:53:34.000Z",
+    "seconds": 12
+  },
+  "myday--needs-confirming": {
+    "uploaded": "2026-11-04T16:53:35.000Z",
+    "seconds": 9
+  },
+  "patients--add-patient": {
+    "uploaded": "2026-11-04T16:53:36.000Z",
+    "seconds": 18
+  },
+  "patients--cancel-future": {
+    "uploaded": "2026-11-04T16:53:36.000Z",
+    "seconds": 10
+  },
+  "patients--delete": {
+    "uploaded": "2026-11-04T16:53:38.000Z",
+    "seconds": 11
+  },
+  "patients--delete-refused": {
+    "uploaded": "2026-11-04T16:53:37.000Z",
+    "seconds": 10
+  },
+  "patients--do-not-contact": {
+    "uploaded": "2026-11-04T16:53:38.000Z",
+    "seconds": 10
+  },
+  "patients--doc-template": {
+    "uploaded": "2026-12-20T06:09:23.000Z",
+    "seconds": 24
+  },
+  "patients--edit-details": {
+    "uploaded": "2026-11-04T16:53:40.000Z",
+    "seconds": 12
+  },
+  "patients--family": {
+    "uploaded": "2026-11-04T16:53:41.000Z",
+    "seconds": 11
+  },
+  "patients--form-patient-side": {
+    "uploaded": "2026-11-04T16:53:42.000Z",
+    "seconds": 13
+  },
+  "patients--letter": {
+    "uploaded": "2026-12-20T06:09:24.000Z",
+    "seconds": 10
+  },
+  "patients--list-filter": {
+    "uploaded": "2026-11-04T16:53:44.000Z",
+    "seconds": 12
+  },
+  "patients--list-segment": {
+    "uploaded": "2026-11-04T16:53:44.000Z",
+    "seconds": 13
+  },
+  "patients--merge": {
+    "uploaded": "2026-11-04T16:53:46.000Z",
+    "seconds": 15
+  },
+  "patients--minor-tutor": {
+    "uploaded": "2026-11-04T16:53:46.000Z",
+    "seconds": 15
+  },
+  "patients--phones": {
+    "uploaded": "2026-11-04T16:53:47.000Z",
+    "seconds": 10
+  },
+  "patients--profile-photo": {
+    "uploaded": "2026-11-04T16:53:48.000Z",
+    "seconds": 8
+  },
+  "patients--record-attention": {
+    "uploaded": "2026-11-04T16:53:49.000Z",
+    "seconds": 7
+  },
+  "patients--record-tour": {
+    "uploaded": "2026-11-04T16:53:50.000Z",
+    "seconds": 20
+  },
+  "patients--send-form": {
+    "uploaded": "2026-11-04T16:53:50.000Z",
+    "seconds": 12
+  },
+  "patients--upload-file": {
+    "uploaded": "2026-11-04T16:53:51.000Z",
+    "seconds": 8
+  },
+  "portal--app-announcement": {
+    "uploaded": "2026-12-20T06:09:24.000Z",
+    "seconds": 14
+  },
+  "portal--app-brand": {
+    "uploaded": "2026-12-20T06:09:25.000Z",
+    "seconds": 11
+  },
+  "portal--app-reviews": {
+    "uploaded": "2026-12-20T06:09:25.000Z",
+    "seconds": 10
+  },
+  "portal--app-settings": {
+    "uploaded": "2026-12-20T06:09:25.000Z",
+    "seconds": 9
+  },
+  "portal--app-visibility": {
+    "uploaded": "2026-12-20T06:09:26.000Z",
+    "seconds": 11
+  },
+  "portal--login": {
+    "uploaded": "2026-11-04T16:53:53.000Z",
+    "seconds": 12
+  },
+  "portal--survey": {
+    "uploaded": "2026-11-04T16:53:54.000Z",
+    "seconds": 6
+  },
+  "portal--tour": {
+    "uploaded": "2026-11-04T16:53:54.000Z",
+    "seconds": 18
+  },
+  "portal--wallet": {
+    "uploaded": "2026-11-04T16:53:54.000Z",
+    "seconds": 7
+  },
+  "reports--appointment-distribution": {
+    "uploaded": "2026-11-04T16:53:55.000Z",
+    "seconds": 19
+  },
+  "reports--commissions-setup": {
+    "uploaded": "2026-11-04T16:53:56.000Z",
+    "seconds": 15
+  },
+  "reports--communications": {
+    "uploaded": "2026-11-04T16:53:56.000Z",
+    "seconds": 14
+  },
+  "reports--daily-transactions": {
+    "uploaded": "2026-11-04T16:53:56.000Z",
+    "seconds": 13
+  },
+  "reports--data-exports": {
+    "uploaded": "2026-11-04T16:53:57.000Z",
+    "seconds": 12
+  },
+  "reports--debtors": {
+    "uploaded": "2026-11-04T16:53:57.000Z",
+    "seconds": 13
+  },
+  "reports--facturas": {
+    "uploaded": "2026-11-04T16:53:58.000Z",
+    "seconds": 19
+  },
+  "reports--gestoria": {
+    "uploaded": "2026-11-04T16:53:58.000Z",
+    "seconds": 14
+  },
+  "reports--income": {
+    "uploaded": "2026-11-04T16:53:59.000Z",
+    "seconds": 18
+  },
+  "reports--income-performance": {
+    "uploaded": "2026-11-04T16:53:59.000Z",
+    "seconds": 17
+  },
+  "reports--index-tour": {
+    "uploaded": "2026-11-04T16:54:00.000Z",
+    "seconds": 14
+  },
+  "reports--memberships": {
+    "uploaded": "2026-11-04T16:54:01.000Z",
+    "seconds": 15
+  },
+  "reports--patient-flow": {
+    "uploaded": "2026-11-04T16:54:01.000Z",
+    "seconds": 14
+  },
+  "reports--period-and-filters": {
+    "uploaded": "2026-11-04T16:54:02.000Z",
+    "seconds": 16
+  },
+  "reports--recalls": {
+    "uploaded": "2026-11-04T16:54:03.000Z",
+    "seconds": 16
+  },
+  "reports--referrals": {
+    "uploaded": "2026-11-04T16:54:04.000Z",
+    "seconds": 11
+  },
+  "reports--report-page-block": {
+    "uploaded": "2026-11-04T16:54:05.000Z",
+    "seconds": 21
+  },
+  "reports--report-page-create": {
+    "uploaded": "2026-11-04T16:54:05.000Z",
+    "seconds": 12
+  },
+  "reports--retention": {
+    "uploaded": "2026-11-04T16:54:06.000Z",
+    "seconds": 15
+  },
+  "reports--scheduled-reminders": {
+    "uploaded": "2026-11-04T16:54:06.000Z",
+    "seconds": 12
+  },
+  "reports--statistics": {
+    "uploaded": "2026-11-04T16:54:07.000Z",
+    "seconds": 18
+  },
+  "reports--upcoming-visits": {
+    "uploaded": "2026-11-04T16:54:07.000Z",
+    "seconds": 20
+  },
+  "security--activity-log": {
+    "uploaded": "2026-12-20T06:09:26.000Z",
+    "seconds": 16
+  },
+  "security--enable-2fa": {
+    "uploaded": "2026-12-20T06:09:26.000Z",
+    "seconds": 12
+  },
+  "security--require-2fa": {
+    "uploaded": "2026-12-20T06:09:27.000Z",
+    "seconds": 14
+  },
+  "security--retention": {
+    "uploaded": "2026-12-20T06:09:27.000Z",
+    "seconds": 15
+  },
+  "settings--add-clinic": {
+    "uploaded": "2026-12-20T06:09:28.000Z",
+    "seconds": 17
+  },
+  "settings--api-token": {
+    "uploaded": "2026-12-20T06:09:28.000Z",
+    "seconds": 16
+  },
+  "settings--bono-expiry": {
+    "uploaded": "2026-12-20T06:09:28.000Z",
+    "seconds": 12
+  },
+  "settings--bonos-order": {
+    "uploaded": "2026-12-20T06:09:28.000Z",
+    "seconds": 11
+  },
+  "settings--care-plan-template": {
+    "uploaded": "2026-12-20T06:09:29.000Z",
+    "seconds": 14
+  },
+  "settings--clinic-hours": {
+    "uploaded": "2026-12-20T06:09:29.000Z",
+    "seconds": 11
+  },
+  "settings--clinic-type": {
+    "uploaded": "2026-12-20T06:09:29.000Z",
+    "seconds": 16
+  },
+  "settings--clinical-report-template": {
+    "uploaded": "2026-12-20T06:09:30.000Z",
+    "seconds": 19
+  },
+  "settings--closure": {
+    "uploaded": "2026-12-20T06:09:30.000Z",
+    "seconds": 13
+  },
+  "settings--custom-field": {
+    "uploaded": "2026-12-20T06:09:30.000Z",
+    "seconds": 21
+  },
+  "settings--gift-sold": {
+    "uploaded": "2026-12-20T06:09:31.000Z",
+    "seconds": 6
+  },
+  "settings--holidays": {
+    "uploaded": "2026-12-20T06:09:31.000Z",
+    "seconds": 7
+  },
+  "settings--import-csv": {
+    "uploaded": "2026-12-20T06:09:31.000Z",
+    "seconds": 17
+  },
+  "settings--integrations": {
+    "uploaded": "2026-12-20T06:09:32.000Z",
+    "seconds": 13
+  },
+  "settings--invoicing": {
+    "uploaded": "2026-12-20T06:09:32.000Z",
+    "seconds": 14
+  },
+  "settings--new-patient-fields": {
+    "uploaded": "2026-12-20T06:09:32.000Z",
+    "seconds": 8
+  },
+  "settings--new-type": {
+    "uploaded": "2026-12-20T06:09:33.000Z",
+    "seconds": 16
+  },
+  "settings--note-phrases": {
+    "uploaded": "2026-12-20T06:09:33.000Z",
+    "seconds": 16
+  },
+  "settings--note-template": {
+    "uploaded": "2026-12-20T06:09:33.000Z",
+    "seconds": 23
+  },
+  "settings--overview": {
+    "uploaded": "2026-12-20T06:09:33.000Z",
+    "seconds": 12
+  },
+  "settings--patient-types": {
+    "uploaded": "2026-12-20T06:09:34.000Z",
+    "seconds": 12
+  },
+  "settings--payments-status": {
+    "uploaded": "2026-12-20T06:09:34.000Z",
+    "seconds": 8
+  },
+  "settings--recalls": {
+    "uploaded": "2026-12-20T06:09:34.000Z",
+    "seconds": 12
+  },
+  "settings--receipts": {
+    "uploaded": "2026-12-20T06:09:34.000Z",
+    "seconds": 13
+  },
+  "settings--referral-sources": {
+    "uploaded": "2026-12-20T06:09:35.000Z",
+    "seconds": 11
+  },
+  "settings--reviews": {
+    "uploaded": "2026-12-20T06:09:35.000Z",
+    "seconds": 11
+  },
+  "settings--rooms": {
+    "uploaded": "2026-12-20T06:09:35.000Z",
+    "seconds": 9
+  },
+  "settings--services": {
+    "uploaded": "2026-12-20T06:09:36.000Z",
+    "seconds": 12
+  },
+  "settings--subscription": {
+    "uploaded": "2026-12-20T06:09:36.000Z",
+    "seconds": 8
+  },
+  "settings--superbills": {
+    "uploaded": "2026-12-20T06:09:36.000Z",
+    "seconds": 13
+  },
+  "settings--tags": {
+    "uploaded": "2026-12-20T06:09:36.000Z",
+    "seconds": 13
+  },
+  "settings--team-alerts": {
+    "uploaded": "2026-12-20T06:09:37.000Z",
+    "seconds": 13
+  },
+  "settings--type-online": {
+    "uploaded": "2026-12-20T06:09:37.000Z",
+    "seconds": 11
+  },
+  "settings--type-per-practitioner": {
+    "uploaded": "2026-12-20T06:09:37.000Z",
+    "seconds": 9
+  },
+  "settings--verifactu-certificate": {
+    "uploaded": "2026-12-20T06:09:38.000Z",
+    "seconds": 10
+  },
+  "settings--webhook": {
+    "uploaded": "2026-12-20T06:09:38.000Z",
+    "seconds": 18
+  },
+  "setup--account-password": {
+    "uploaded": "2026-12-20T06:09:38.000Z",
+    "seconds": 15
+  },
+  "setup--account-profile": {
+    "uploaded": "2026-12-20T06:09:39.000Z",
+    "seconds": 14
+  },
+  "setup--ai-assistants": {
+    "uploaded": "2026-12-20T06:09:39.000Z",
+    "seconds": 8
+  },
+  "setup--first-steps-book": {
+    "uploaded": "2026-12-20T06:09:40.000Z",
+    "seconds": 6
+  },
+  "setup--first-steps-type": {
+    "uploaded": "2026-12-20T06:09:40.000Z",
+    "seconds": 14
+  },
+  "setup--forgot-password": {
+    "uploaded": "2026-11-04T16:54:21.000Z",
+    "seconds": 19
+  },
+  "setup--help-assistant": {
+    "uploaded": "2026-11-04T16:54:22.000Z",
+    "seconds": 12
+  },
+  "setup--onboarding-practice": {
+    "uploaded": "2026-11-04T16:54:22.000Z",
+    "seconds": 14
+  },
+  "setup--onboarding-preferences": {
+    "uploaded": "2026-11-04T16:54:23.000Z",
+    "seconds": 12
+  },
+  "setup--sign-in": {
+    "uploaded": "2026-11-04T16:54:23.000Z",
+    "seconds": 9
+  },
+  "setup--signup": {
+    "uploaded": "2026-11-04T16:54:24.000Z",
+    "seconds": 10
+  },
+  "setup--two-factor-code": {
+    "uploaded": "2026-11-04T16:54:25.000Z",
+    "seconds": 12
+  },
+  "team--absence": {
+    "uploaded": "2026-12-20T06:09:40.000Z",
+    "seconds": 17
+  },
+  "team--change-role": {
+    "uploaded": "2026-12-20T06:09:41.000Z",
+    "seconds": 7
+  },
+  "team--deactivate": {
+    "uploaded": "2026-12-20T06:09:41.000Z",
+    "seconds": 13
+  },
+  "team--invite": {
+    "uploaded": "2026-12-20T06:09:42.000Z",
+    "seconds": 14
+  },
+  "team--link-imported": {
+    "uploaded": "2026-12-20T06:09:42.000Z",
+    "seconds": 10
+  },
+  "team--make-owner": {
+    "uploaded": "2026-12-20T06:09:42.000Z",
+    "seconds": 11
+  },
+  "team--new-role": {
+    "uploaded": "2026-12-20T06:09:43.000Z",
+    "seconds": 16
+  },
+  "team--own-hours": {
+    "uploaded": "2026-12-20T06:09:43.000Z",
+    "seconds": 16
+  },
+  "team--role-tabs": {
+    "uploaded": "2026-12-20T06:09:44.000Z",
+    "seconds": 16
+  }
+}

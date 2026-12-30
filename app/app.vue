@@ -1,6 +1,8 @@
 <script setup lang="ts">
 // The topics sidebar is for finding your way around a topic; the home and
 // search pages already list everything, full width, so it is left off there.
+useSearchHead()
+
 const route = useRoute()
 const withSidebar = computed(() => Boolean(route.params.collection))
 </script>

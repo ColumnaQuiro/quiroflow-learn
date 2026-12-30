@@ -1,6 +1,6 @@
 ---
 title: The Growth dashboard
-description: What Growth is, what it includes, and how to read the month's acquisition Overview: leads, cost, conversion and channels.
+description: "What Growth is, what it includes, and how to read the month's acquisition Overview: leads, cost, conversion and channels."
 collection: growth
 order: 1
 ---
