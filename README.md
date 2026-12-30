@@ -36,6 +36,12 @@ Articles show how to do things with short, silent clips of the real app rather t
 
 The clips are recorded by a script against a fictional demo clinic and served from the public `help-videos` bucket of QuiroFlow's production Storage (`api.quiroflow.com`), not from this repo. When a screen changes, re-record its clips and upload them under the same name; no article needs to change. See [`scripts/record/README.md`](scripts/record/README.md). `npm run check:clips` lists clips an article names that haven't been recorded locally.
 
+After uploading clips, run `npm run clips:facts` and commit `app/data/clips.json`: it holds each clip's upload date and length, which search engines need. `npm run check` fails on a clip that is missing there.
+
+## Search engines
+
+`public/robots.txt` points at `sitemap.xml`, which `scripts/build-sitemap.mjs` writes on every build from the articles on disk. Each page names its own address, its language and its translation (`app/composables/useSearchHead.ts`), and each article describes its clips as schema.org `VideoObject`s (`app/utils/videoData.ts`). The search page is `noindex`.
+
 ## Local development
 
 ```bash

@@ -3,6 +3,7 @@
 //   - Spanish and English hold the same set of articles;
 //   - every internal link points at an article or collection that exists;
 //   - nothing still points at the retired /screenshots images;
+//   - every ::help-video clip has its facts in app/data/clips.json;
 //   - with --clips, every ::help-video names a clip present in
 //     scripts/record/out (i.e. one that has been recorded locally).
 //
@@ -65,6 +66,10 @@ for (const d of docs) {
 
 for (const s of slugs.es) if (!slugs.en.has(s)) problems.push(`no English article for es/${s}`)
 for (const s of slugs.en) if (!slugs.es.has(s)) problems.push(`no Spanish article for ${s}`)
+
+// Without its date and length a clip is invisible to search engines.
+const facts = JSON.parse(await readFile(join(root, 'app/data/clips.json'), 'utf8'))
+for (const id of clipIds) if (!facts[id]) problems.push(`clip not in app/data/clips.json (upload it, then npm run clips:facts): ${id}`)
 
 if (checkClips) {
   for (const id of clipIds) {

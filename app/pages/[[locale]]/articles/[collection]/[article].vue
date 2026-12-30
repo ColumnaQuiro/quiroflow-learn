@@ -90,7 +90,12 @@ async function copyForAi() {
 // address that does reach a person.
 const helpful = ref<'yes' | 'no' | null>(null)
 
-useHead({ title: `${page.value.title} - ${t.value.siteTitle}`, meta: [{ name: 'description', content: page.value.description }] })
+const videos = videoObjects(String(page.value.rawbody ?? ''), page.value, useRuntimeConfig().public.helpVideoBase as string)
+useHead({
+  title: `${page.value.title} - ${t.value.siteTitle}`,
+  meta: [{ name: 'description', content: page.value.description }],
+  script: videos.length ? [{ type: 'application/ld+json', innerHTML: JSON.stringify(videos) }] : [],
+})
 </script>
 
 <template>

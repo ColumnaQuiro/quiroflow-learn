@@ -28,6 +28,8 @@ logs
 
 # Generated at build time by scripts/build-corpus.mjs
 public/corpus.json
+# ... and by scripts/build-sitemap.mjs
+public/sitemap.xml
 scripts/record/out/
 scripts/record/.frames/
 scripts/record/.preview.sh

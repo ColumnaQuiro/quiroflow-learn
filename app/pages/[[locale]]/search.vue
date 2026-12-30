@@ -24,7 +24,7 @@ const results = computed(() => {
   })
 })
 
-useHead({ title: `${t.value.searchResultsFor}: ${q.value} - ${t.value.siteTitle}` })
+useHead({ title: `${t.value.searchResultsFor}: ${q.value} - ${t.value.siteTitle}`, meta: [{ name: 'robots', content: 'noindex' }] })
 </script>
 
 <template>

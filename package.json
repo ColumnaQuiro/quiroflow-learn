@@ -5,10 +5,11 @@
   "scripts": {
     "build": "nuxt build",
     "dev": "node scripts/build-corpus.mjs && nuxt dev",
-    "generate": "node scripts/build-corpus.mjs && nuxt generate",
+    "generate": "node scripts/build-corpus.mjs && node scripts/build-sitemap.mjs && nuxt generate",
     "preview": "nuxt preview",
     "check": "node scripts/check-content.mjs",
-    "check:clips": "node scripts/check-content.mjs --clips"
+    "check:clips": "node scripts/check-content.mjs --clips",
+    "clips:facts": "node scripts/clip-facts.mjs"
   },
   "dependencies": {
     "@nuxt/content": "^3.16.0",
